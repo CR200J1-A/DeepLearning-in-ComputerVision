@@ -1,0 +1,79 @@
+{
+  "model": "SmallResNet",
+  "config": {
+    "dataset": "CASIA-HWDB1.1",
+    "expected_classes": 20,
+    "image_size": 64,
+    "batch_size": 128,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "min_lr": 1e-05,
+    "dropout": 0.2,
+    "seed": 42,
+    "validation_ratio": 0.15,
+    "workers": 0,
+    "augment": true,
+    "rotation_degrees": 8.0,
+    "translation_fraction": 0.05,
+    "scale_min": 0.95,
+    "scale_max": 1.05,
+    "smoke": false,
+    "train_samples_per_class": null,
+    "val_samples_per_class": null
+  },
+  "class_to_idx": {
+    "一": 0,
+    "三": 1,
+    "中": 2,
+    "二": 3,
+    "人": 4,
+    "入": 5,
+    "十": 6,
+    "口": 7,
+    "土": 8,
+    "士": 9,
+    "大": 10,
+    "天": 11,
+    "太": 12,
+    "山": 13,
+    "日": 14,
+    "木": 15,
+    "本": 16,
+    "王": 17,
+    "田": 18,
+    "目": 19
+  },
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "loss_function": "CrossEntropyLoss",
+  "checkpoint_interval": 10,
+  "best_model": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\RESNET_SMALL_20261205_173116\\best_model_20261205_173116.pth",
+  "input_channels": 1,
+  "activation": "ReLU",
+  "normalize_mean": [
+    0.5
+  ],
+  "normalize_std": [
+    0.5
+  ],
+  "dataset_root": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\result\\dataset",
+  "device": {
+    "type": "cuda",
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_version": "2.15.0+cu132",
+    "cuda_version": "13.2",
+    "cpu_threads": 16
+  },
+  "parameters": 310452,
+  "train": {
+    "samples": 4076,
+    "dark_border_images": 0,
+    "used_samples": 4076
+  },
+  "val": {
+    "samples": 717,
+    "dark_border_images": 0,
+    "used_samples": 717
+  }
+}

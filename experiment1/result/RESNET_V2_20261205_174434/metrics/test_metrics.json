@@ -1,0 +1,48 @@
+{
+  "run_type": "full",
+  "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\RESNET_V2_20261205_174434\\best_model_20261205_174434.pth",
+  "best_epoch": 27,
+  "checkpoint_epoch": 27,
+  "validation_accuracy": 0.9735006973500697,
+  "validation_loss": 0.11034970004189464,
+  "test_data": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\result\\dataset\\test",
+  "test_data_audit": {
+    "samples": 1193,
+    "dark_border_images": 0
+  },
+  "samples": 1193,
+  "correct": 1149,
+  "loss": 0.12849612128105067,
+  "top1_accuracy": 0.9631181894383906,
+  "macro_precision": 0.9636140728617806,
+  "macro_recall": 0.9630927332943697,
+  "macro_f1": 0.9631015964684446,
+  "parameters": 698420,
+  "device": {
+    "type": "cuda",
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_version": "2.15.0+cu132",
+    "cuda_version": "13.2",
+    "cpu_threads": 16
+  },
+  "single_character_inference": {
+    "batch_size": 1,
+    "warmup_iterations": 30,
+    "timed_iterations": 200,
+    "mean_ms": 2.1653030000925355,
+    "median_ms": 1.9815500018012244,
+    "input_shape": [
+      1,
+      1,
+      64,
+      64
+    ],
+    "dtype": "torch.float32",
+    "input": "resident synthetic tensor",
+    "scope": "model forward only, synchronized on CUDA"
+  },
+  "training_timing": {
+    "train_epochs_seconds": 188.86993590000566,
+    "training_and_validation_wall_seconds": 214.0540985000007
+  }
+}

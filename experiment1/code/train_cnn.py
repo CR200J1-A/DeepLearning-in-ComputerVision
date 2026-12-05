@@ -558,7 +558,7 @@ def train(dataset_root, result, best_path, config, device):
     figures.mkdir(exist_ok=True)
     config_dict = asdict(config)
     write_json(result / "run_config.json", {
-        "model": "BasicCNN", "config": config_dict, "class_to_idx": train_set.class_to_idx,
+        "model": model.__class__.__name__, "config": config_dict, "class_to_idx": train_set.class_to_idx,
         "optimizer": "AdamW", "scheduler": "CosineAnnealingLR", "loss_function": "CrossEntropyLoss",
         "checkpoint_interval": CHECKPOINT_INTERVAL, "best_model": str(best_path.resolve()),
         "input_channels": 1, "activation": "ReLU", "normalize_mean": [0.5], "normalize_std": [0.5],
@@ -641,6 +641,118 @@ def predict_one(path, checkpoint_path, device):
                       for i, value in zip(indices.tolist(), scores.tolist())], ensure_ascii=False, indent=2))
 
 
+def default_feature_map_images(dataset_root, target_chars=("一", "中", "本", "土")):
+    test_dir = dataset_root / "test"
+    selected = []
+    for char in target_chars:
+        char_dir = test_dir / char
+        if char_dir.is_dir():
+            files = sorted(char_dir.glob("*.png"))
+            if files:
+                selected.append((char, files[0]))
+    if not selected:
+        raise ValueError(f"未在测试集中找到可用于可视化特征图的样本：{test_dir}")
+    return selected
+
+
+def export_feature_maps(image_paths, checkpoint_path, dataset_root, output_dir, device, top_k=8):
+    model, config, checkpoint = load_checkpoint(checkpoint_path, device)
+    classes = sorted(checkpoint["class_to_idx"], key=checkpoint["class_to_idx"].get)
+    transform = image_transform(config)
+    font = chinese_tick_font(classes)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    if image_paths:
+        samples = [(p.parent.name if p.parent.name in classes else p.stem, p) for p in image_paths]
+    else:
+        samples = default_feature_map_images(dataset_root)
+
+    model.eval()
+    saved_paths = []
+    overview_rows = []
+    block_titles = ["ConvBlock 0 (32×32)", "ConvBlock 1 (16×16)", "ConvBlock 2 (8×8)"]
+
+    for idx, (label, path) in enumerate(samples, 1):
+        raw = load_grayscale(path)
+        inputs = transform(raw).unsqueeze(0).to(device)
+        fmaps = []
+        with torch.inference_mode():
+            x = inputs
+            for block in model.features:
+                x = block(x)
+                fmaps.append(x[0].detach().cpu())
+            probs = model.classifier(x).softmax(dim=1)[0]
+            pred_idx = int(probs.argmax().item())
+            pred_char = classes[pred_idx]
+            pred_prob = float(probs[pred_idx].item())
+
+        input_vis = inputs[0, 0].detach().cpu().numpy() * 0.5 + 0.5
+        overview_rows.append((label, pred_char, pred_prob, input_vis, fmaps))
+
+        fig, axes = plt.subplots(len(fmaps), top_k + 1, figsize=(1.45 * (top_k + 1), 1.65 * len(fmaps)))
+        for row_idx, fmap in enumerate(fmaps):
+            ax0 = axes[row_idx, 0]
+            if row_idx == 0:
+                ax0.imshow(input_vis, cmap="gray", vmin=0, vmax=1)
+                ax0.set_title(f"输入: {label}\n预测: {pred_char} ({pred_prob:.1%})", fontproperties=font, fontsize=9)
+            else:
+                ax0.axis("off")
+            ax0.set_ylabel(block_titles[row_idx], fontsize=8)
+            ax0.set_xticks([])
+            ax0.set_yticks([])
+
+            channel_scores = fmap.abs().mean(dim=(1, 2))
+            top_channels = torch.topk(channel_scores, k=min(top_k, fmap.shape[0])).indices.tolist()
+            for col_idx in range(top_k):
+                ax = axes[row_idx, col_idx + 1]
+                if col_idx < len(top_channels):
+                    ch = top_channels[col_idx]
+                    ax.imshow(fmap[ch].numpy(), cmap="viridis")
+                    ax.set_title(f"Ch {ch}", fontsize=8)
+                ax.set_xticks([])
+                ax.set_yticks([])
+
+        fig.suptitle(f"BasicCNN 特征图示例 — 样本 {label} ({path.name})", fontproperties=font, fontsize=11)
+        fig.tight_layout()
+        out_file = output_dir / f"feature_map_{idx:02d}_{label}.png"
+        save_figure(fig, out_file)
+        saved_paths.append(out_file)
+
+    # 额外输出一张多样本总览图（每个样本展示输入 + 每个 ConvBlock 响应最强的 2 个通道）。
+    fig, axes = plt.subplots(len(overview_rows), 7, figsize=(10.5, 1.85 * len(overview_rows)))
+    if len(overview_rows) == 1:
+        axes = np.expand_dims(axes, axis=0)
+    col_headers = ["输入 (64×64)", "Block0 Top1", "Block0 Top2", "Block1 Top1", "Block1 Top2", "Block2 Top1", "Block2 Top2"]
+    for row_idx, (label, pred_char, pred_prob, input_vis, fmaps) in enumerate(overview_rows):
+        ax0 = axes[row_idx, 0]
+        ax0.imshow(input_vis, cmap="gray", vmin=0, vmax=1)
+        ax0.set_ylabel(f"{label} → {pred_char}\n({pred_prob:.1%})", fontproperties=font, fontsize=9)
+        ax0.set_xticks([])
+        ax0.set_yticks([])
+        if row_idx == 0:
+            ax0.set_title(col_headers[0], fontproperties=font, fontsize=9)
+        col_cursor = 1
+        for fmap in fmaps:
+            top2 = torch.topk(fmap.abs().mean(dim=(1, 2)), k=min(2, fmap.shape[0])).indices.tolist()
+            for ch in top2:
+                ax = axes[row_idx, col_cursor]
+                ax.imshow(fmap[ch].numpy(), cmap="viridis")
+                if row_idx == 0:
+                    ax.set_title(col_headers[col_cursor], fontproperties=font, fontsize=9)
+                ax.set_xlabel(f"ch {ch}", fontsize=7)
+                ax.set_xticks([])
+                ax.set_yticks([])
+                col_cursor += 1
+    fig.tight_layout()
+    overview_file = output_dir / "feature_maps_overview.png"
+    save_figure(fig, overview_file)
+    saved_paths.append(overview_file)
+
+    print(f"Exported {len(saved_paths)} feature map figures to: {output_dir}")
+    for p in saved_paths:
+        print(f"  - {p}")
+
+
 def new_run_name(label=None):
     stamp = datetime.now(SHANGHAI_TIME).strftime("%Y%m%d_%H%M%S")
     suffix = f"_{label}" if label else ""
@@ -688,14 +800,16 @@ def find_run_checkpoint(result):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=("prepare", "summary", "train", "evaluate", "inference"), default="train")
+    parser.add_argument("--mode", choices=("prepare", "summary", "train", "evaluate", "inference", "feature_maps"), default="train")
     parser.add_argument("--dataset", type=Path, default=SPLIT_DIR, help="包含 train、val、test 的 ImageFolder 根目录")
     parser.add_argument("--run-name", help="训练时附加在时间戳后，评估或推理时指定已有运行名称")
     parser.add_argument("--workers", type=int, default=0, help="DataLoader 工作进程数")
     parser.add_argument("--no-augmentation", action="store_true")
     parser.add_argument("--smoke", action="store_true", help="仅训练一轮，每个训练/验证类分别最多 8/4 张")
-    parser.add_argument("--checkpoint", type=Path, help="评估或推理使用的权重路径")
+    parser.add_argument("--checkpoint", type=Path, help="评估、推理或特征图可视化使用的权重路径")
     parser.add_argument("--image", type=Path, help="推理模式下的单字图片")
+    parser.add_argument("--images", type=Path, nargs="+", help="feature_maps 模式下的单字图片路径列表（默认自动从测试集选取）")
+    parser.add_argument("--output-dir", type=Path, help="feature_maps 模式输出目录（默认保存到对应运行结果的 figures/feature_maps）")
     args = parser.parse_args()
     if args.workers < 0:
         parser.error("--workers 不能为负数")
@@ -703,8 +817,8 @@ def main():
         parser.error("--run-name 仅接受英文字母、数字、连字符和下划线")
     if args.mode == "inference" and args.image is None:
         parser.error("推理需要 --image")
-    if args.checkpoint is not None and args.mode not in ("evaluate", "inference"):
-        parser.error("--checkpoint 适用于 evaluate 和 inference")
+    if args.checkpoint is not None and args.mode not in ("evaluate", "inference", "feature_maps"):
+        parser.error("--checkpoint 适用于 evaluate、inference 和 feature_maps")
 
     config = ExperimentConfig(workers=args.workers, augment=not args.no_augmentation)
     if args.smoke:
@@ -734,6 +848,9 @@ def main():
         if args.mode == "evaluate":
             result = result or (RESULT_DIR / new_run_name(args.run_name))
             evaluate(checkpoint, dataset, result / "reevaluation", device)
+        elif args.mode == "feature_maps":
+            out_dir = args.output_dir or ((result / "figures" / "feature_maps") if result else (RESULT_DIR / "feature_maps"))
+            export_feature_maps(args.images, checkpoint, dataset, out_dir, device)
         else:
             predict_one(args.image, checkpoint, device)
     except (OSError, ValueError) as error:

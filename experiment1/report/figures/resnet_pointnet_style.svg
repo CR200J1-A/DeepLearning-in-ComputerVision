@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="415" viewBox="0 0 1320 415">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="32" y="36" font-family="Times New Roman, SimSun, serif" font-size="18" font-weight="bold" font-style="italic" fill="#111111">Hierarchical residual feature extraction</text>
+<rect x="20" y="72" width="885" height="322" rx="4" fill="#efefef"/>
+<polygon points="52.0,168.0 106.0,136.0 106.0,264.0 52.0,296.0" fill="#56b084"/>
+<circle cx="70.9" cy="201.6" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="79.0" cy="196.8" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="87.1" cy="192.0" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="70.9" cy="220.8" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="87.1" cy="211.2" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="70.9" cy="240.0" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="79.0" cy="235.2" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="87.1" cy="230.4" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="79.0" cy="177.6" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<circle cx="79.0" cy="254.4" r="2.5" fill="#e6efe9" opacity="0.85"/>
+<text x="75.0" y="143.0" transform="rotate(-30.7 75.0 143.0)" text-anchor="middle" font-family="Times New Roman, serif" font-size="12.5" fill="#222222">(64, 64, 1)</text>
+<polygon points="224.0,168.0 278.0,136.0 278.0,264.0 224.0,296.0" fill="#56b084"/>
+<circle cx="253.7" cy="195.2" r="13" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="3,2"/>
+<circle cx="253.7" cy="195.2" r="2.5" fill="#1e4d6b" opacity="0.7"/>
+<circle cx="253.7" cy="233.6" r="13" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="3,2"/>
+<circle cx="253.7" cy="233.6" r="2.5" fill="#1e4d6b" opacity="0.7"/>
+<text x="247.0" y="143.0" transform="rotate(-30.7 247.0 143.0)" text-anchor="middle" font-family="Times New Roman, serif" font-size="12.5" fill="#222222">(64, 64, 32)</text>
+<polygon points="414.0,176.0 462.0,144.0 462.0,256.0 414.0,288.0" fill="#4aa8e0"/>
+<circle cx="440.4" cy="197.6" r="13" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="3,2"/>
+<circle cx="440.4" cy="197.6" r="2.5" fill="#1e4d6b" opacity="0.7"/>
+<circle cx="440.4" cy="231.2" r="13" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="3,2"/>
+<circle cx="440.4" cy="231.2" r="2.5" fill="#1e4d6b" opacity="0.7"/>
+<text x="434.0" y="151.0" transform="rotate(-33.7 434.0 151.0)" text-anchor="middle" font-family="Times New Roman, serif" font-size="12.5" fill="#222222">(32, 32, 32)</text>
+<polygon points="608.0,184.0 652.0,152.0 652.0,248.0 608.0,280.0" fill="#4aa8e0"/>
+<circle cx="632.2" cy="200.0" r="13" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="3,2"/>
+<circle cx="632.2" cy="200.0" r="2.5" fill="#1e4d6b" opacity="0.7"/>
+<circle cx="632.2" cy="228.8" r="13" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="3,2"/>
+<circle cx="632.2" cy="228.8" r="2.5" fill="#1e4d6b" opacity="0.7"/>
+<text x="626.0" y="159.0" transform="rotate(-36.0 626.0 159.0)" text-anchor="middle" font-family="Times New Roman, serif" font-size="12.5" fill="#222222">(16, 16, 64)</text>
+<polygon points="796.0,190.0 836.0,158.0 836.0,242.0 796.0,274.0" fill="#e4725a"/>
+<ellipse cx="816.0" cy="203.4" rx="3.0" ry="5.2" fill="#fff2cc" opacity="0.85"/>
+<ellipse cx="816.0" cy="228.6" rx="3.0" ry="5.2" fill="#fff2cc" opacity="0.85"/>
+<text x="812.0" y="165.0" transform="rotate(-38.7 812.0 165.0)" text-anchor="middle" font-family="Times New Roman, serif" font-size="12.5" fill="#222222">(8, 8, 128)</text>
+<path d="M 271.5,137.8 L 271.5,86.0 L 456.2,86.0 L 456.2,135.8" fill="none" stroke="#333333" stroke-width="1.3" stroke-dasharray="4,3"/>
+<circle cx="456.2" cy="143.8" r="7.5" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+<text x="456.2" y="148.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#111111">+</text>
+<text x="363.9" y="80.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="11.5" fill="#333333">1×1 Conv (s=2) + BN</text>
+<path d="M 456.2,145.8 L 456.2,86.0 L 646.7,86.0 L 646.7,143.8" fill="none" stroke="#333333" stroke-width="1.3" stroke-dasharray="4,3"/>
+<circle cx="646.7" cy="151.8" r="7.5" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+<text x="646.7" y="156.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#111111">+</text>
+<text x="551.5" y="80.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="11.5" fill="#333333">1×1 Conv (s=2) + BN</text>
+<path d="M 646.7,153.8 L 646.7,86.0 L 831.2,86.0 L 831.2,149.8" fill="none" stroke="#333333" stroke-width="1.3" stroke-dasharray="4,3"/>
+<circle cx="831.2" cy="157.8" r="7.5" fill="#ffffff" stroke="#222222" stroke-width="1.2"/>
+<text x="831.2" y="162.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="13" font-weight="bold" fill="#111111">+</text>
+<text x="739.0" y="80.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="11.5" fill="#333333">1×1 Conv (s=2) + BN</text>
+<line x1="87.1" y1="183.0" x2="248.3" y2="204.8" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="87.1" y1="201.0" x2="248.3" y2="204.8" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="87.1" y1="221.4" x2="248.3" y2="233.0" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="87.1" y1="239.4" x2="248.3" y2="233.0" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="124.0" y1="294.0" x2="203.0" y2="294.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="208.0,294.0 201.0,290.5 201.0,297.5" fill="#111111"/>
+<text x="166.0" y="312.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">Conv 3×3 (s=1)</text>
+<text x="166.0" y="328.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12" fill="#333333">BN + ReLU</text>
+<path d="M 114.0,342.0 Q 114.0,349.2 120.0,349.2 L 160.0,349.2 Q 166.0,349.2 166.0,354.0 Q 166.0,349.2 172.0,349.2 L 212.0,349.2 Q 218.0,349.2 218.0,342.0" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="166.0" y="372" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="13" fill="#111111">Stem (32 ch)</text>
+<line x1="259.1" y1="183.0" x2="435.6" y2="206.4" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="259.1" y1="201.0" x2="435.6" y2="206.4" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="259.1" y1="221.4" x2="435.6" y2="231.0" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="259.1" y1="239.4" x2="435.6" y2="231.0" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="296.0" y1="294.0" x2="393.0" y2="294.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="398.0,294.0 391.0,290.5 391.0,297.5" fill="#111111"/>
+<text x="347.0" y="312.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">2×Conv 3×3</text>
+<text x="347.0" y="328.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12" fill="#333333">s=2, 1 + BN</text>
+<path d="M 286.0,342.0 Q 286.0,349.2 292.0,349.2 L 341.0,349.2 Q 347.0,349.2 347.0,354.0 Q 347.0,349.2 353.0,349.2 L 402.0,349.2 Q 408.0,349.2 408.0,342.0" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="347.0" y="372" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="13" fill="#111111">ResidualBlock 0 (32 ch)</text>
+<line x1="445.2" y1="185.4" x2="627.8" y2="208.0" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="445.2" y1="203.4" x2="627.8" y2="208.0" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="445.2" y1="219.0" x2="627.8" y2="229.1" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="445.2" y1="237.0" x2="627.8" y2="229.1" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="480.0" y1="294.0" x2="587.0" y2="294.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="592.0,294.0 585.0,290.5 585.0,297.5" fill="#111111"/>
+<text x="536.0" y="312.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">2×Conv 3×3</text>
+<text x="536.0" y="328.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12" fill="#333333">s=2, 1 + BN</text>
+<path d="M 470.0,342.0 Q 470.0,349.2 476.0,349.2 L 530.0,349.2 Q 536.0,349.2 536.0,354.0 Q 536.0,349.2 542.0,349.2 L 596.0,349.2 Q 602.0,349.2 602.0,342.0" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="536.0" y="372" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="13" fill="#111111">ResidualBlock 1 (64 ch)</text>
+<line x1="636.6" y1="187.8" x2="814.0" y2="209.2" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="636.6" y1="205.8" x2="814.0" y2="209.2" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="636.6" y1="216.6" x2="814.0" y2="227.7" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="636.6" y1="234.6" x2="814.0" y2="227.7" stroke="#444444" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="670.0" y1="294.0" x2="775.0" y2="294.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="780.0,294.0 773.0,290.5 773.0,297.5" fill="#111111"/>
+<text x="725.0" y="312.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">2×Conv 3×3</text>
+<text x="725.0" y="328.0" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12" fill="#333333">s=2, 1 + BN</text>
+<path d="M 660.0,342.0 Q 660.0,349.2 666.0,349.2 L 719.0,349.2 Q 725.0,349.2 725.0,354.0 Q 725.0,349.2 731.0,349.2 L 784.0,349.2 Q 790.0,349.2 790.0,342.0" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="725.0" y="372" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="13" fill="#111111">ResidualBlock 2 (128 ch)</text>
+<polygon points="922,207 944,207 944,200 960,215 944,230 944,223 922,223" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="982" y="124" font-family="Times New Roman, SimSun, serif" font-size="18" font-weight="bold" font-style="italic" fill="#111111">Classification</text>
+<polygon points="982.0,190.0 1022.0,158.0 1022.0,242.0 982.0,274.0" fill="#e4725a"/>
+<ellipse cx="1002.0" cy="203.4" rx="3.0" ry="5.2" fill="#fff2cc" opacity="0.85"/>
+<ellipse cx="1002.0" cy="228.6" rx="3.0" ry="5.2" fill="#fff2cc" opacity="0.85"/>
+<ellipse cx="1002.0" cy="216.0" rx="17" ry="28" fill="none" stroke="#222222" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="1002.0" y1="188.0" x2="1072.0" y2="174.0" stroke="#444444" stroke-width="1" stroke-dasharray="2,2"/>
+<line x1="1002.0" y1="244.0" x2="1072.0" y2="266.0" stroke="#444444" stroke-width="1" stroke-dasharray="2,2"/>
+<rect x="1072" y="174" width="12" height="92" fill="#a8a8a8"/>
+<text x="1078.0" y="166.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="13" fill="#222222">(128)</text>
+<line x1="1002.0" y1="294.0" x2="1063.0" y2="294.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="1068.0,294.0 1061.0,290.5 1061.0,297.5" fill="#111111"/>
+<text x="1035" y="312" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">GAP + Flatten</text>
+<line x1="1090.0" y1="220.0" x2="1109.0" y2="220.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="1114.0,220.0 1107.0,216.5 1107.0,223.5" fill="#111111"/>
+<line x1="1128" y1="180" x2="1210" y2="192" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="180" x2="1210" y2="210" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="180" x2="1210" y2="228" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="180" x2="1210" y2="246" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="196" x2="1210" y2="192" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="196" x2="1210" y2="210" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="196" x2="1210" y2="228" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="196" x2="1210" y2="246" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="212" x2="1210" y2="192" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="212" x2="1210" y2="210" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="212" x2="1210" y2="228" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="212" x2="1210" y2="246" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="228" x2="1210" y2="192" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="228" x2="1210" y2="210" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="228" x2="1210" y2="228" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="228" x2="1210" y2="246" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="244" x2="1210" y2="192" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="244" x2="1210" y2="210" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="244" x2="1210" y2="228" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="244" x2="1210" y2="246" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="260" x2="1210" y2="192" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="260" x2="1210" y2="210" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="260" x2="1210" y2="228" stroke="#555555" stroke-width="0.7"/>
+<line x1="1128" y1="260" x2="1210" y2="246" stroke="#555555" stroke-width="0.7"/>
+<circle cx="1128" cy="180" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1128" cy="196" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1128" cy="212" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1128" cy="228" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1128" cy="244" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1128" cy="260" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1210" cy="192" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1210" cy="210" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1210" cy="228" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<circle cx="1210" cy="246" r="4.8" fill="#ffffff" stroke="#222222" stroke-width="1.1"/>
+<text x="1169" y="294" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">Dropout(0.2)</text>
+<text x="1169" y="310" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="12.5" fill="#111111">Linear (128 → 20)</text>
+<line x1="1222.0" y1="220.0" x2="1243.0" y2="220.0" stroke="#111111" stroke-width="1.8"/>
+<polygon points="1248.0,220.0 1241.0,216.5 1241.0,223.5" fill="#111111"/>
+<rect x="1256" y="190" width="12" height="60" fill="#a8a8a8"/>
+<text x="1262.0" y="182.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="13" fill="#222222">(20)</text>
+<text x="1282" y="220.0" text-anchor="middle" transform="rotate(-90 1282 220.0)" font-family="Times New Roman, SimSun, serif" font-size="13" fill="#222222">class scores</text>
+</svg>
