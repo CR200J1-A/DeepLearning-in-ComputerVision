@@ -1,3 +1,4 @@
-/experiment1/dataset
+/experiment1/dataset/CASIA-HWDB1.1
 /.vscode
-/experiment1/result/dataset
+/experiment1/dataset/CASIA-HWDB1.1/processed_dataset
+/experiment1/code/__pycache__

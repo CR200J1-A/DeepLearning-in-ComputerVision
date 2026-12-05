@@ -1,0 +1,2609 @@
+{
+  "split": "val",
+  "image": "page_1_val.jpg",
+  "width": 3093,
+  "height": 4068,
+  "count": 200,
+  "items": [
+    {
+      "id": "val_01_01",
+      "row": 1,
+      "col": 1,
+      "label": "三",
+      "bbox": [
+        247,
+        177,
+        327,
+        244
+      ],
+      "crop_path": "val/三/val_r01_c01.png"
+    },
+    {
+      "id": "val_01_02",
+      "row": 1,
+      "col": 2,
+      "label": "十",
+      "bbox": [
+        347,
+        164,
+        404,
+        272
+      ],
+      "crop_path": "val/十/val_r01_c02.png"
+    },
+    {
+      "id": "val_01_03",
+      "row": 1,
+      "col": 3,
+      "label": "二",
+      "bbox": [
+        441,
+        192,
+        516,
+        238
+      ],
+      "crop_path": "val/二/val_r01_c03.png"
+    },
+    {
+      "id": "val_01_04",
+      "row": 1,
+      "col": 4,
+      "label": "一",
+      "bbox": [
+        562,
+        205,
+        607,
+        219
+      ],
+      "crop_path": "val/一/val_r01_c04.png"
+    },
+    {
+      "id": "val_01_05",
+      "row": 1,
+      "col": 5,
+      "label": "口",
+      "bbox": [
+        643,
+        186,
+        697,
+        243
+      ],
+      "crop_path": "val/口/val_r01_c05.png"
+    },
+    {
+      "id": "val_01_06",
+      "row": 1,
+      "col": 6,
+      "label": "田",
+      "bbox": [
+        756,
+        175,
+        834,
+        251
+      ],
+      "crop_path": "val/田/val_r01_c06.png"
+    },
+    {
+      "id": "val_01_07",
+      "row": 1,
+      "col": 7,
+      "label": "中",
+      "bbox": [
+        856,
+        160,
+        931,
+        271
+      ],
+      "crop_path": "val/中/val_r01_c07.png"
+    },
+    {
+      "id": "val_01_08",
+      "row": 1,
+      "col": 8,
+      "label": "日",
+      "bbox": [
+        987,
+        181,
+        1026,
+        245
+      ],
+      "crop_path": "val/日/val_r01_c08.png"
+    },
+    {
+      "id": "val_01_09",
+      "row": 1,
+      "col": 9,
+      "label": "目",
+      "bbox": [
+        1072,
+        155,
+        1119,
+        261
+      ],
+      "crop_path": "val/目/val_r01_c09.png"
+    },
+    {
+      "id": "val_01_10",
+      "row": 1,
+      "col": 10,
+      "label": "山",
+      "bbox": [
+        1161,
+        183,
+        1227,
+        251
+      ],
+      "crop_path": "val/山/val_r01_c10.png"
+    },
+    {
+      "id": "val_01_11",
+      "row": 1,
+      "col": 11,
+      "label": "本",
+      "bbox": [
+        1255,
+        151,
+        1346,
+        280
+      ],
+      "crop_path": "val/本/val_r01_c11.png"
+    },
+    {
+      "id": "val_01_12",
+      "row": 1,
+      "col": 12,
+      "label": "木",
+      "bbox": [
+        1368,
+        158,
+        1447,
+        280
+      ],
+      "crop_path": "val/木/val_r01_c12.png"
+    },
+    {
+      "id": "val_01_13",
+      "row": 1,
+      "col": 13,
+      "label": "大",
+      "bbox": [
+        1477,
+        165,
+        1561,
+        269
+      ],
+      "crop_path": "val/大/val_r01_c13.png"
+    },
+    {
+      "id": "val_01_14",
+      "row": 1,
+      "col": 14,
+      "label": "天",
+      "bbox": [
+        1573,
+        187,
+        1653,
+        272
+      ],
+      "crop_path": "val/天/val_r01_c14.png"
+    },
+    {
+      "id": "val_01_15",
+      "row": 1,
+      "col": 15,
+      "label": "王",
+      "bbox": [
+        1658,
+        187,
+        1737,
+        271
+      ],
+      "crop_path": "val/王/val_r01_c15.png"
+    },
+    {
+      "id": "val_01_16",
+      "row": 1,
+      "col": 16,
+      "label": "太",
+      "bbox": [
+        1764,
+        164,
+        1870,
+        269
+      ],
+      "crop_path": "val/太/val_r01_c16.png"
+    },
+    {
+      "id": "val_01_17",
+      "row": 1,
+      "col": 17,
+      "label": "士",
+      "bbox": [
+        1900,
+        176,
+        1972,
+        249
+      ],
+      "crop_path": "val/士/val_r01_c17.png"
+    },
+    {
+      "id": "val_01_18",
+      "row": 1,
+      "col": 18,
+      "label": "土",
+      "bbox": [
+        1994,
+        169,
+        2087,
+        251
+      ],
+      "crop_path": "val/土/val_r01_c18.png"
+    },
+    {
+      "id": "val_01_19",
+      "row": 1,
+      "col": 19,
+      "label": "人",
+      "bbox": [
+        2111,
+        155,
+        2202,
+        260
+      ],
+      "crop_path": "val/人/val_r01_c19.png"
+    },
+    {
+      "id": "val_01_20",
+      "row": 1,
+      "col": 20,
+      "label": "入",
+      "bbox": [
+        2229,
+        160,
+        2315,
+        253
+      ],
+      "crop_path": "val/入/val_r01_c20.png"
+    },
+    {
+      "id": "val_02_01",
+      "row": 2,
+      "col": 1,
+      "label": "三",
+      "bbox": [
+        253,
+        405,
+        337,
+        466
+      ],
+      "crop_path": "val/三/val_r02_c01.png"
+    },
+    {
+      "id": "val_02_02",
+      "row": 2,
+      "col": 2,
+      "label": "二",
+      "bbox": [
+        374,
+        419,
+        430,
+        455
+      ],
+      "crop_path": "val/二/val_r02_c02.png"
+    },
+    {
+      "id": "val_02_03",
+      "row": 2,
+      "col": 3,
+      "label": "口",
+      "bbox": [
+        485,
+        410,
+        552,
+        457
+      ],
+      "crop_path": "val/口/val_r02_c03.png"
+    },
+    {
+      "id": "val_02_04",
+      "row": 2,
+      "col": 4,
+      "label": "中",
+      "bbox": [
+        607,
+        381,
+        671,
+        488
+      ],
+      "crop_path": "val/中/val_r02_c04.png"
+    },
+    {
+      "id": "val_02_05",
+      "row": 2,
+      "col": 5,
+      "label": "目",
+      "bbox": [
+        742,
+        385,
+        784,
+        471
+      ],
+      "crop_path": "val/目/val_r02_c05.png"
+    },
+    {
+      "id": "val_02_06",
+      "row": 2,
+      "col": 6,
+      "label": "本",
+      "bbox": [
+        835,
+        375,
+        926,
+        480
+      ],
+      "crop_path": "val/本/val_r02_c06.png"
+    },
+    {
+      "id": "val_02_07",
+      "row": 2,
+      "col": 7,
+      "label": "大",
+      "bbox": [
+        962,
+        380,
+        1056,
+        458
+      ],
+      "crop_path": "val/大/val_r02_c07.png"
+    },
+    {
+      "id": "val_02_08",
+      "row": 2,
+      "col": 8,
+      "label": "王",
+      "bbox": [
+        1084,
+        385,
+        1151,
+        453
+      ],
+      "crop_path": "val/王/val_r02_c08.png"
+    },
+    {
+      "id": "val_02_09",
+      "row": 2,
+      "col": 9,
+      "label": "士",
+      "bbox": [
+        1200,
+        374,
+        1254,
+        441
+      ],
+      "crop_path": "val/士/val_r02_c09.png"
+    },
+    {
+      "id": "val_02_10",
+      "row": 2,
+      "col": 10,
+      "label": "人",
+      "bbox": [
+        1302,
+        362,
+        1386,
+        451
+      ],
+      "crop_path": "val/人/val_r02_c10.png"
+    },
+    {
+      "id": "val_02_11",
+      "row": 2,
+      "col": 11,
+      "label": "十",
+      "bbox": [
+        1422,
+        361,
+        1469,
+        459
+      ],
+      "crop_path": "val/十/val_r02_c11.png"
+    },
+    {
+      "id": "val_02_12",
+      "row": 2,
+      "col": 12,
+      "label": "一",
+      "bbox": [
+        1518,
+        391,
+        1576,
+        406
+      ],
+      "crop_path": "val/一/val_r02_c12.png"
+    },
+    {
+      "id": "val_02_13",
+      "row": 2,
+      "col": 13,
+      "label": "田",
+      "bbox": [
+        1619,
+        365,
+        1690,
+        431
+      ],
+      "crop_path": "val/田/val_r02_c13.png"
+    },
+    {
+      "id": "val_02_14",
+      "row": 2,
+      "col": 14,
+      "label": "日",
+      "bbox": [
+        1734,
+        360,
+        1784,
+        428
+      ],
+      "crop_path": "val/日/val_r02_c14.png"
+    },
+    {
+      "id": "val_02_15",
+      "row": 2,
+      "col": 15,
+      "label": "山",
+      "bbox": [
+        1825,
+        356,
+        1891,
+        424
+      ],
+      "crop_path": "val/山/val_r02_c15.png"
+    },
+    {
+      "id": "val_02_16",
+      "row": 2,
+      "col": 16,
+      "label": "木",
+      "bbox": [
+        1917,
+        333,
+        2003,
+        449
+      ],
+      "crop_path": "val/木/val_r02_c16.png"
+    },
+    {
+      "id": "val_02_17",
+      "row": 2,
+      "col": 17,
+      "label": "天",
+      "bbox": [
+        2023,
+        350,
+        2108,
+        439
+      ],
+      "crop_path": "val/天/val_r02_c17.png"
+    },
+    {
+      "id": "val_02_18",
+      "row": 2,
+      "col": 18,
+      "label": "太",
+      "bbox": [
+        2121,
+        348,
+        2223,
+        443
+      ],
+      "crop_path": "val/太/val_r02_c18.png"
+    },
+    {
+      "id": "val_02_19",
+      "row": 2,
+      "col": 19,
+      "label": "土",
+      "bbox": [
+        2243,
+        361,
+        2320,
+        435
+      ],
+      "crop_path": "val/土/val_r02_c19.png"
+    },
+    {
+      "id": "val_02_20",
+      "row": 2,
+      "col": 20,
+      "label": "入",
+      "bbox": [
+        2359,
+        352,
+        2429,
+        435
+      ],
+      "crop_path": "val/入/val_r02_c20.png"
+    },
+    {
+      "id": "val_03_01",
+      "row": 3,
+      "col": 1,
+      "label": "十",
+      "bbox": [
+        257,
+        552,
+        314,
+        633
+      ],
+      "crop_path": "val/十/val_r03_c01.png"
+    },
+    {
+      "id": "val_03_02",
+      "row": 3,
+      "col": 2,
+      "label": "一",
+      "bbox": [
+        369,
+        581,
+        417,
+        597
+      ],
+      "crop_path": "val/一/val_r03_c02.png"
+    },
+    {
+      "id": "val_03_03",
+      "row": 3,
+      "col": 3,
+      "label": "三",
+      "bbox": [
+        484,
+        554,
+        547,
+        616
+      ],
+      "crop_path": "val/三/val_r03_c03.png"
+    },
+    {
+      "id": "val_03_04",
+      "row": 3,
+      "col": 4,
+      "label": "二",
+      "bbox": [
+        614,
+        575,
+        684,
+        608
+      ],
+      "crop_path": "val/二/val_r03_c04.png"
+    },
+    {
+      "id": "val_03_05",
+      "row": 3,
+      "col": 5,
+      "label": "田",
+      "bbox": [
+        741,
+        558,
+        810,
+        622
+      ],
+      "crop_path": "val/田/val_r03_c05.png"
+    },
+    {
+      "id": "val_03_06",
+      "row": 3,
+      "col": 6,
+      "label": "日",
+      "bbox": [
+        859,
+        552,
+        906,
+        614
+      ],
+      "crop_path": "val/日/val_r03_c06.png"
+    },
+    {
+      "id": "val_03_07",
+      "row": 3,
+      "col": 7,
+      "label": "口",
+      "bbox": [
+        972,
+        550,
+        1033,
+        604
+      ],
+      "crop_path": "val/口/val_r03_c07.png"
+    },
+    {
+      "id": "val_03_08",
+      "row": 3,
+      "col": 8,
+      "label": "中",
+      "bbox": [
+        1092,
+        528,
+        1160,
+        636
+      ],
+      "crop_path": "val/中/val_r03_c08.png"
+    },
+    {
+      "id": "val_03_09",
+      "row": 3,
+      "col": 9,
+      "label": "目",
+      "bbox": [
+        1209,
+        534,
+        1251,
+        608
+      ],
+      "crop_path": "val/目/val_r03_c09.png"
+    },
+    {
+      "id": "val_03_10",
+      "row": 3,
+      "col": 10,
+      "label": "本",
+      "bbox": [
+        1290,
+        518,
+        1369,
+        612
+      ],
+      "crop_path": "val/本/val_r03_c10.png"
+    },
+    {
+      "id": "val_03_11",
+      "row": 3,
+      "col": 11,
+      "label": "山",
+      "bbox": [
+        1411,
+        532,
+        1471,
+        597
+      ],
+      "crop_path": "val/山/val_r03_c11.png"
+    },
+    {
+      "id": "val_03_12",
+      "row": 3,
+      "col": 12,
+      "label": "木",
+      "bbox": [
+        1505,
+        507,
+        1585,
+        603
+      ],
+      "crop_path": "val/木/val_r03_c12.png"
+    },
+    {
+      "id": "val_03_13",
+      "row": 3,
+      "col": 13,
+      "label": "大",
+      "bbox": [
+        1624,
+        512,
+        1726,
+        596
+      ],
+      "crop_path": "val/大/val_r03_c13.png"
+    },
+    {
+      "id": "val_03_14",
+      "row": 3,
+      "col": 14,
+      "label": "王",
+      "bbox": [
+        1743,
+        527,
+        1810,
+        588
+      ],
+      "crop_path": "val/王/val_r03_c14.png"
+    },
+    {
+      "id": "val_03_15",
+      "row": 3,
+      "col": 15,
+      "label": "天",
+      "bbox": [
+        1833,
+        525,
+        1925,
+        606
+      ],
+      "crop_path": "val/天/val_r03_c15.png"
+    },
+    {
+      "id": "val_03_16",
+      "row": 3,
+      "col": 16,
+      "label": "太",
+      "bbox": [
+        1935,
+        514,
+        2036,
+        610
+      ],
+      "crop_path": "val/太/val_r03_c16.png"
+    },
+    {
+      "id": "val_03_17",
+      "row": 3,
+      "col": 17,
+      "label": "士",
+      "bbox": [
+        2061,
+        520,
+        2120,
+        598
+      ],
+      "crop_path": "val/士/val_r03_c17.png"
+    },
+    {
+      "id": "val_03_18",
+      "row": 3,
+      "col": 18,
+      "label": "人",
+      "bbox": [
+        2171,
+        523,
+        2256,
+        600
+      ],
+      "crop_path": "val/人/val_r03_c18.png"
+    },
+    {
+      "id": "val_03_19",
+      "row": 3,
+      "col": 19,
+      "label": "土",
+      "bbox": [
+        2275,
+        534,
+        2352,
+        591
+      ],
+      "crop_path": "val/土/val_r03_c19.png"
+    },
+    {
+      "id": "val_03_20",
+      "row": 3,
+      "col": 20,
+      "label": "入",
+      "bbox": [
+        2391,
+        520,
+        2454,
+        597
+      ],
+      "crop_path": "val/入/val_r03_c20.png"
+    },
+    {
+      "id": "val_04_01",
+      "row": 4,
+      "col": 1,
+      "label": "三",
+      "bbox": [
+        240,
+        732,
+        321,
+        794
+      ],
+      "crop_path": "val/三/val_r04_c01.png"
+    },
+    {
+      "id": "val_04_02",
+      "row": 4,
+      "col": 2,
+      "label": "一",
+      "bbox": [
+        365,
+        755,
+        407,
+        765
+      ],
+      "crop_path": "val/一/val_r04_c02.png"
+    },
+    {
+      "id": "val_04_03",
+      "row": 4,
+      "col": 3,
+      "label": "中",
+      "bbox": [
+        478,
+        722,
+        547,
+        814
+      ],
+      "crop_path": "val/中/val_r04_c03.png"
+    },
+    {
+      "id": "val_04_04",
+      "row": 4,
+      "col": 4,
+      "label": "山",
+      "bbox": [
+        616,
+        724,
+        682,
+        788
+      ],
+      "crop_path": "val/山/val_r04_c04.png"
+    },
+    {
+      "id": "val_04_05",
+      "row": 4,
+      "col": 5,
+      "label": "大",
+      "bbox": [
+        752,
+        708,
+        851,
+        800
+      ],
+      "crop_path": "val/大/val_r04_c05.png"
+    },
+    {
+      "id": "val_04_06",
+      "row": 4,
+      "col": 6,
+      "label": "太",
+      "bbox": [
+        864,
+        708,
+        950,
+        791
+      ],
+      "crop_path": "val/太/val_r04_c06.png"
+    },
+    {
+      "id": "val_04_07",
+      "row": 4,
+      "col": 7,
+      "label": "入",
+      "bbox": [
+        989,
+        706,
+        1051,
+        783
+      ],
+      "crop_path": "val/入/val_r04_c07.png"
+    },
+    {
+      "id": "val_04_08",
+      "row": 4,
+      "col": 8,
+      "label": "十",
+      "bbox": [
+        1087,
+        711,
+        1164,
+        799
+      ],
+      "crop_path": "val/十/val_r04_c08.png"
+    },
+    {
+      "id": "val_04_09",
+      "row": 4,
+      "col": 9,
+      "label": "口",
+      "bbox": [
+        1202,
+        721,
+        1265,
+        769
+      ],
+      "crop_path": "val/口/val_r04_c09.png"
+    },
+    {
+      "id": "val_04_10",
+      "row": 4,
+      "col": 10,
+      "label": "日",
+      "bbox": [
+        1307,
+        710,
+        1354,
+        765
+      ],
+      "crop_path": "val/日/val_r04_c10.png"
+    },
+    {
+      "id": "val_04_11",
+      "row": 4,
+      "col": 11,
+      "label": "本",
+      "bbox": [
+        1410,
+        678,
+        1503,
+        794
+      ],
+      "crop_path": "val/本/val_r04_c11.png"
+    },
+    {
+      "id": "val_04_12",
+      "row": 4,
+      "col": 12,
+      "label": "天",
+      "bbox": [
+        1521,
+        701,
+        1619,
+        775
+      ],
+      "crop_path": "val/天/val_r04_c12.png"
+    },
+    {
+      "id": "val_04_13",
+      "row": 4,
+      "col": 13,
+      "label": "士",
+      "bbox": [
+        1652,
+        697,
+        1713,
+        769
+      ],
+      "crop_path": "val/士/val_r04_c13.png"
+    },
+    {
+      "id": "val_04_14",
+      "row": 4,
+      "col": 14,
+      "label": "入",
+      "bbox": [
+        1750,
+        687,
+        1817,
+        771
+      ],
+      "crop_path": "val/入/val_r04_c14.png"
+    },
+    {
+      "id": "val_04_15",
+      "row": 4,
+      "col": 15,
+      "label": "二",
+      "bbox": [
+        1867,
+        725,
+        1925,
+        757
+      ],
+      "crop_path": "val/二/val_r04_c15.png"
+    },
+    {
+      "id": "val_04_16",
+      "row": 4,
+      "col": 16,
+      "label": "田",
+      "bbox": [
+        1959,
+        711,
+        2029,
+        769
+      ],
+      "crop_path": "val/田/val_r04_c16.png"
+    },
+    {
+      "id": "val_04_17",
+      "row": 4,
+      "col": 17,
+      "label": "目",
+      "bbox": [
+        2073,
+        691,
+        2110,
+        776
+      ],
+      "crop_path": "val/目/val_r04_c17.png"
+    },
+    {
+      "id": "val_04_18",
+      "row": 4,
+      "col": 18,
+      "label": "木",
+      "bbox": [
+        2151,
+        689,
+        2239,
+        789
+      ],
+      "crop_path": "val/木/val_r04_c18.png"
+    },
+    {
+      "id": "val_04_19",
+      "row": 4,
+      "col": 19,
+      "label": "王",
+      "bbox": [
+        2258,
+        708,
+        2326,
+        773
+      ],
+      "crop_path": "val/王/val_r04_c19.png"
+    },
+    {
+      "id": "val_04_20",
+      "row": 4,
+      "col": 20,
+      "label": "土",
+      "bbox": [
+        2362,
+        701,
+        2440,
+        763
+      ],
+      "crop_path": "val/土/val_r04_c20.png"
+    },
+    {
+      "id": "val_05_01",
+      "row": 5,
+      "col": 1,
+      "label": "十",
+      "bbox": [
+        252,
+        888,
+        303,
+        962
+      ],
+      "crop_path": "val/十/val_r05_c01.png"
+    },
+    {
+      "id": "val_05_02",
+      "row": 5,
+      "col": 2,
+      "label": "二",
+      "bbox": [
+        347,
+        906,
+        391,
+        941
+      ],
+      "crop_path": "val/二/val_r05_c02.png"
+    },
+    {
+      "id": "val_05_03",
+      "row": 5,
+      "col": 3,
+      "label": "口",
+      "bbox": [
+        472,
+        889,
+        547,
+        940
+      ],
+      "crop_path": "val/口/val_r05_c03.png"
+    },
+    {
+      "id": "val_05_04",
+      "row": 5,
+      "col": 4,
+      "label": "田",
+      "bbox": [
+        613,
+        881,
+        695,
+        937
+      ],
+      "crop_path": "val/田/val_r05_c04.png"
+    },
+    {
+      "id": "val_05_05",
+      "row": 5,
+      "col": 5,
+      "label": "日",
+      "bbox": [
+        749,
+        882,
+        794,
+        948
+      ],
+      "crop_path": "val/日/val_r05_c05.png"
+    },
+    {
+      "id": "val_05_06",
+      "row": 5,
+      "col": 6,
+      "label": "目",
+      "bbox": [
+        861,
+        862,
+        912,
+        950
+      ],
+      "crop_path": "val/目/val_r05_c06.png"
+    },
+    {
+      "id": "val_05_07",
+      "row": 5,
+      "col": 7,
+      "label": "本",
+      "bbox": [
+        985,
+        849,
+        1071,
+        943
+      ],
+      "crop_path": "val/本/val_r05_c07.png"
+    },
+    {
+      "id": "val_05_08",
+      "row": 5,
+      "col": 8,
+      "label": "木",
+      "bbox": [
+        1100,
+        843,
+        1181,
+        935
+      ],
+      "crop_path": "val/木/val_r05_c08.png"
+    },
+    {
+      "id": "val_05_09",
+      "row": 5,
+      "col": 9,
+      "label": "天",
+      "bbox": [
+        1212,
+        849,
+        1296,
+        933
+      ],
+      "crop_path": "val/天/val_r05_c09.png"
+    },
+    {
+      "id": "val_05_10",
+      "row": 5,
+      "col": 10,
+      "label": "王",
+      "bbox": [
+        1309,
+        852,
+        1367,
+        922
+      ],
+      "crop_path": "val/王/val_r05_c10.png"
+    },
+    {
+      "id": "val_05_11",
+      "row": 5,
+      "col": 11,
+      "label": "士",
+      "bbox": [
+        1425,
+        855,
+        1483,
+        919
+      ],
+      "crop_path": "val/士/val_r05_c11.png"
+    },
+    {
+      "id": "val_05_12",
+      "row": 5,
+      "col": 12,
+      "label": "土",
+      "bbox": [
+        1513,
+        847,
+        1606,
+        913
+      ],
+      "crop_path": "val/土/val_r05_c12.png"
+    },
+    {
+      "id": "val_05_13",
+      "row": 5,
+      "col": 13,
+      "label": "入",
+      "bbox": [
+        1645,
+        838,
+        1714,
+        914
+      ],
+      "crop_path": "val/入/val_r05_c13.png"
+    },
+    {
+      "id": "val_05_14",
+      "row": 5,
+      "col": 14,
+      "label": "三",
+      "bbox": [
+        1765,
+        850,
+        1828,
+        912
+      ],
+      "crop_path": "val/三/val_r05_c14.png"
+    },
+    {
+      "id": "val_05_15",
+      "row": 5,
+      "col": 15,
+      "label": "一",
+      "bbox": [
+        1891,
+        875,
+        1938,
+        887
+      ],
+      "crop_path": "val/一/val_r05_c15.png"
+    },
+    {
+      "id": "val_05_16",
+      "row": 5,
+      "col": 16,
+      "label": "中",
+      "bbox": [
+        1977,
+        845,
+        2047,
+        940
+      ],
+      "crop_path": "val/中/val_r05_c16.png"
+    },
+    {
+      "id": "val_05_17",
+      "row": 5,
+      "col": 17,
+      "label": "山",
+      "bbox": [
+        2071,
+        856,
+        2136,
+        920
+      ],
+      "crop_path": "val/山/val_r05_c17.png"
+    },
+    {
+      "id": "val_05_18",
+      "row": 5,
+      "col": 18,
+      "label": "大",
+      "bbox": [
+        2172,
+        845,
+        2257,
+        918
+      ],
+      "crop_path": "val/大/val_r05_c18.png"
+    },
+    {
+      "id": "val_05_19",
+      "row": 5,
+      "col": 19,
+      "label": "太",
+      "bbox": [
+        2273,
+        844,
+        2358,
+        920
+      ],
+      "crop_path": "val/太/val_r05_c19.png"
+    },
+    {
+      "id": "val_05_20",
+      "row": 5,
+      "col": 20,
+      "label": "人",
+      "bbox": [
+        2383,
+        844,
+        2479,
+        922
+      ],
+      "crop_path": "val/人/val_r05_c20.png"
+    },
+    {
+      "id": "val_06_01",
+      "row": 6,
+      "col": 1,
+      "label": "山",
+      "bbox": [
+        252,
+        1063,
+        307,
+        1117
+      ],
+      "crop_path": "val/山/val_r06_c01.png"
+    },
+    {
+      "id": "val_06_02",
+      "row": 6,
+      "col": 2,
+      "label": "目",
+      "bbox": [
+        368,
+        1042,
+        410,
+        1119
+      ],
+      "crop_path": "val/目/val_r06_c02.png"
+    },
+    {
+      "id": "val_06_03",
+      "row": 6,
+      "col": 3,
+      "label": "日",
+      "bbox": [
+        497,
+        1042,
+        544,
+        1100
+      ],
+      "crop_path": "val/日/val_r06_c03.png"
+    },
+    {
+      "id": "val_06_04",
+      "row": 6,
+      "col": 4,
+      "label": "中",
+      "bbox": [
+        625,
+        1026,
+        696,
+        1105
+      ],
+      "crop_path": "val/中/val_r06_c04.png"
+    },
+    {
+      "id": "val_06_05",
+      "row": 6,
+      "col": 5,
+      "label": "田",
+      "bbox": [
+        751,
+        1040,
+        820,
+        1099
+      ],
+      "crop_path": "val/田/val_r06_c05.png"
+    },
+    {
+      "id": "val_06_06",
+      "row": 6,
+      "col": 6,
+      "label": "口",
+      "bbox": [
+        868,
+        1042,
+        921,
+        1082
+      ],
+      "crop_path": "val/口/val_r06_c06.png"
+    },
+    {
+      "id": "val_06_07",
+      "row": 6,
+      "col": 7,
+      "label": "一",
+      "bbox": [
+        995,
+        1055,
+        1045,
+        1071
+      ],
+      "crop_path": "val/一/val_r06_c07.png"
+    },
+    {
+      "id": "val_06_08",
+      "row": 6,
+      "col": 8,
+      "label": "二",
+      "bbox": [
+        1104,
+        1040,
+        1160,
+        1077
+      ],
+      "crop_path": "val/二/val_r06_c08.png"
+    },
+    {
+      "id": "val_06_09",
+      "row": 6,
+      "col": 9,
+      "label": "十",
+      "bbox": [
+        1217,
+        1024,
+        1270,
+        1111
+      ],
+      "crop_path": "val/十/val_r06_c09.png"
+    },
+    {
+      "id": "val_06_10",
+      "row": 6,
+      "col": 10,
+      "label": "三",
+      "bbox": [
+        1309,
+        1021,
+        1376,
+        1081
+      ],
+      "crop_path": "val/三/val_r06_c10.png"
+    },
+    {
+      "id": "val_06_11",
+      "row": 6,
+      "col": 11,
+      "label": "入",
+      "bbox": [
+        1432,
+        1011,
+        1496,
+        1076
+      ],
+      "crop_path": "val/入/val_r06_c11.png"
+    },
+    {
+      "id": "val_06_12",
+      "row": 6,
+      "col": 12,
+      "label": "人",
+      "bbox": [
+        1546,
+        1007,
+        1619,
+        1071
+      ],
+      "crop_path": "val/人/val_r06_c12.png"
+    },
+    {
+      "id": "val_06_13",
+      "row": 6,
+      "col": 13,
+      "label": "士",
+      "bbox": [
+        1691,
+        998,
+        1751,
+        1065
+      ],
+      "crop_path": "val/士/val_r06_c13.png"
+    },
+    {
+      "id": "val_06_14",
+      "row": 6,
+      "col": 14,
+      "label": "土",
+      "bbox": [
+        1777,
+        1005,
+        1851,
+        1061
+      ],
+      "crop_path": "val/土/val_r06_c14.png"
+    },
+    {
+      "id": "val_06_15",
+      "row": 6,
+      "col": 15,
+      "label": "太",
+      "bbox": [
+        1878,
+        989,
+        1983,
+        1079
+      ],
+      "crop_path": "val/太/val_r06_c15.png"
+    },
+    {
+      "id": "val_06_16",
+      "row": 6,
+      "col": 16,
+      "label": "王",
+      "bbox": [
+        2002,
+        1007,
+        2066,
+        1062
+      ],
+      "crop_path": "val/王/val_r06_c16.png"
+    },
+    {
+      "id": "val_06_17",
+      "row": 6,
+      "col": 17,
+      "label": "天",
+      "bbox": [
+        2101,
+        1000,
+        2170,
+        1073
+      ],
+      "crop_path": "val/天/val_r06_c17.png"
+    },
+    {
+      "id": "val_06_18",
+      "row": 6,
+      "col": 18,
+      "label": "大",
+      "bbox": [
+        2204,
+        997,
+        2281,
+        1072
+      ],
+      "crop_path": "val/大/val_r06_c18.png"
+    },
+    {
+      "id": "val_06_19",
+      "row": 6,
+      "col": 19,
+      "label": "木",
+      "bbox": [
+        2306,
+        989,
+        2382,
+        1092
+      ],
+      "crop_path": "val/木/val_r06_c19.png"
+    },
+    {
+      "id": "val_06_20",
+      "row": 6,
+      "col": 20,
+      "label": "本",
+      "bbox": [
+        2412,
+        989,
+        2497,
+        1100
+      ],
+      "crop_path": "val/本/val_r06_c20.png"
+    },
+    {
+      "id": "val_07_01",
+      "row": 7,
+      "col": 1,
+      "label": "十",
+      "bbox": [
+        257,
+        1193,
+        314,
+        1273
+      ],
+      "crop_path": "val/十/val_r07_c01.png"
+    },
+    {
+      "id": "val_07_02",
+      "row": 7,
+      "col": 2,
+      "label": "口",
+      "bbox": [
+        370,
+        1211,
+        425,
+        1252
+      ],
+      "crop_path": "val/口/val_r07_c02.png"
+    },
+    {
+      "id": "val_07_03",
+      "row": 7,
+      "col": 3,
+      "label": "中",
+      "bbox": [
+        488,
+        1190,
+        563,
+        1261
+      ],
+      "crop_path": "val/中/val_r07_c03.png"
+    },
+    {
+      "id": "val_07_04",
+      "row": 7,
+      "col": 4,
+      "label": "日",
+      "bbox": [
+        636,
+        1191,
+        683,
+        1249
+      ],
+      "crop_path": "val/日/val_r07_c04.png"
+    },
+    {
+      "id": "val_07_05",
+      "row": 7,
+      "col": 5,
+      "label": "山",
+      "bbox": [
+        768,
+        1191,
+        832,
+        1239
+      ],
+      "crop_path": "val/山/val_r07_c05.png"
+    },
+    {
+      "id": "val_07_06",
+      "row": 7,
+      "col": 6,
+      "label": "本",
+      "bbox": [
+        864,
+        1158,
+        962,
+        1256
+      ],
+      "crop_path": "val/本/val_r07_c06.png"
+    },
+    {
+      "id": "val_07_07",
+      "row": 7,
+      "col": 7,
+      "label": "大",
+      "bbox": [
+        1016,
+        1175,
+        1104,
+        1246
+      ],
+      "crop_path": "val/大/val_r07_c07.png"
+    },
+    {
+      "id": "val_07_08",
+      "row": 7,
+      "col": 8,
+      "label": "天",
+      "bbox": [
+        1127,
+        1172,
+        1215,
+        1258
+      ],
+      "crop_path": "val/天/val_r07_c08.png"
+    },
+    {
+      "id": "val_07_09",
+      "row": 7,
+      "col": 9,
+      "label": "王",
+      "bbox": [
+        1232,
+        1172,
+        1309,
+        1238
+      ],
+      "crop_path": "val/王/val_r07_c09.png"
+    },
+    {
+      "id": "val_07_10",
+      "row": 7,
+      "col": 10,
+      "label": "士",
+      "bbox": [
+        1360,
+        1152,
+        1424,
+        1218
+      ],
+      "crop_path": "val/士/val_r07_c10.png"
+    },
+    {
+      "id": "val_07_11",
+      "row": 7,
+      "col": 11,
+      "label": "土",
+      "bbox": [
+        1451,
+        1152,
+        1525,
+        1215
+      ],
+      "crop_path": "val/土/val_r07_c11.png"
+    },
+    {
+      "id": "val_07_12",
+      "row": 7,
+      "col": 12,
+      "label": "一",
+      "bbox": [
+        1576,
+        1165,
+        1622,
+        1179
+      ],
+      "crop_path": "val/一/val_r07_c12.png"
+    },
+    {
+      "id": "val_07_13",
+      "row": 7,
+      "col": 13,
+      "label": "二",
+      "bbox": [
+        1688,
+        1157,
+        1743,
+        1192
+      ],
+      "crop_path": "val/二/val_r07_c13.png"
+    },
+    {
+      "id": "val_07_14",
+      "row": 7,
+      "col": 14,
+      "label": "三",
+      "bbox": [
+        1791,
+        1144,
+        1867,
+        1200
+      ],
+      "crop_path": "val/三/val_r07_c14.png"
+    },
+    {
+      "id": "val_07_15",
+      "row": 7,
+      "col": 15,
+      "label": "人",
+      "bbox": [
+        1896,
+        1126,
+        1982,
+        1210
+      ],
+      "crop_path": "val/人/val_r07_c15.png"
+    },
+    {
+      "id": "val_07_16",
+      "row": 7,
+      "col": 16,
+      "label": "入",
+      "bbox": [
+        2001,
+        1132,
+        2071,
+        1197
+      ],
+      "crop_path": "val/入/val_r07_c16.png"
+    },
+    {
+      "id": "val_07_17",
+      "row": 7,
+      "col": 17,
+      "label": "田",
+      "bbox": [
+        2101,
+        1146,
+        2183,
+        1207
+      ],
+      "crop_path": "val/田/val_r07_c17.png"
+    },
+    {
+      "id": "val_07_18",
+      "row": 7,
+      "col": 18,
+      "label": "目",
+      "bbox": [
+        2216,
+        1132,
+        2263,
+        1215
+      ],
+      "crop_path": "val/目/val_r07_c18.png"
+    },
+    {
+      "id": "val_07_19",
+      "row": 7,
+      "col": 19,
+      "label": "木",
+      "bbox": [
+        2301,
+        1129,
+        2386,
+        1223
+      ],
+      "crop_path": "val/木/val_r07_c19.png"
+    },
+    {
+      "id": "val_07_20",
+      "row": 7,
+      "col": 20,
+      "label": "太",
+      "bbox": [
+        2409,
+        1138,
+        2509,
+        1216
+      ],
+      "crop_path": "val/太/val_r07_c20.png"
+    },
+    {
+      "id": "val_08_01",
+      "row": 8,
+      "col": 1,
+      "label": "二",
+      "bbox": [
+        261,
+        1354,
+        318,
+        1394
+      ],
+      "crop_path": "val/二/val_r08_c01.png"
+    },
+    {
+      "id": "val_08_02",
+      "row": 8,
+      "col": 2,
+      "label": "十",
+      "bbox": [
+        377,
+        1340,
+        426,
+        1415
+      ],
+      "crop_path": "val/十/val_r08_c02.png"
+    },
+    {
+      "id": "val_08_03",
+      "row": 8,
+      "col": 3,
+      "label": "三",
+      "bbox": [
+        497,
+        1340,
+        560,
+        1401
+      ],
+      "crop_path": "val/三/val_r08_c03.png"
+    },
+    {
+      "id": "val_08_04",
+      "row": 8,
+      "col": 4,
+      "label": "田",
+      "bbox": [
+        621,
+        1337,
+        690,
+        1387
+      ],
+      "crop_path": "val/田/val_r08_c04.png"
+    },
+    {
+      "id": "val_08_05",
+      "row": 8,
+      "col": 5,
+      "label": "口",
+      "bbox": [
+        756,
+        1339,
+        818,
+        1379
+      ],
+      "crop_path": "val/口/val_r08_c05.png"
+    },
+    {
+      "id": "val_08_06",
+      "row": 8,
+      "col": 6,
+      "label": "一",
+      "bbox": [
+        896,
+        1355,
+        941,
+        1365
+      ],
+      "crop_path": "val/一/val_r08_c06.png"
+    },
+    {
+      "id": "val_08_07",
+      "row": 8,
+      "col": 7,
+      "label": "目",
+      "bbox": [
+        1018,
+        1313,
+        1065,
+        1389
+      ],
+      "crop_path": "val/目/val_r08_c07.png"
+    },
+    {
+      "id": "val_08_08",
+      "row": 8,
+      "col": 8,
+      "label": "中",
+      "bbox": [
+        1117,
+        1313,
+        1184,
+        1401
+      ],
+      "crop_path": "val/中/val_r08_c08.png"
+    },
+    {
+      "id": "val_08_09",
+      "row": 8,
+      "col": 9,
+      "label": "日",
+      "bbox": [
+        1243,
+        1314,
+        1288,
+        1372
+      ],
+      "crop_path": "val/日/val_r08_c09.png"
+    },
+    {
+      "id": "val_08_10",
+      "row": 8,
+      "col": 10,
+      "label": "木",
+      "bbox": [
+        1354,
+        1291,
+        1435,
+        1386
+      ],
+      "crop_path": "val/木/val_r08_c10.png"
+    },
+    {
+      "id": "val_08_11",
+      "row": 8,
+      "col": 11,
+      "label": "本",
+      "bbox": [
+        1460,
+        1277,
+        1546,
+        1371
+      ],
+      "crop_path": "val/本/val_r08_c11.png"
+    },
+    {
+      "id": "val_08_12",
+      "row": 8,
+      "col": 12,
+      "label": "山",
+      "bbox": [
+        1583,
+        1294,
+        1643,
+        1347
+      ],
+      "crop_path": "val/山/val_r08_c12.png"
+    },
+    {
+      "id": "val_08_13",
+      "row": 8,
+      "col": 13,
+      "label": "王",
+      "bbox": [
+        1685,
+        1277,
+        1771,
+        1344
+      ],
+      "crop_path": "val/王/val_r08_c13.png"
+    },
+    {
+      "id": "val_08_14",
+      "row": 8,
+      "col": 14,
+      "label": "天",
+      "bbox": [
+        1811,
+        1271,
+        1894,
+        1344
+      ],
+      "crop_path": "val/天/val_r08_c14.png"
+    },
+    {
+      "id": "val_08_15",
+      "row": 8,
+      "col": 15,
+      "label": "大",
+      "bbox": [
+        1928,
+        1273,
+        2022,
+        1347
+      ],
+      "crop_path": "val/大/val_r08_c15.png"
+    },
+    {
+      "id": "val_08_16",
+      "row": 8,
+      "col": 16,
+      "label": "土",
+      "bbox": [
+        2036,
+        1276,
+        2126,
+        1333
+      ],
+      "crop_path": "val/土/val_r08_c16.png"
+    },
+    {
+      "id": "val_08_17",
+      "row": 8,
+      "col": 17,
+      "label": "士",
+      "bbox": [
+        2159,
+        1277,
+        2209,
+        1328
+      ],
+      "crop_path": "val/士/val_r08_c17.png"
+    },
+    {
+      "id": "val_08_18",
+      "row": 8,
+      "col": 18,
+      "label": "太",
+      "bbox": [
+        2238,
+        1264,
+        2326,
+        1343
+      ],
+      "crop_path": "val/太/val_r08_c18.png"
+    },
+    {
+      "id": "val_08_19",
+      "row": 8,
+      "col": 19,
+      "label": "入",
+      "bbox": [
+        2357,
+        1275,
+        2430,
+        1340
+      ],
+      "crop_path": "val/入/val_r08_c19.png"
+    },
+    {
+      "id": "val_08_20",
+      "row": 8,
+      "col": 20,
+      "label": "人",
+      "bbox": [
+        2452,
+        1274,
+        2554,
+        1342
+      ],
+      "crop_path": "val/人/val_r08_c20.png"
+    },
+    {
+      "id": "val_09_01",
+      "row": 9,
+      "col": 1,
+      "label": "十",
+      "bbox": [
+        256,
+        1487,
+        300,
+        1546
+      ],
+      "crop_path": "val/十/val_r09_c01.png"
+    },
+    {
+      "id": "val_09_02",
+      "row": 9,
+      "col": 2,
+      "label": "三",
+      "bbox": [
+        370,
+        1487,
+        418,
+        1532
+      ],
+      "crop_path": "val/三/val_r09_c02.png"
+    },
+    {
+      "id": "val_09_03",
+      "row": 9,
+      "col": 3,
+      "label": "一",
+      "bbox": [
+        493,
+        1498,
+        539,
+        1509
+      ],
+      "crop_path": "val/一/val_r09_c03.png"
+    },
+    {
+      "id": "val_09_04",
+      "row": 9,
+      "col": 4,
+      "label": "二",
+      "bbox": [
+        634,
+        1491,
+        680,
+        1521
+      ],
+      "crop_path": "val/二/val_r09_c04.png"
+    },
+    {
+      "id": "val_09_05",
+      "row": 9,
+      "col": 5,
+      "label": "田",
+      "bbox": [
+        762,
+        1475,
+        836,
+        1524
+      ],
+      "crop_path": "val/田/val_r09_c05.png"
+    },
+    {
+      "id": "val_09_06",
+      "row": 9,
+      "col": 6,
+      "label": "口",
+      "bbox": [
+        876,
+        1481,
+        931,
+        1516
+      ],
+      "crop_path": "val/口/val_r09_c06.png"
+    },
+    {
+      "id": "val_09_07",
+      "row": 9,
+      "col": 7,
+      "label": "日",
+      "bbox": [
+        994,
+        1471,
+        1038,
+        1525
+      ],
+      "crop_path": "val/日/val_r09_c07.png"
+    },
+    {
+      "id": "val_09_08",
+      "row": 9,
+      "col": 8,
+      "label": "中",
+      "bbox": [
+        1073,
+        1462,
+        1133,
+        1536
+      ],
+      "crop_path": "val/中/val_r09_c08.png"
+    },
+    {
+      "id": "val_09_09",
+      "row": 9,
+      "col": 9,
+      "label": "山",
+      "bbox": [
+        1190,
+        1465,
+        1243,
+        1518
+      ],
+      "crop_path": "val/山/val_r09_c09.png"
+    },
+    {
+      "id": "val_09_10",
+      "row": 9,
+      "col": 10,
+      "label": "目",
+      "bbox": [
+        1290,
+        1450,
+        1332,
+        1521
+      ],
+      "crop_path": "val/目/val_r09_c10.png"
+    },
+    {
+      "id": "val_09_11",
+      "row": 9,
+      "col": 11,
+      "label": "木",
+      "bbox": [
+        1377,
+        1437,
+        1444,
+        1519
+      ],
+      "crop_path": "val/木/val_r09_c11.png"
+    },
+    {
+      "id": "val_09_12",
+      "row": 9,
+      "col": 12,
+      "label": "本",
+      "bbox": [
+        1473,
+        1428,
+        1559,
+        1516
+      ],
+      "crop_path": "val/本/val_r09_c12.png"
+    },
+    {
+      "id": "val_09_13",
+      "row": 9,
+      "col": 13,
+      "label": "天",
+      "bbox": [
+        1597,
+        1432,
+        1678,
+        1508
+      ],
+      "crop_path": "val/天/val_r09_c13.png"
+    },
+    {
+      "id": "val_09_14",
+      "row": 9,
+      "col": 14,
+      "label": "大",
+      "bbox": [
+        1715,
+        1428,
+        1804,
+        1504
+      ],
+      "crop_path": "val/大/val_r09_c14.png"
+    },
+    {
+      "id": "val_09_15",
+      "row": 9,
+      "col": 15,
+      "label": "太",
+      "bbox": [
+        1845,
+        1424,
+        1932,
+        1498
+      ],
+      "crop_path": "val/太/val_r09_c15.png"
+    },
+    {
+      "id": "val_09_16",
+      "row": 9,
+      "col": 16,
+      "label": "王",
+      "bbox": [
+        1950,
+        1443,
+        2026,
+        1494
+      ],
+      "crop_path": "val/王/val_r09_c16.png"
+    },
+    {
+      "id": "val_09_17",
+      "row": 9,
+      "col": 17,
+      "label": "士",
+      "bbox": [
+        2082,
+        1435,
+        2131,
+        1489
+      ],
+      "crop_path": "val/士/val_r09_c17.png"
+    },
+    {
+      "id": "val_09_18",
+      "row": 9,
+      "col": 18,
+      "label": "土",
+      "bbox": [
+        2176,
+        1436,
+        2262,
+        1490
+      ],
+      "crop_path": "val/土/val_r09_c18.png"
+    },
+    {
+      "id": "val_09_19",
+      "row": 9,
+      "col": 19,
+      "label": "人",
+      "bbox": [
+        2316,
+        1435,
+        2403,
+        1494
+      ],
+      "crop_path": "val/人/val_r09_c19.png"
+    },
+    {
+      "id": "val_09_20",
+      "row": 9,
+      "col": 20,
+      "label": "入",
+      "bbox": [
+        2461,
+        1432,
+        2530,
+        1496
+      ],
+      "crop_path": "val/入/val_r09_c20.png"
+    },
+    {
+      "id": "val_10_01",
+      "row": 10,
+      "col": 1,
+      "label": "一",
+      "bbox": [
+        251,
+        1645,
+        299,
+        1655
+      ],
+      "crop_path": "val/一/val_r10_c01.png"
+    },
+    {
+      "id": "val_10_02",
+      "row": 10,
+      "col": 2,
+      "label": "二",
+      "bbox": [
+        359,
+        1625,
+        430,
+        1663
+      ],
+      "crop_path": "val/二/val_r10_c02.png"
+    },
+    {
+      "id": "val_10_03",
+      "row": 10,
+      "col": 3,
+      "label": "十",
+      "bbox": [
+        500,
+        1614,
+        552,
+        1692
+      ],
+      "crop_path": "val/十/val_r10_c03.png"
+    },
+    {
+      "id": "val_10_04",
+      "row": 10,
+      "col": 4,
+      "label": "三",
+      "bbox": [
+        625,
+        1613,
+        693,
+        1659
+      ],
+      "crop_path": "val/三/val_r10_c04.png"
+    },
+    {
+      "id": "val_10_05",
+      "row": 10,
+      "col": 5,
+      "label": "日",
+      "bbox": [
+        784,
+        1607,
+        831,
+        1659
+      ],
+      "crop_path": "val/日/val_r10_c05.png"
+    },
+    {
+      "id": "val_10_06",
+      "row": 10,
+      "col": 6,
+      "label": "中",
+      "bbox": [
+        885,
+        1594,
+        954,
+        1670
+      ],
+      "crop_path": "val/中/val_r10_c06.png"
+    },
+    {
+      "id": "val_10_07",
+      "row": 10,
+      "col": 7,
+      "label": "田",
+      "bbox": [
+        1005,
+        1599,
+        1074,
+        1656
+      ],
+      "crop_path": "val/田/val_r10_c07.png"
+    },
+    {
+      "id": "val_10_08",
+      "row": 10,
+      "col": 8,
+      "label": "口",
+      "bbox": [
+        1110,
+        1604,
+        1162,
+        1647
+      ],
+      "crop_path": "val/口/val_r10_c08.png"
+    },
+    {
+      "id": "val_10_09",
+      "row": 10,
+      "col": 9,
+      "label": "木",
+      "bbox": [
+        1197,
+        1578,
+        1275,
+        1673
+      ],
+      "crop_path": "val/木/val_r10_c09.png"
+    },
+    {
+      "id": "val_10_10",
+      "row": 10,
+      "col": 10,
+      "label": "本",
+      "bbox": [
+        1299,
+        1574,
+        1385,
+        1657
+      ],
+      "crop_path": "val/本/val_r10_c10.png"
+    },
+    {
+      "id": "val_10_11",
+      "row": 10,
+      "col": 11,
+      "label": "山",
+      "bbox": [
+        1419,
+        1589,
+        1469,
+        1641
+      ],
+      "crop_path": "val/山/val_r10_c11.png"
+    },
+    {
+      "id": "val_10_12",
+      "row": 10,
+      "col": 12,
+      "label": "木",
+      "bbox": [
+        1499,
+        1562,
+        1588,
+        1658
+      ],
+      "crop_path": "val/木/val_r10_c12.png"
+    },
+    {
+      "id": "val_10_13",
+      "row": 10,
+      "col": 13,
+      "label": "太",
+      "bbox": [
+        1616,
+        1562,
+        1703,
+        1640
+      ],
+      "crop_path": "val/太/val_r10_c13.png"
+    },
+    {
+      "id": "val_10_14",
+      "row": 10,
+      "col": 14,
+      "label": "王",
+      "bbox": [
+        1732,
+        1573,
+        1790,
+        1624
+      ],
+      "crop_path": "val/王/val_r10_c14.png"
+    },
+    {
+      "id": "val_10_15",
+      "row": 10,
+      "col": 15,
+      "label": "天",
+      "bbox": [
+        1850,
+        1568,
+        1930,
+        1631
+      ],
+      "crop_path": "val/天/val_r10_c15.png"
+    },
+    {
+      "id": "val_10_16",
+      "row": 10,
+      "col": 16,
+      "label": "大",
+      "bbox": [
+        1969,
+        1566,
+        2050,
+        1640
+      ],
+      "crop_path": "val/大/val_r10_c16.png"
+    },
+    {
+      "id": "val_10_17",
+      "row": 10,
+      "col": 17,
+      "label": "入",
+      "bbox": [
+        2094,
+        1569,
+        2158,
+        1634
+      ],
+      "crop_path": "val/入/val_r10_c17.png"
+    },
+    {
+      "id": "val_10_18",
+      "row": 10,
+      "col": 18,
+      "label": "人",
+      "bbox": [
+        2186,
+        1568,
+        2284,
+        1633
+      ],
+      "crop_path": "val/人/val_r10_c18.png"
+    },
+    {
+      "id": "val_10_19",
+      "row": 10,
+      "col": 19,
+      "label": "土",
+      "bbox": [
+        2332,
+        1575,
+        2408,
+        1630
+      ],
+      "crop_path": "val/土/val_r10_c19.png"
+    },
+    {
+      "id": "val_10_20",
+      "row": 10,
+      "col": 20,
+      "label": "士",
+      "bbox": [
+        2482,
+        1564,
+        2545,
+        1622
+      ],
+      "crop_path": "val/士/val_r10_c20.png"
+    }
+  ]
+}
