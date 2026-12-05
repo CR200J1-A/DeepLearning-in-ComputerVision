@@ -96,12 +96,7 @@
 )
 
 // 目录页
-#pagebreak()
-#outline(
-  title: align(center, text(font: "SimHei", size: 16pt, weight: "regular")[目　录]),
-  indent: 1.5em,
-  depth: 3,
-)
+
 
 // 正文从第 1 页开始，每章单独起页。
 #set page(numbering: "1", number-align: center)
