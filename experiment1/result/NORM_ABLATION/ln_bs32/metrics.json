@@ -1,0 +1,15 @@
+{
+  "tag": "ln_bs32",
+  "norm_type": "ln",
+  "batch_size": 32,
+  "epochs": 50,
+  "parameters": 289460,
+  "best_epoch": 48,
+  "best_val_accuracy": 0.9456066945606695,
+  "best_val_loss": 0.1787463271551385,
+  "test_accuracy": 0.9362950544844929,
+  "test_loss": 0.20472189566715365,
+  "wall_seconds": 206.9985575999999,
+  "sec_per_epoch": 4.139971151999998,
+  "val_acc_std_last20": 0.00807272456586361
+}

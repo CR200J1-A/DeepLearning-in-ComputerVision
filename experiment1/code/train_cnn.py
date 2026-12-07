@@ -78,12 +78,14 @@ class ConvBlock(nn.Module):
 
 
 class BasicCNN(nn.Module):
+    conv_block = ConvBlock
+
     def __init__(self, num_classes=20, dropout=0.2):
         super().__init__()
         self.features = nn.Sequential(
-            ConvBlock(1, 32),
-            ConvBlock(32, 64),
-            ConvBlock(64, 128),
+            self.conv_block(1, 32),
+            self.conv_block(32, 64),
+            self.conv_block(64, 128),
         )
         self.classifier = nn.Sequential(
             nn.AdaptiveAvgPool2d((1, 1)),
@@ -402,7 +404,7 @@ def chinese_tick_font(classes):
     raise ValueError("找不到覆盖所有类别的中文字体。请安装思源黑体或 Noto Sans CJK SC 后重新评估。")
 
 
-def plot_test_results(classes, matrix, accuracies, figures, tick_font):
+def plot_test_results(classes, matrix, accuracies, figures, tick_font, split="test"):
     positions = np.arange(len(classes))
     with plt.rc_context(PLOT_STYLE):
         figure, axes = plt.subplots(figsize=(8, 4.2))
@@ -415,7 +417,7 @@ def plot_test_results(classes, matrix, accuracies, figures, tick_font):
         figure, axes = plt.subplots(figsize=(8, 7))
         axes.grid(False)
         heatmap = axes.imshow(matrix, cmap="Blues", interpolation="nearest")
-        axes.set(title="Test confusion matrix", xlabel="Predicted class", ylabel="True class")
+        axes.set(title=f"{split.title()} confusion matrix", xlabel="Predicted class", ylabel="True class")
         axes.set_xticks(positions, classes, fontproperties=tick_font)
         axes.set_yticks(positions, classes, fontproperties=tick_font)
         figure.colorbar(heatmap, ax=axes, label="Samples", shrink=0.8)
@@ -448,13 +450,13 @@ def benchmark_inference(model, device, config):
             "scope": "model forward only, synchronized on CUDA"}
 
 
-def load_checkpoint(path, device):
+def load_checkpoint(path, device, *, model_factory=None):
     if not path.is_file():
         raise FileNotFoundError(f"找不到权重：{path}")
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
     config = ExperimentConfig(**checkpoint["config"])
     mapping = checkpoint["class_to_idx"]
-    model = BasicCNN(len(mapping), config.dropout)
+    model = (model_factory or BasicCNN)(len(mapping), config.dropout)
     model.load_state_dict(checkpoint["model_state_dict"])
     return model.to(device), config, checkpoint
 
@@ -468,15 +470,17 @@ def save_checkpoint(path, payload):
         temporary.unlink(missing_ok=True)
 
 
-def evaluate(checkpoint_path, dataset_root, result, device, reference_splits=(), timing=None):
+def evaluate(checkpoint_path, dataset_root, result, device, reference_splits=(), timing=None,
+             *, model_factory=None, split="test", benchmark=True):
     from sklearn.metrics import accuracy_score, confusion_matrix, precision_recall_fscore_support
 
-    model, config, checkpoint = load_checkpoint(checkpoint_path, device)
+    model, config, checkpoint = load_checkpoint(checkpoint_path, device, model_factory=model_factory)
     mapping = checkpoint["class_to_idx"]
     classes = sorted(mapping, key=mapping.get)
-    test_set, audit = load_split(dataset_root, "test", config, mapping)
-    for split in reference_splits:
-        verify_disjoint(split, test_set)
+    test_set, audit = load_split(dataset_root, split, config, mapping)
+    for reference in reference_splits:
+        verify_disjoint(reference, test_set)
+    # Use the evaluation loader without the smoke-training validation limit.
     test_loader = make_loader(test_set, config, device, "test")
     test = run_epoch(model, test_loader, nn.CrossEntropyLoss(), device, collect_predictions=True)
 
@@ -501,34 +505,36 @@ def evaluate(checkpoint_path, dataset_root, result, device, reference_splits=(),
         "best_epoch": checkpoint.get("best_epoch"),
         "checkpoint_epoch": checkpoint.get("epoch", checkpoint.get("best_epoch")),
         "validation_accuracy": checkpoint["validation_accuracy"],
-        "validation_loss": checkpoint["validation_loss"], "test_data": str((dataset_root / "test").resolve()),
-        "test_data_audit": audit, "samples": test["samples"], "correct": test["correct"],
+        "validation_loss": checkpoint["validation_loss"], f"{split}_data": str((dataset_root / split).resolve()),
+        f"{split}_data_audit": audit, "samples": test["samples"], "correct": test["correct"],
         "loss": test["loss"], "top1_accuracy": float(accuracy_score(y_true, y_pred)),
         "macro_precision": float(precision), "macro_recall": float(recall), "macro_f1": float(f1),
         "parameters": sum(p.numel() for p in model.parameters()), "device": device_info(device),
-        "single_character_inference": benchmark_inference(model, device, config),
         "training_timing": timing,
     }
+    if benchmark:
+        metrics["single_character_inference"] = benchmark_inference(model, device, config)
 
     metrics_dir, figures = result / "metrics", result / "figures"
     metrics_dir.mkdir(parents=True, exist_ok=True)
     figures.mkdir(parents=True, exist_ok=True)
-    write_json(metrics_dir / "test_metrics.json", metrics)
+    write_json(metrics_dir / f"{split}_metrics.json", metrics)
     write_csv(metrics_dir / "per_class_accuracy.csv", ("character", "samples", "correct", "accuracy"),
               zip(classes, support, matrix.diagonal(), accuracies))
     write_csv(metrics_dir / "confusion_matrix.csv", ("true\\predicted", *classes),
               ((char, *row) for char, row in zip(classes, matrix)))
     write_csv(metrics_dir / "error_pairs.csv", ("char_a", "char_b", "a_predicted_as_b", "b_predicted_as_a", "total"), pairs)
-    plot_test_results(classes, matrix, accuracies, figures, chinese_tick_font(classes))
+    plot_test_results(classes, matrix, accuracies, figures, chinese_tick_font(classes), split)
 
-    print(f"Test Top-1: {metrics['top1_accuracy']:.2%}, macro F1: {f1:.4f}, device: {metrics['device']['name']}")
-    print(f"Batch-1 forward: {metrics['single_character_inference']['mean_ms']:.3f} ms (mean of 200)")
+    print(f"{split.title()} Top-1: {metrics['top1_accuracy']:.2%}, macro F1: {f1:.4f}, device: {metrics['device']['name']}")
+    if benchmark:
+        print(f"Batch-1 forward: {metrics['single_character_inference']['mean_ms']:.3f} ms (mean of 200)")
     for first, second, forward, reverse, _ in pairs[:5]:
         print(f"  {first} -> {second}: {forward}; {second} -> {first}: {reverse}")
     return metrics
 
 
-def train(dataset_root, result, best_path, config, device):
+def train(dataset_root, result, best_path, config, device, *, model_factory=None):
     weights_dir = best_path.parent
     if result.exists() or weights_dir.exists():
         raise FileExistsError("此运行已有结果或权重，请使用不同的 --run-name")
@@ -544,7 +550,7 @@ def train(dataset_root, result, best_path, config, device):
     train_loader = make_loader(train_set, config, device, "train")
     val_loader = make_loader(val_set, config, device, "val")
 
-    model = BasicCNN(len(train_set.classes), config.dropout)
+    model = (model_factory or BasicCNN)(len(train_set.classes), config.dropout)
     parameters, summary = model_summary(model, config)
     print(summary)
     model.to(device)
@@ -626,12 +632,14 @@ def train(dataset_root, result, best_path, config, device):
               "training_and_validation_wall_seconds": perf_counter() - started}
     write_json(result / "training_timing.json", timing)
     plot_history(history, figures)
-    evaluate(best_path, dataset_root, result, device, (train_set, val_set), timing)
+    metrics = evaluate(best_path, dataset_root, result, device, (train_set, val_set), timing,
+                       model_factory=model_factory)
     print(f"Results: {result}\nBest weights: {best_path}")
+    return metrics
 
 
-def predict_one(path, checkpoint_path, device):
-    model, config, checkpoint = load_checkpoint(checkpoint_path, device)
+def predict_one(path, checkpoint_path, device, *, model_factory=None):
+    model, config, checkpoint = load_checkpoint(checkpoint_path, device, model_factory=model_factory)
     classes = sorted(checkpoint["class_to_idx"], key=checkpoint["class_to_idx"].get)
     inputs = image_transform(config)(load_grayscale(path)).unsqueeze(0).to(device)
     model.eval()

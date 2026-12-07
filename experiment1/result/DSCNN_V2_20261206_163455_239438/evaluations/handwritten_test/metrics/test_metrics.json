@@ -1,0 +1,29 @@
+{
+  "run_type": "full",
+  "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\DSCNN_V2_20261206_163455_239438\\best_model_20261206_163455_239438.pth",
+  "best_epoch": 47,
+  "checkpoint_epoch": 47,
+  "validation_accuracy": 0.9665271966527197,
+  "validation_loss": 0.13771504837099977,
+  "test_data": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\dataset\\handwritten\\test",
+  "test_data_audit": {
+    "samples": 200,
+    "dark_border_images": 0
+  },
+  "samples": 200,
+  "correct": 199,
+  "loss": 0.07478871345520019,
+  "top1_accuracy": 0.995,
+  "macro_precision": 0.9954545454545455,
+  "macro_recall": 0.9949999999999999,
+  "macro_f1": 0.9949874686716791,
+  "parameters": 119444,
+  "device": {
+    "type": "cuda",
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_version": "2.15.0+cu132",
+    "cuda_version": "13.2",
+    "cpu_threads": 16
+  },
+  "training_timing": null
+}

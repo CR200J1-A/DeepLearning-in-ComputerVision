@@ -1,0 +1,15 @@
+{
+  "tag": "ln_bs128",
+  "norm_type": "ln",
+  "batch_size": 128,
+  "epochs": 50,
+  "parameters": 289460,
+  "best_epoch": 49,
+  "best_val_accuracy": 0.9232914923291492,
+  "best_val_loss": 0.3329945993888993,
+  "test_accuracy": 0.8935456831517183,
+  "test_loss": 0.37045298318151454,
+  "wall_seconds": 165.47054879999996,
+  "sec_per_epoch": 3.3094109759999992,
+  "val_acc_std_last20": 0.00723860040307045
+}

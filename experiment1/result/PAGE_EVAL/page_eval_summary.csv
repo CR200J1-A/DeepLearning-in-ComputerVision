@@ -1,0 +1,7 @@
+﻿split,model,gt_count,pred_count,tp,det_precision,det_recall,mean_iou,cls_correct_on_matched,detected_cls_accuracy,end_to_end_recall
+val,BasicCNN,200,198,195,0.9848,0.9750,0.9972,192,0.9846,0.9600
+val,SmallResNetV2,200,198,195,0.9848,0.9750,0.9972,190,0.9744,0.9500
+val,DS-CNN,200,198,195,0.9848,0.9750,0.9972,189,0.9692,0.9450
+test,BasicCNN,200,199,198,0.9950,0.9900,1.0000,198,1.0000,0.9900
+test,SmallResNetV2,200,199,198,0.9950,0.9900,1.0000,197,0.9949,0.9850
+test,DS-CNN,200,199,198,0.9950,0.9900,1.0000,197,0.9949,0.9850

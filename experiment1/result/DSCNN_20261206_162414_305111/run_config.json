@@ -1,5 +1,5 @@
 {
-  "model": "SmallResNetPool2x2",
+  "model": "DepthwiseSeparableCNN",
   "config": {
     "dataset": "CASIA-HWDB1.1",
     "expected_classes": 20,
@@ -48,7 +48,7 @@
   "scheduler": "CosineAnnealingLR",
   "loss_function": "CrossEntropyLoss",
   "checkpoint_interval": 10,
-  "best_model": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\RESNET_POOL2X2_20261205_181335\\best_model_20261205_181335.pth",
+  "best_model": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\DSCNN_20261206_162414_305111\\best_model_20261206_162414_305111.pth",
   "input_channels": 1,
   "activation": "ReLU",
   "normalize_mean": [
@@ -65,7 +65,7 @@
     "cuda_version": "13.2",
     "cpu_threads": 16
   },
-  "parameters": 318132,
+  "parameters": 38141,
   "train": {
     "samples": 4076,
     "dark_border_images": 0,

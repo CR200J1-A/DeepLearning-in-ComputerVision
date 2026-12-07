@@ -1,0 +1,15 @@
+{
+  "tag": "bn_bs8",
+  "norm_type": "bn",
+  "batch_size": 8,
+  "epochs": 50,
+  "parameters": 289460,
+  "best_epoch": 33,
+  "best_val_accuracy": 0.9776847977684798,
+  "best_val_loss": 0.08281485955919317,
+  "test_accuracy": 0.9639564124057,
+  "test_loss": 0.12603580022680794,
+  "wall_seconds": 244.22920200000044,
+  "sec_per_epoch": 4.884584040000009,
+  "val_acc_std_last20": 0.004987265914678574
+}

@@ -1,0 +1,80 @@
+{
+  "val": {
+    "detection": {
+      "gt_count": 200,
+      "pred_count": 198,
+      "tp": 195,
+      "fp": 3,
+      "fn": 5,
+      "precision": 0.9848484848484849,
+      "recall": 0.975,
+      "f1": 0.9798994974874371,
+      "mean_iou": 0.9972398345060216
+    },
+    "models": {
+      "BasicCNN": {
+        "matched_tp": 195,
+        "cls_correct_on_matched": 192,
+        "detected_cls_accuracy": 0.9846153846153847,
+        "end_to_end_recall": 0.96,
+        "end_to_end_precision": 0.9696969696969697,
+        "annotated_image": "val_BasicCNN_annotated.png"
+      },
+      "SmallResNetV2": {
+        "matched_tp": 195,
+        "cls_correct_on_matched": 190,
+        "detected_cls_accuracy": 0.9743589743589743,
+        "end_to_end_recall": 0.95,
+        "end_to_end_precision": 0.9595959595959596,
+        "annotated_image": "val_SmallResNetV2_annotated.png"
+      },
+      "DS-CNN": {
+        "matched_tp": 195,
+        "cls_correct_on_matched": 189,
+        "detected_cls_accuracy": 0.9692307692307692,
+        "end_to_end_recall": 0.945,
+        "end_to_end_precision": 0.9545454545454546,
+        "annotated_image": "val_DS-CNN_annotated.png"
+      }
+    }
+  },
+  "test": {
+    "detection": {
+      "gt_count": 200,
+      "pred_count": 199,
+      "tp": 198,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9949748743718593,
+      "recall": 0.99,
+      "f1": 0.9924812030075189,
+      "mean_iou": 1.0
+    },
+    "models": {
+      "BasicCNN": {
+        "matched_tp": 198,
+        "cls_correct_on_matched": 198,
+        "detected_cls_accuracy": 1.0,
+        "end_to_end_recall": 0.99,
+        "end_to_end_precision": 0.9949748743718593,
+        "annotated_image": "test_BasicCNN_annotated.png"
+      },
+      "SmallResNetV2": {
+        "matched_tp": 198,
+        "cls_correct_on_matched": 197,
+        "detected_cls_accuracy": 0.9949494949494949,
+        "end_to_end_recall": 0.985,
+        "end_to_end_precision": 0.9899497487437185,
+        "annotated_image": "test_SmallResNetV2_annotated.png"
+      },
+      "DS-CNN": {
+        "matched_tp": 198,
+        "cls_correct_on_matched": 197,
+        "detected_cls_accuracy": 0.9949494949494949,
+        "end_to_end_recall": 0.985,
+        "end_to_end_precision": 0.9899497487437185,
+        "annotated_image": "test_DS-CNN_annotated.png"
+      }
+    }
+  }
+}

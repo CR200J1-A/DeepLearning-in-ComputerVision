@@ -1,0 +1,5 @@
+﻿char_a,char_b,a_predicted_as_b,b_predicted_as_a,total
+木,本,5,0,5
+日,目,2,0,2
+十,士,1,0,1
+大,天,1,0,1

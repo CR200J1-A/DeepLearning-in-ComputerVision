@@ -1,0 +1,99 @@
+{
+  "model": "HOG+MLP",
+  "hog_dim": 1764,
+  "parameters": 488084,
+  "best_epoch": 6,
+  "best_val_accuracy": 0.9260808926080892,
+  "train_epochs_seconds": 5.046626200000901,
+  "hog_extract_train_seconds": 62.552926299998944,
+  "casia_test": {
+    "samples": 1193,
+    "correct": 1064,
+    "accuracy": 0.8918692372170998,
+    "macro_precision": 0.893671573913245,
+    "macro_recall": 0.8918624586012077,
+    "macro_f1": 0.8914426958146711,
+    "loss": 0.3392152786254883
+  },
+  "handwritten_val": {
+    "samples": 200,
+    "correct": 193,
+    "accuracy": 0.965,
+    "macro_precision": 0.9679545454545455,
+    "macro_recall": 0.9650000000000001,
+    "macro_f1": 0.9638890161154261,
+    "loss": 0.20822860300540924
+  },
+  "handwritten_test": {
+    "samples": 200,
+    "correct": 196,
+    "accuracy": 0.98,
+    "macro_precision": 0.9825757575757578,
+    "macro_recall": 0.9800000000000001,
+    "macro_f1": 0.9798739272423482,
+    "loss": 0.16894569993019104
+  },
+  "single_char_ms": {
+    "hog_mean_ms": 0.7952850000219769,
+    "mlp_mean_ms": 0.45109899994713487,
+    "total_mean_ms": 1.2463839999691118
+  },
+  "top_error_pairs": [
+    [
+      "日",
+      "目",
+      12,
+      3,
+      15
+    ],
+    [
+      "土",
+      "士",
+      6,
+      8,
+      14
+    ],
+    [
+      "木",
+      "本",
+      4,
+      6,
+      10
+    ],
+    [
+      "日",
+      "田",
+      5,
+      2,
+      7
+    ],
+    [
+      "三",
+      "二",
+      3,
+      2,
+      5
+    ],
+    [
+      "土",
+      "王",
+      3,
+      2,
+      5
+    ],
+    [
+      "大",
+      "太",
+      2,
+      3,
+      5
+    ],
+    [
+      "三",
+      "王",
+      2,
+      2,
+      4
+    ]
+  ]
+}
