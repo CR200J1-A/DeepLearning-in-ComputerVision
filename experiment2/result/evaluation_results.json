@@ -1,0 +1,540 @@
+{
+  "rnn": {
+    "model": "rnn",
+    "param_count": 13708109,
+    "best_epoch": 3,
+    "best_val_loss": 2.5709,
+    "avg_epoch_time_sec": 178.14,
+    "infer_ms_per_image": 3.634,
+    "bleu1": 67.51,
+    "bleu4": 24.07,
+    "length_buckets": {
+      "short": {
+        "count": 2172,
+        "bleu1": 65.65,
+        "bleu4": 23.16
+      },
+      "medium": {
+        "count": 2828,
+        "bleu1": 68.54,
+        "bleu4": 24.63
+      },
+      "long": {
+        "count": 0,
+        "bleu1": 0.0,
+        "bleu4": 0.0
+      }
+    },
+    "examples": [
+      {
+        "image_id": 9,
+        "file_name": "train2017/000000000009.jpg",
+        "prediction": "a lunch tray with a variety of food",
+        "references": [
+          "closeup of bins of food that include broccoli and bread",
+          "a meal is presented in brightly colored plastic trays",
+          "there are containers filled with different kinds of foods",
+          "colorful dishes holding meat vegetables fruit and bread",
+          "a bunch of trays that have different food"
+        ]
+      },
+      {
+        "image_id": 110,
+        "file_name": "train2017/000000000110.jpg",
+        "prediction": "a woman is holding a pizza in a box",
+        "references": [
+          "woman cutting pizza with fork and knife sitting next to young girl",
+          "a woman and child sitting at a table with a pizza in front of them",
+          "a lady and a child are sitting the lady is cutting pizza pieces",
+          "a woman cutting a pizza with a fork and knife",
+          "a woman cutting a pizza with a fork and knife"
+        ]
+      },
+      {
+        "image_id": 263,
+        "file_name": "train2017/000000000263.jpg",
+        "prediction": "a baby elephant standing next to a baby elephant",
+        "references": [
+          "a couple of elephants standing next to each other",
+          "one adult and one small elephant in a dry lot",
+          "adult elephant pushing a baby elephant with its leg",
+          "a couple of elephants playing with each other in their pen",
+          "a baby elephant tries to get on top of another elephant"
+        ]
+      },
+      {
+        "image_id": 508,
+        "file_name": "train2017/000000000508.jpg",
+        "prediction": "a snowy slope with a mountain in the background",
+        "references": [
+          "a scenic view of a snow covered mountain and clouds",
+          "snow that is on a hill overlooking mountains",
+          "sun peeks through the cloudy on top of a snowy mountain",
+          "a field covered in snow on top of a hillside",
+          "a sign stands on a snowy kill under a cloudy sky"
+        ]
+      },
+      {
+        "image_id": 536,
+        "file_name": "train2017/000000000536.jpg",
+        "prediction": "a woman and a woman are playing a video game",
+        "references": [
+          "three women in dresses with two talking on the phone",
+          "a group of beautiful young women standing around together",
+          "three women in purple dresses on their cellphones at the same time",
+          "two girls in dresses talk on mobile phones near a woman seated in a chair",
+          "three women are dressed up and on cell phones"
+        ]
+      },
+      {
+        "image_id": 544,
+        "file_name": "train2017/000000000544.jpg",
+        "prediction": "a batter is getting ready to swing at a pitch",
+        "references": [
+          "a baseball game is going on for the crowd",
+          "a baseball player holding a bat over the top of a base",
+          "the stands are packed as a baseball player in a gray uniform holds a bat as a catcher holds out his mitt",
+          "a man that has a baseball bat standing in the dirt",
+          "a man swinging a bat at a baseball on a field"
+        ]
+      },
+      {
+        "image_id": 575,
+        "file_name": "train2017/000000000575.jpg",
+        "prediction": "a cat laying on a rock with a pair of sneakers",
+        "references": [
+          "a close up of a cat laying on grass near a shoe",
+          "a cat is in the grass chewing on a shoestring",
+          "an image of a cat that is playing with a shoe",
+          "a cat playing with a shoe in a grassy field",
+          "the cat is laying in the grass next to a shoe"
+        ]
+      },
+      {
+        "image_id": 590,
+        "file_name": "train2017/000000000590.jpg",
+        "prediction": "a bathroom with a toilet and a sink",
+        "references": [
+          "a sink is shown with a mirror and lights",
+          "a bathroom wall that has been papered with newspapers",
+          "a photo of a high end white bathroom",
+          "a wall inside of a white room covered in lots of newspaper article clippings",
+          "a newspaper wallpaper in a very modern bathroom"
+        ]
+      },
+      {
+        "image_id": 634,
+        "file_name": "train2017/000000000634.jpg",
+        "prediction": "a man riding a skateboard on a ramp",
+        "references": [
+          "a young man riding a skateboard down a ramp",
+          "a person standing on a skateboard and skating at a park",
+          "a teenager riding a skateboard at a skate park",
+          "a man riding a skateboard on a ramp",
+          "a kid on a skate board riding on a ramp"
+        ]
+      },
+      {
+        "image_id": 795,
+        "file_name": "train2017/000000000795.jpg",
+        "prediction": "a train station with a train on the tracks",
+        "references": [
+          "many people are walking with suitcases in a train station",
+          "passengers are walking alongside a yellow train inside of a station",
+          "a couple of people just getting off of a train",
+          "a yellow train pulling into the train platform filled with people",
+          "a train passing through a station on the middle track"
+        ]
+      },
+      {
+        "image_id": 801,
+        "file_name": "train2017/000000000801.jpg",
+        "prediction": "a tall clock tower with a clock on it",
+        "references": [
+          "a very large clock tower on the side of a church",
+          "an old building with a clock at the top of it",
+          "the tall clock tower is built into the corner edge of the building",
+          "an old building has a clock tower with a weather vane",
+          "an old building s clock tower is being displayed"
+        ]
+      },
+      {
+        "image_id": 909,
+        "file_name": "train2017/000000000909.jpg",
+        "prediction": "a laptop computer sitting on top of a wooden table",
+        "references": [
+          "a computer is on a desk next to a mess",
+          "a desk with a computer monitor and a keyboard",
+          "a computer sitting on a desk with candy and drinks by it",
+          "crackers starburst and a bottle of water are on a desk next to a computer",
+          "a computer with an empty bottle cup and box of crackers beside it"
+        ]
+      },
+      {
+        "image_id": 965,
+        "file_name": "train2017/000000000965.jpg",
+        "prediction": "a person is laying on a snowboard in the snow",
+        "references": [
+          "a snowboarder in blue pants standing on his snowboard",
+          "a snowboarder resting by sitting down in the snow",
+          "a persons legs on a snowboard in the snow",
+          "a snowboarder laying down to show his legs and feet on the snowboard",
+          "a person s legs in the snow wearing a snowboard"
+        ]
+      },
+      {
+        "image_id": 974,
+        "file_name": "train2017/000000000974.jpg",
+        "prediction": "a man and a woman riding on top of a dirt bike",
+        "references": [
+          "an elephant with a man and three children on its back drinking water in the jungle",
+          "a man riding on and elephants neck and guiding it while children ride on a seat behind him",
+          "a group of people ride atop of an elephant",
+          "a guide and three people riding an elephant",
+          "a few people riding on an elephants back"
+        ]
+      },
+      {
+        "image_id": 1006,
+        "file_name": "train2017/000000001006.jpg",
+        "prediction": "a woman in a dress holding a cell phone",
+        "references": [
+          "man on cell phone standing on street corner in house slippers",
+          "a man wearing a leather jacket shorts and oversized slippers",
+          "a man in slippers standing on the side of the street talking on a cell phone",
+          "a person stading on a city street in shorts and slippers",
+          "a man standing on the sidewalk in his underwear wearing animal slippers"
+        ]
+      },
+      {
+        "image_id": 1108,
+        "file_name": "train2017/000000001108.jpg",
+        "prediction": "a man is skateboarding in the middle of a skate park",
+        "references": [
+          "a man performing a trick on a skateboard",
+          "a man attempts a jump on his skateboard",
+          "the skateboarder is concentrating on his latest trick",
+          "a man in a plaid shirt does a trick on a skateboard",
+          "a man is jumping in the air on a skateboard"
+        ]
+      },
+      {
+        "image_id": 1180,
+        "file_name": "train2017/000000001180.jpg",
+        "prediction": "a woman is holding a birthday cake with lit candles",
+        "references": [
+          "a woman standing over a sheet cake sitting on top of a table",
+          "a lady is having a celebration and looking at her cake",
+          "a lady in a hat standing in front of a big cake",
+          "a woman wearing a hat while looking at a cake",
+          "a woman in a silly hat cuts the cake"
+        ]
+      },
+      {
+        "image_id": 1200,
+        "file_name": "train2017/000000001200.jpg",
+        "prediction": "a person flying a kite on a beach",
+        "references": [
+          "people are standing in the sand on the beach flying a kite",
+          "three people on a beach one is flying a kite",
+          "three people on a beach fly a kite above them",
+          "people with a parasail on a smooth beach",
+          "three people on a beach flying a large kite"
+        ]
+      },
+      {
+        "image_id": 1264,
+        "file_name": "train2017/000000001264.jpg",
+        "prediction": "a bunch of items that are sitting on a table",
+        "references": [
+          "many cosmetic items are arranged next to a map",
+          "assortment of traveling items displayed on wooden table",
+          "several items are displayed that might commonly be found in a woman s purse",
+          "a table topped with personal items and electronics",
+          "several items on a table for going on a hike or camping"
+        ]
+      },
+      {
+        "image_id": 1375,
+        "file_name": "train2017/000000001375.jpg",
+        "prediction": "a woman is holding a tennis racket on a tennis court",
+        "references": [
+          "a woman in the middle of swinging a tennis racket",
+          "a tennis player swings her tennis racquet on the court",
+          "a person hitting a ball on a tennis court",
+          "the tennis player in a pink shirt is extending her racket",
+          "a women that has a tennis racket in her hand"
+        ]
+      }
+    ]
+  },
+  "lstm": {
+    "model": "lstm",
+    "param_count": 15939917,
+    "best_epoch": 3,
+    "best_val_loss": 2.353,
+    "avg_epoch_time_sec": 178.96,
+    "infer_ms_per_image": 3.682,
+    "bleu1": 70.43,
+    "bleu4": 26.8,
+    "length_buckets": {
+      "short": {
+        "count": 2172,
+        "bleu1": 68.83,
+        "bleu4": 25.75
+      },
+      "medium": {
+        "count": 2828,
+        "bleu1": 71.09,
+        "bleu4": 27.37
+      },
+      "long": {
+        "count": 0,
+        "bleu1": 0.0,
+        "bleu4": 0.0
+      }
+    },
+    "examples": [
+      {
+        "image_id": 9,
+        "file_name": "train2017/000000000009.jpg",
+        "prediction": "a tray with a variety of food on it",
+        "references": [
+          "closeup of bins of food that include broccoli and bread",
+          "a meal is presented in brightly colored plastic trays",
+          "there are containers filled with different kinds of foods",
+          "colorful dishes holding meat vegetables fruit and bread",
+          "a bunch of trays that have different food"
+        ]
+      },
+      {
+        "image_id": 110,
+        "file_name": "train2017/000000000110.jpg",
+        "prediction": "a woman is eating a slice of pizza",
+        "references": [
+          "woman cutting pizza with fork and knife sitting next to young girl",
+          "a woman and child sitting at a table with a pizza in front of them",
+          "a lady and a child are sitting the lady is cutting pizza pieces",
+          "a woman cutting a pizza with a fork and knife",
+          "a woman cutting a pizza with a fork and knife"
+        ]
+      },
+      {
+        "image_id": 263,
+        "file_name": "train2017/000000000263.jpg",
+        "prediction": "two elephants standing next to each other in a zoo",
+        "references": [
+          "a couple of elephants standing next to each other",
+          "one adult and one small elephant in a dry lot",
+          "adult elephant pushing a baby elephant with its leg",
+          "a couple of elephants playing with each other in their pen",
+          "a baby elephant tries to get on top of another elephant"
+        ]
+      },
+      {
+        "image_id": 508,
+        "file_name": "train2017/000000000508.jpg",
+        "prediction": "a snow covered mountain with a mountain in the background",
+        "references": [
+          "a scenic view of a snow covered mountain and clouds",
+          "snow that is on a hill overlooking mountains",
+          "sun peeks through the cloudy on top of a snowy mountain",
+          "a field covered in snow on top of a hillside",
+          "a sign stands on a snowy kill under a cloudy sky"
+        ]
+      },
+      {
+        "image_id": 536,
+        "file_name": "train2017/000000000536.jpg",
+        "prediction": "a group of people standing in a living room",
+        "references": [
+          "three women in dresses with two talking on the phone",
+          "a group of beautiful young women standing around together",
+          "three women in purple dresses on their cellphones at the same time",
+          "two girls in dresses talk on mobile phones near a woman seated in a chair",
+          "three women are dressed up and on cell phones"
+        ]
+      },
+      {
+        "image_id": 544,
+        "file_name": "train2017/000000000544.jpg",
+        "prediction": "a baseball player holding a bat on a field",
+        "references": [
+          "a baseball game is going on for the crowd",
+          "a baseball player holding a bat over the top of a base",
+          "the stands are packed as a baseball player in a gray uniform holds a bat as a catcher holds out his mitt",
+          "a man that has a baseball bat standing in the dirt",
+          "a man swinging a bat at a baseball on a field"
+        ]
+      },
+      {
+        "image_id": 575,
+        "file_name": "train2017/000000000575.jpg",
+        "prediction": "a cat laying on the ground with a shoe",
+        "references": [
+          "a close up of a cat laying on grass near a shoe",
+          "a cat is in the grass chewing on a shoestring",
+          "an image of a cat that is playing with a shoe",
+          "a cat playing with a shoe in a grassy field",
+          "the cat is laying in the grass next to a shoe"
+        ]
+      },
+      {
+        "image_id": 590,
+        "file_name": "train2017/000000000590.jpg",
+        "prediction": "a bathroom with a white toilet and a sink",
+        "references": [
+          "a sink is shown with a mirror and lights",
+          "a bathroom wall that has been papered with newspapers",
+          "a photo of a high end white bathroom",
+          "a wall inside of a white room covered in lots of newspaper article clippings",
+          "a newspaper wallpaper in a very modern bathroom"
+        ]
+      },
+      {
+        "image_id": 634,
+        "file_name": "train2017/000000000634.jpg",
+        "prediction": "a man riding a skateboard on a ramp",
+        "references": [
+          "a young man riding a skateboard down a ramp",
+          "a person standing on a skateboard and skating at a park",
+          "a teenager riding a skateboard at a skate park",
+          "a man riding a skateboard on a ramp",
+          "a kid on a skate board riding on a ramp"
+        ]
+      },
+      {
+        "image_id": 795,
+        "file_name": "train2017/000000000795.jpg",
+        "prediction": "a group of people standing on a train platform",
+        "references": [
+          "many people are walking with suitcases in a train station",
+          "passengers are walking alongside a yellow train inside of a station",
+          "a couple of people just getting off of a train",
+          "a yellow train pulling into the train platform filled with people",
+          "a train passing through a station on the middle track"
+        ]
+      },
+      {
+        "image_id": 801,
+        "file_name": "train2017/000000000801.jpg",
+        "prediction": "a tall brick clock tower with a clock on it",
+        "references": [
+          "a very large clock tower on the side of a church",
+          "an old building with a clock at the top of it",
+          "the tall clock tower is built into the corner edge of the building",
+          "an old building has a clock tower with a weather vane",
+          "an old building s clock tower is being displayed"
+        ]
+      },
+      {
+        "image_id": 909,
+        "file_name": "train2017/000000000909.jpg",
+        "prediction": "a computer and a cup of coffee sitting on a desk",
+        "references": [
+          "a computer is on a desk next to a mess",
+          "a desk with a computer monitor and a keyboard",
+          "a computer sitting on a desk with candy and drinks by it",
+          "crackers starburst and a bottle of water are on a desk next to a computer",
+          "a computer with an empty bottle cup and box of crackers beside it"
+        ]
+      },
+      {
+        "image_id": 965,
+        "file_name": "train2017/000000000965.jpg",
+        "prediction": "a person is standing in the snow with a snowboard",
+        "references": [
+          "a snowboarder in blue pants standing on his snowboard",
+          "a snowboarder resting by sitting down in the snow",
+          "a persons legs on a snowboard in the snow",
+          "a snowboarder laying down to show his legs and feet on the snowboard",
+          "a person s legs in the snow wearing a snowboard"
+        ]
+      },
+      {
+        "image_id": 974,
+        "file_name": "train2017/000000000974.jpg",
+        "prediction": "a man and woman are riding on the back of an elephant",
+        "references": [
+          "an elephant with a man and three children on its back drinking water in the jungle",
+          "a man riding on and elephants neck and guiding it while children ride on a seat behind him",
+          "a group of people ride atop of an elephant",
+          "a guide and three people riding an elephant",
+          "a few people riding on an elephants back"
+        ]
+      },
+      {
+        "image_id": 1006,
+        "file_name": "train2017/000000001006.jpg",
+        "prediction": "a man in a black shirt and jeans is talking on a phone",
+        "references": [
+          "man on cell phone standing on street corner in house slippers",
+          "a man wearing a leather jacket shorts and oversized slippers",
+          "a man in slippers standing on the side of the street talking on a cell phone",
+          "a person stading on a city street in shorts and slippers",
+          "a man standing on the sidewalk in his underwear wearing animal slippers"
+        ]
+      },
+      {
+        "image_id": 1108,
+        "file_name": "train2017/000000001108.jpg",
+        "prediction": "a man in a skateboard jumping over a ramp",
+        "references": [
+          "a man performing a trick on a skateboard",
+          "a man attempts a jump on his skateboard",
+          "the skateboarder is concentrating on his latest trick",
+          "a man in a plaid shirt does a trick on a skateboard",
+          "a man is jumping in the air on a skateboard"
+        ]
+      },
+      {
+        "image_id": 1180,
+        "file_name": "train2017/000000001180.jpg",
+        "prediction": "a woman in a white dress standing next to a table",
+        "references": [
+          "a woman standing over a sheet cake sitting on top of a table",
+          "a lady is having a celebration and looking at her cake",
+          "a lady in a hat standing in front of a big cake",
+          "a woman wearing a hat while looking at a cake",
+          "a woman in a silly hat cuts the cake"
+        ]
+      },
+      {
+        "image_id": 1200,
+        "file_name": "train2017/000000001200.jpg",
+        "prediction": "a person flying a kite on the beach",
+        "references": [
+          "people are standing in the sand on the beach flying a kite",
+          "three people on a beach one is flying a kite",
+          "three people on a beach fly a kite above them",
+          "people with a parasail on a smooth beach",
+          "three people on a beach flying a large kite"
+        ]
+      },
+      {
+        "image_id": 1264,
+        "file_name": "train2017/000000001264.jpg",
+        "prediction": "a pile of luggage sitting next to a pile of luggage",
+        "references": [
+          "many cosmetic items are arranged next to a map",
+          "assortment of traveling items displayed on wooden table",
+          "several items are displayed that might commonly be found in a woman s purse",
+          "a table topped with personal items and electronics",
+          "several items on a table for going on a hike or camping"
+        ]
+      },
+      {
+        "image_id": 1375,
+        "file_name": "train2017/000000001375.jpg",
+        "prediction": "a woman holding a tennis racquet on a tennis court",
+        "references": [
+          "a woman in the middle of swinging a tennis racket",
+          "a tennis player swings her tennis racquet on the court",
+          "a person hitting a ball on a tennis court",
+          "the tennis player in a pink shirt is extending her racket",
+          "a women that has a tennis racket in her hand"
+        ]
+      }
+    ]
+  }
+}

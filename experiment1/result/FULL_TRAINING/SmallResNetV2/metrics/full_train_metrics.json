@@ -1,0 +1,37 @@
+{
+  "model": "SmallResNetV2",
+  "train_samples": 4793,
+  "epochs": 50,
+  "parameters": 698420,
+  "train_seconds": 203.45186999999987,
+  "sec_per_epoch": 4.069037399999997,
+  "single_char_mean_ms": 1.8285995000064759,
+  "casia_test": {
+    "samples": 1193,
+    "correct": 1155,
+    "accuracy": 0.9681475272422464,
+    "macro_precision": 0.9683908515432067,
+    "macro_recall": 0.9681779661016948,
+    "macro_f1": 0.968088305244374,
+    "loss": 0.12830523378391379
+  },
+  "handwritten_val": {
+    "samples": 200,
+    "correct": 199,
+    "accuracy": 0.995,
+    "macro_precision": 0.9954545454545455,
+    "macro_recall": 0.9949999999999999,
+    "macro_f1": 0.9949874686716791,
+    "loss": 0.023506137132644652
+  },
+  "handwritten_test": {
+    "samples": 200,
+    "correct": 200,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "loss": 0.004022739827632904
+  },
+  "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\FULL_TRAINING\\SmallResNetV2\\SmallResNetV2_full_epoch50.pth"
+}

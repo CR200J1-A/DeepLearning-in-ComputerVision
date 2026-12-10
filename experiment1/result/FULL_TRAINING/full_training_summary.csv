@@ -1,0 +1,5 @@
+﻿model,train_samples,parameters,train_seconds,casia_test_acc,casia_test_f1,hw_val_acc,hw_test_acc,single_char_mean_ms
+BasicCNN,4793,289460,198.52,0.9623,0.9622,0.9800,1.0000,0.836
+SmallResNetV2,4793,698420,203.45,0.9681,0.9681,0.9950,1.0000,1.829
+DS-CNN,4793,119444,193.18,0.9547,0.9545,0.9650,0.9950,0.999
+HOG+MLP,4793,488084,5.27,0.9011,0.9008,0.9550,0.9850,N/A

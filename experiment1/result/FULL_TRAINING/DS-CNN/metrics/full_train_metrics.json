@@ -1,0 +1,37 @@
+{
+  "model": "DS-CNN",
+  "train_samples": 4793,
+  "epochs": 50,
+  "parameters": 119444,
+  "train_seconds": 193.17634499999986,
+  "sec_per_epoch": 3.863526899999997,
+  "single_char_mean_ms": 0.9992669999974169,
+  "casia_test": {
+    "samples": 1193,
+    "correct": 1139,
+    "accuracy": 0.9547359597652976,
+    "macro_precision": 0.9553253878843468,
+    "macro_recall": 0.9547452756672511,
+    "macro_f1": 0.9544837331858856,
+    "loss": 0.15649113251397515
+  },
+  "handwritten_val": {
+    "samples": 200,
+    "correct": 193,
+    "accuracy": 0.965,
+    "macro_precision": 0.9746212121212121,
+    "macro_recall": 0.9644444444444445,
+    "macro_f1": 0.963205712490946,
+    "loss": 0.11688470840454102
+  },
+  "handwritten_test": {
+    "samples": 200,
+    "correct": 199,
+    "accuracy": 0.995,
+    "macro_precision": 0.9954545454545455,
+    "macro_recall": 0.9949999999999999,
+    "macro_f1": 0.9949874686716791,
+    "loss": 0.07556529998779297
+  },
+  "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\FULL_TRAINING\\DS-CNN\\DS-CNN_full_epoch50.pth"
+}

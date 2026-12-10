@@ -1,0 +1,37 @@
+{
+  "model": "HOG+MLP",
+  "train_samples": 4793,
+  "epochs": 50,
+  "parameters": 488084,
+  "train_seconds": 5.274970100000246,
+  "sec_per_epoch": 0.10549940200000492,
+  "single_char_mean_ms": null,
+  "casia_test": {
+    "samples": 1193,
+    "correct": 1075,
+    "accuracy": 0.901089689857502,
+    "macro_precision": 0.9014858012118685,
+    "macro_recall": 0.9010291252678744,
+    "macro_f1": 0.9007641369360119,
+    "loss": 0.39557406306266785
+  },
+  "handwritten_val": {
+    "samples": 200,
+    "correct": 191,
+    "accuracy": 0.955,
+    "macro_precision": 0.9593939393939394,
+    "macro_recall": 0.9550000000000001,
+    "macro_f1": 0.9527281215516508,
+    "loss": 0.10913066565990448
+  },
+  "handwritten_test": {
+    "samples": 200,
+    "correct": 197,
+    "accuracy": 0.985,
+    "macro_precision": 0.9863636363636366,
+    "macro_recall": 0.985,
+    "macro_f1": 0.9849624060150376,
+    "loss": 0.0764027088880539
+  },
+  "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1\\models\\FULL_TRAINING\\HOG_MLP\\HOG_MLP_full_epoch50.pth"
+}

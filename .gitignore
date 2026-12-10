@@ -2,3 +2,8 @@
 /.vscode
 /experiment1/dataset/CASIA-HWDB1.1/processed_dataset
 /experiment1/code/__pycache__
+/experiment2/dataset
+/experiment1_revised/dataset
+/experiment2/code/__pycache__
+/experiment2/result/checkpoints
+*.pt
