@@ -1,0 +1,5464 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "国",
+      "points": [
+        [
+          108.0,
+          143.0
+        ],
+        [
+          165.0,
+          219.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          196.0,
+          138.0
+        ],
+        [
+          283.0,
+          207.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "集",
+      "points": [
+        [
+          300.0,
+          132.0
+        ],
+        [
+          359.0,
+          225.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "团",
+      "points": [
+        [
+          399.0,
+          142.0
+        ],
+        [
+          447.0,
+          211.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "通",
+      "points": [
+        [
+          487.0,
+          136.0
+        ],
+        [
+          545.0,
+          214.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "过",
+      "points": [
+        [
+          584.0,
+          147.0
+        ],
+        [
+          643.0,
+          215.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "系",
+      "points": [
+        [
+          701.0,
+          127.0
+        ],
+        [
+          751.0,
+          199.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "统",
+      "points": [
+        [
+          771.0,
+          126.0
+        ],
+        [
+          848.0,
+          196.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "大",
+      "points": [
+        [
+          884.0,
+          136.0
+        ],
+        [
+          930.0,
+          189.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "数",
+      "points": [
+        [
+          951.0,
+          127.0
+        ],
+        [
+          1018.0,
+          193.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "据",
+      "points": [
+        [
+          1037.0,
+          137.0
+        ],
+        [
+          1108.0,
+          207.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "和",
+      "points": [
+        [
+          1134.0,
+          135.0
+        ],
+        [
+          1197.0,
+          197.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "市",
+      "points": [
+        [
+          1231.0,
+          126.0
+        ],
+        [
+          1274.0,
+          201.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "场",
+      "points": [
+        [
+          1308.0,
+          133.0
+        ],
+        [
+          1369.0,
+          195.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "调",
+      "points": [
+        [
+          1394.0,
+          132.0
+        ],
+        [
+          1454.0,
+          189.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "研",
+      "points": [
+        [
+          1469.0,
+          137.0
+        ],
+        [
+          1533.0,
+          202.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "科",
+      "points": [
+        [
+          1575.0,
+          134.0
+        ],
+        [
+          1631.0,
+          206.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "学",
+      "points": [
+        [
+          1657.0,
+          127.0
+        ],
+        [
+          1706.0,
+          200.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "分",
+      "points": [
+        [
+          1733.0,
+          132.0
+        ],
+        [
+          1773.0,
+          191.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "析",
+      "points": [
+        [
+          1803.0,
+          127.0
+        ],
+        [
+          1865.0,
+          200.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "人",
+      "points": [
+        [
+          1900.0,
+          131.0
+        ],
+        [
+          1941.0,
+          178.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "员",
+      "points": [
+        [
+          1970.0,
+          120.0
+        ],
+        [
+          2010.0,
+          181.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "和",
+      "points": [
+        [
+          2031.0,
+          117.0
+        ],
+        [
+          2091.0,
+          179.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "货",
+      "points": [
+        [
+          2094.0,
+          112.0
+        ],
+        [
+          2157.0,
+          184.0
+        ]
+      ],
+      "group_id": 1,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "物",
+      "points": [
+        [
+          107.0,
+          262.0
+        ],
+        [
+          169.0,
+          326.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "流",
+      "points": [
+        [
+          218.0,
+          259.0
+        ],
+        [
+          286.0,
+          324.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "动",
+      "points": [
+        [
+          309.0,
+          267.0
+        ],
+        [
+          367.0,
+          322.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "规",
+      "points": [
+        [
+          401.0,
+          263.0
+        ],
+        [
+          479.0,
+          316.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "律",
+      "points": [
+        [
+          497.0,
+          260.0
+        ],
+        [
+          546.0,
+          327.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "统",
+      "points": [
+        [
+          593.0,
+          245.0
+        ],
+        [
+          660.0,
+          313.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "筹",
+      "points": [
+        [
+          699.0,
+          244.0
+        ],
+        [
+          741.0,
+          319.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "运",
+      "points": [
+        [
+          792.0,
+          247.0
+        ],
+        [
+          844.0,
+          306.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "用",
+      "points": [
+        [
+          879.0,
+          244.0
+        ],
+        [
+          925.0,
+          308.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "新",
+      "points": [
+        [
+          960.0,
+          243.0
+        ],
+        [
+          1022.0,
+          310.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "增",
+      "points": [
+        [
+          1050.0,
+          238.0
+        ],
+        [
+          1114.0,
+          302.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "线",
+      "points": [
+        [
+          1145.0,
+          236.0
+        ],
+        [
+          1200.0,
+          308.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "路",
+      "points": [
+        [
+          1228.0,
+          237.0
+        ],
+        [
+          1284.0,
+          306.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          1321.0,
+          233.0
+        ],
+        [
+          1361.0,
+          303.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "站",
+      "points": [
+        [
+          1389.0,
+          238.0
+        ],
+        [
+          1451.0,
+          292.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "装",
+      "points": [
+        [
+          1486.0,
+          230.0
+        ],
+        [
+          1537.0,
+          301.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "备",
+      "points": [
+        [
+          1570.0,
+          235.0
+        ],
+        [
+          1618.0,
+          290.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "等",
+      "points": [
+        [
+          1655.0,
+          227.0
+        ],
+        [
+          1700.0,
+          293.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "运",
+      "points": [
+        [
+          1729.0,
+          231.0
+        ],
+        [
+          1777.0,
+          292.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "输",
+      "points": [
+        [
+          1800.0,
+          225.0
+        ],
+        [
+          1880.0,
+          295.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "资",
+      "points": [
+        [
+          1914.0,
+          223.0
+        ],
+        [
+          1962.0,
+          287.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "源",
+      "points": [
+        [
+          1981.0,
+          223.0
+        ],
+        [
+          2042.0,
+          285.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "对",
+      "points": [
+        [
+          2064.0,
+          221.0
+        ],
+        [
+          2105.0,
+          273.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "全",
+      "points": [
+        [
+          2122.0,
+          219.0
+        ],
+        [
+          2164.0,
+          274.0
+        ]
+      ],
+      "group_id": 2,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "国",
+      "points": [
+        [
+          107.0,
+          368.0
+        ],
+        [
+          154.0,
+          428.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          193.0,
+          358.0
+        ],
+        [
+          266.0,
+          420.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "路",
+      "points": [
+        [
+          294.0,
+          364.0
+        ],
+        [
+          360.0,
+          423.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "客",
+      "points": [
+        [
+          403.0,
+          353.0
+        ],
+        [
+          451.0,
+          426.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "货",
+      "points": [
+        [
+          486.0,
+          357.0
+        ],
+        [
+          527.0,
+          430.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          562.0,
+          370.0
+        ],
+        [
+          609.0,
+          434.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          636.0,
+          366.0
+        ],
+        [
+          673.0,
+          432.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "开",
+      "points": [
+        [
+          701.0,
+          371.0
+        ],
+        [
+          734.0,
+          430.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          760.0,
+          369.0
+        ],
+        [
+          806.0,
+          424.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "方",
+      "points": [
+        [
+          841.0,
+          366.0
+        ],
+        [
+          880.0,
+          424.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "案",
+      "points": [
+        [
+          909.0,
+          358.0
+        ],
+        [
+          967.0,
+          432.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "进",
+      "points": [
+        [
+          996.0,
+          373.0
+        ],
+        [
+          1053.0,
+          425.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          1067.0,
+          368.0
+        ],
+        [
+          1118.0,
+          433.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "了",
+      "points": [
+        [
+          1151.0,
+          370.0
+        ],
+        [
+          1177.0,
+          429.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "优",
+      "points": [
+        [
+          1224.0,
+          363.0
+        ],
+        [
+          1283.0,
+          418.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "化",
+      "points": [
+        [
+          1310.0,
+          366.0
+        ],
+        [
+          1362.0,
+          417.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "调",
+      "points": [
+        [
+          1389.0,
+          361.0
+        ],
+        [
+          1446.0,
+          419.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "整",
+      "points": [
+        [
+          1472.0,
+          344.0
+        ],
+        [
+          1528.0,
+          421.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "着",
+      "points": [
+        [
+          1567.0,
+          341.0
+        ],
+        [
+          1610.0,
+          410.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "力",
+      "points": [
+        [
+          1646.0,
+          353.0
+        ],
+        [
+          1687.0,
+          402.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "构",
+      "points": [
+        [
+          1725.0,
+          345.0
+        ],
+        [
+          1781.0,
+          413.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "建",
+      "points": [
+        [
+          1812.0,
+          342.0
+        ],
+        [
+          1864.0,
+          397.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "层",
+      "points": [
+        [
+          1890.0,
+          342.0
+        ],
+        [
+          1932.0,
+          402.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "次",
+      "points": [
+        [
+          1958.0,
+          345.0
+        ],
+        [
+          2018.0,
+          393.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "清",
+      "points": [
+        [
+          2036.0,
+          336.0
+        ],
+        [
+          2086.0,
+          398.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "昕",
+      "points": [
+        [
+          2108.0,
+          337.0
+        ],
+        [
+          2164.0,
+          399.0
+        ]
+      ],
+      "group_id": 3,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "便",
+      "points": [
+        [
+          109.0,
+          475.0
+        ],
+        [
+          165.0,
+          535.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "民",
+      "points": [
+        [
+          212.0,
+          472.0
+        ],
+        [
+          249.0,
+          533.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "友",
+      "points": [
+        [
+          290.0,
+          471.0
+        ],
+        [
+          338.0,
+          527.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "好",
+      "points": [
+        [
+          371.0,
+          471.0
+        ],
+        [
+          430.0,
+          521.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "的",
+      "points": [
+        [
+          470.0,
+          466.0
+        ],
+        [
+          518.0,
+          531.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "现",
+      "points": [
+        [
+          546.0,
+          472.0
+        ],
+        [
+          611.0,
+          526.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "代",
+      "points": [
+        [
+          645.0,
+          474.0
+        ],
+        [
+          698.0,
+          527.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "化",
+      "points": [
+        [
+          729.0,
+          473.0
+        ],
+        [
+          780.0,
+          520.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          801.0,
+          471.0
+        ],
+        [
+          867.0,
+          524.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "路",
+      "points": [
+        [
+          892.0,
+          475.0
+        ],
+        [
+          953.0,
+          530.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "运",
+      "points": [
+        [
+          993.0,
+          473.0
+        ],
+        [
+          1039.0,
+          531.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "输",
+      "points": [
+        [
+          1070.0,
+          465.0
+        ],
+        [
+          1145.0,
+          532.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "产",
+      "points": [
+        [
+          1178.0,
+          466.0
+        ],
+        [
+          1216.0,
+          534.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "品",
+      "points": [
+        [
+          1245.0,
+          470.0
+        ],
+        [
+          1299.0,
+          523.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "体",
+      "points": [
+        [
+          1325.0,
+          469.0
+        ],
+        [
+          1374.0,
+          530.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "系",
+      "points": [
+        [
+          1398.0,
+          467.0
+        ],
+        [
+          1444.0,
+          526.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "更",
+      "points": [
+        [
+          1484.0,
+          466.0
+        ],
+        [
+          1532.0,
+          525.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "好",
+      "points": [
+        [
+          1550.0,
+          470.0
+        ],
+        [
+          1605.0,
+          516.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "地",
+      "points": [
+        [
+          1627.0,
+          464.0
+        ],
+        [
+          1696.0,
+          510.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "服",
+      "points": [
+        [
+          1715.0,
+          465.0
+        ],
+        [
+          1783.0,
+          519.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "务",
+      "points": [
+        [
+          1792.0,
+          459.0
+        ],
+        [
+          1836.0,
+          523.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "经",
+      "points": [
+        [
+          1879.0,
+          452.0
+        ],
+        [
+          1931.0,
+          508.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "济",
+      "points": [
+        [
+          1957.0,
+          457.0
+        ],
+        [
+          2006.0,
+          528.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "社",
+      "points": [
+        [
+          2026.0,
+          452.0
+        ],
+        [
+          2088.0,
+          502.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "会",
+      "points": [
+        [
+          2113.0,
+          457.0
+        ],
+        [
+          2154.0,
+          505.0
+        ]
+      ],
+      "group_id": 4,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "发",
+      "points": [
+        [
+          105.0,
+          575.0
+        ],
+        [
+          149.0,
+          636.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "展",
+      "points": [
+        [
+          189.0,
+          572.0
+        ],
+        [
+          241.0,
+          642.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "和",
+      "points": [
+        [
+          279.0,
+          573.0
+        ],
+        [
+          334.0,
+          629.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "人",
+      "points": [
+        [
+          369.0,
+          579.0
+        ],
+        [
+          417.0,
+          620.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "民",
+      "points": [
+        [
+          456.0,
+          572.0
+        ],
+        [
+          491.0,
+          631.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "群",
+      "points": [
+        [
+          522.0,
+          565.0
+        ],
+        [
+          589.0,
+          638.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "众",
+      "points": [
+        [
+          628.0,
+          568.0
+        ],
+        [
+          679.0,
+          620.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "出",
+      "points": [
+        [
+          702.0,
+          563.0
+        ],
+        [
+          747.0,
+          621.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          776.0,
+          567.0
+        ],
+        [
+          830.0,
+          623.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "一",
+      "points": [
+        [
+          878.0,
+          586.0
+        ],
+        [
+          905.0,
+          596.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "是",
+      "points": [
+        [
+          934.0,
+          557.0
+        ],
+        [
+          991.0,
+          625.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "优",
+      "points": [
+        [
+          1024.0,
+          571.0
+        ],
+        [
+          1082.0,
+          623.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "化",
+      "points": [
+        [
+          1105.0,
+          574.0
+        ],
+        [
+          1166.0,
+          619.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "干",
+      "points": [
+        [
+          1184.0,
+          573.0
+        ],
+        [
+          1247.0,
+          623.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "线",
+      "points": [
+        [
+          1243.0,
+          569.0
+        ],
+        [
+          1304.0,
+          626.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "高",
+      "points": [
+        [
+          1340.0,
+          553.0
+        ],
+        [
+          1386.0,
+          623.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          1419.0,
+          556.0
+        ],
+        [
+          1486.0,
+          619.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          1505.0,
+          570.0
+        ],
+        [
+          1555.0,
+          623.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          1576.0,
+          564.0
+        ],
+        [
+          1615.0,
+          623.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "开",
+      "points": [
+        [
+          1633.0,
+          571.0
+        ],
+        [
+          1665.0,
+          626.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          1692.0,
+          571.0
+        ],
+        [
+          1742.0,
+          618.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "方",
+      "points": [
+        [
+          1768.0,
+          572.0
+        ],
+        [
+          1805.0,
+          624.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "案",
+      "points": [
+        [
+          1838.0,
+          558.0
+        ],
+        [
+          1892.0,
+          622.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "促",
+      "points": [
+        [
+          1941.0,
+          567.0
+        ],
+        [
+          2004.0,
+          621.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "进",
+      "points": [
+        [
+          2019.0,
+          569.0
+        ],
+        [
+          2074.0,
+          619.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "区",
+      "points": [
+        [
+          2093.0,
+          569.0
+        ],
+        [
+          2143.0,
+          612.0
+        ]
+      ],
+      "group_id": 5,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "域",
+      "points": [
+        [
+          100.0,
+          673.0
+        ],
+        [
+          163.0,
+          736.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "人",
+      "points": [
+        [
+          190.0,
+          681.0
+        ],
+        [
+          240.0,
+          724.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "员",
+      "points": [
+        [
+          276.0,
+          674.0
+        ],
+        [
+          320.0,
+          737.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "往",
+      "points": [
+        [
+          357.0,
+          677.0
+        ],
+        [
+          410.0,
+          729.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "来",
+      "points": [
+        [
+          435.0,
+          672.0
+        ],
+        [
+          477.0,
+          731.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "和",
+      "points": [
+        [
+          507.0,
+          679.0
+        ],
+        [
+          567.0,
+          725.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "经",
+      "points": [
+        [
+          621.0,
+          663.0
+        ],
+        [
+          673.0,
+          723.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "济",
+      "points": [
+        [
+          703.0,
+          661.0
+        ],
+        [
+          756.0,
+          727.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "交",
+      "points": [
+        [
+          787.0,
+          659.0
+        ],
+        [
+          830.0,
+          716.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "流",
+      "points": [
+        [
+          856.0,
+          663.0
+        ],
+        [
+          918.0,
+          723.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "依",
+      "points": [
+        [
+          958.0,
+          656.0
+        ],
+        [
+          1026.0,
+          711.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "托",
+      "points": [
+        [
+          1061.0,
+          657.0
+        ],
+        [
+          1123.0,
+          705.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "日",
+      "points": [
+        [
+          1150.0,
+          664.0
+        ],
+        [
+          1183.0,
+          708.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "益",
+      "points": [
+        [
+          1213.0,
+          653.0
+        ],
+        [
+          1267.0,
+          708.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "完",
+      "points": [
+        [
+          1298.7869796028554,
+          639.8142139937083
+        ],
+        [
+          1370.0,
+          710.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "善",
+      "points": [
+        [
+          1377.1590320757095,
+          637.5961370369293
+        ],
+        [
+          1425.0,
+          710.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "的",
+      "points": [
+        [
+          1460.0,
+          650.0
+        ],
+        [
+          1516.0,
+          706.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "高",
+      "points": [
+        [
+          1537.5999319493833,
+          637.5961370369293
+        ],
+        [
+          1594.0,
+          711.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "速",
+      "points": [
+        [
+          1623.0,
+          654.0
+        ],
+        [
+          1676.0,
+          713.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          1695.0,
+          652.0
+        ],
+        [
+          1760.0,
+          711.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "路",
+      "points": [
+        [
+          1775.0,
+          659.0
+        ],
+        [
+          1832.0,
+          707.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "网",
+      "points": [
+        [
+          1867.0,
+          660.0
+        ],
+        [
+          1915.0,
+          701.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "布",
+      "points": [
+        [
+          1949.0,
+          649.0
+        ],
+        [
+          1996.0,
+          705.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "局",
+      "points": [
+        [
+          2023.0,
+          649.0
+        ],
+        [
+          2071.0,
+          704.0
+        ]
+      ],
+      "group_id": 6,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "优",
+      "points": [
+        [
+          101.0,
+          778.0
+        ],
+        [
+          159.0,
+          830.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "化",
+      "points": [
+        [
+          184.0,
+          779.0
+        ],
+        [
+          237.0,
+          829.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "主",
+      "points": [
+        [
+          277.0,
+          767.0
+        ],
+        [
+          319.0,
+          825.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "要",
+      "points": [
+        [
+          361.0,
+          763.0
+        ],
+        [
+          416.0,
+          830.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "干",
+      "points": [
+        [
+          430.0,
+          769.0
+        ],
+        [
+          468.0,
+          825.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "线",
+      "points": [
+        [
+          505.0,
+          764.0
+        ],
+        [
+          558.0,
+          821.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "高",
+      "points": [
+        [
+          596.0,
+          752.0
+        ],
+        [
+          649.0,
+          822.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          676.0,
+          756.0
+        ],
+        [
+          745.0,
+          812.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          766.0,
+          764.0
+        ],
+        [
+          816.0,
+          818.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          835.0,
+          754.0
+        ],
+        [
+          871.0,
+          818.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "开",
+      "points": [
+        [
+          897.0,
+          758.0
+        ],
+        [
+          936.0,
+          812.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          967.0,
+          751.0
+        ],
+        [
+          1022.0,
+          806.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "方",
+      "points": [
+        [
+          1062.0,
+          749.0
+        ],
+        [
+          1100.0,
+          804.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "案",
+      "points": [
+        [
+          1128.3647334236769,
+          727.0585742936782
+        ],
+        [
+          1192.0,
+          801.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "统",
+      "points": [
+        [
+          1236.0,
+          724.0
+        ],
+        [
+          1304.0,
+          793.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "筹",
+      "points": [
+        [
+          1337.0,
+          722.0
+        ],
+        [
+          1380.0,
+          806.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "本",
+      "points": [
+        [
+          1416.7147378049333,
+          724.8404973368994
+        ],
+        [
+          1472.0,
+          787.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "线",
+      "points": [
+        [
+          1489.911277378637,
+          720.4043434233416
+        ],
+        [
+          1549.799355211667,
+          792.1221650258591
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "与",
+      "points": [
+        [
+          1569.7620478226772,
+          734.4521641496077
+        ],
+        [
+          1609.0,
+          785.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "跨",
+      "points": [
+        [
+          1625.9533307277427,
+          727.0585742936782
+        ],
+        [
+          1696.0,
+          791.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "线",
+      "points": [
+        [
+          1711.7189730565265,
+          725.5798563224922
+        ],
+        [
+          1781.2187177022654,
+          792.8615240114519
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "中",
+      "points": [
+        [
+          1796.7452563997176,
+          719.6649844377484
+        ],
+        [
+          1837.0,
+          788.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "长",
+      "points": [
+        [
+          1864.0269240886773,
+          725.5798563224922
+        ],
+        [
+          1920.2182069937428,
+          793.6008829970451
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "途",
+      "points": [
+        [
+          1940.9202585903458,
+          727.7979332792711
+        ],
+        [
+          1996.0,
+          794.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "与",
+      "points": [
+        [
+          2016.3348751208284,
+          726.3192153080851
+        ],
+        [
+          2068.0900041123355,
+          793.6008829970451
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "短",
+      "points": [
+        [
+          2090.2707736801244,
+          725.5798563224922
+        ],
+        [
+          2154.0,
+          779.0
+        ]
+      ],
+      "group_id": 7,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "途",
+      "points": [
+        [
+          107.0,
+          864.0
+        ],
+        [
+          181.0,
+          922.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "出",
+      "points": [
+        [
+          197.0,
+          865.0
+        ],
+        [
+          239.0,
+          918.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          269.0,
+          866.0
+        ],
+        [
+          310.0,
+          927.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "需",
+      "points": [
+        [
+          355.0,
+          860.0
+        ],
+        [
+          404.0,
+          930.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "求",
+      "points": [
+        [
+          432.0,
+          866.0
+        ],
+        [
+          479.0,
+          919.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "科",
+      "points": [
+        [
+          510.0,
+          866.0
+        ],
+        [
+          564.0,
+          926.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "学",
+      "points": [
+        [
+          591.0,
+          859.0
+        ],
+        [
+          638.0,
+          921.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "制",
+      "points": [
+        [
+          669.0,
+          866.0
+        ],
+        [
+          722.0,
+          927.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "定",
+      "points": [
+        [
+          746.0,
+          861.0
+        ],
+        [
+          806.0,
+          925.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          826.0,
+          863.0
+        ],
+        [
+          873.0,
+          912.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          897.0,
+          858.0
+        ],
+        [
+          933.0,
+          920.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "运",
+      "points": [
+        [
+          961.0,
+          859.0
+        ],
+        [
+          1007.0,
+          919.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          1029.0,
+          860.0
+        ],
+        [
+          1077.0,
+          913.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "径",
+      "points": [
+        [
+          1099.0,
+          853.0
+        ],
+        [
+          1158.0,
+          908.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "路",
+      "points": [
+        [
+          1178.0,
+          857.0
+        ],
+        [
+          1242.0,
+          917.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "停",
+      "points": [
+        [
+          1278.0,
+          853.0
+        ],
+        [
+          1332.0,
+          922.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "站",
+      "points": [
+        [
+          1352.0,
+          859.0
+        ],
+        [
+          1411.0,
+          910.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "方",
+      "points": [
+        [
+          1440.0,
+          855.0
+        ],
+        [
+          1476.0,
+          915.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "案",
+      "points": [
+        [
+          1495.0,
+          853.0
+        ],
+        [
+          1552.0,
+          923.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "和",
+      "points": [
+        [
+          1577.0,
+          859.0
+        ],
+        [
+          1639.0,
+          912.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "到",
+      "points": [
+        [
+          1665.0,
+          851.0
+        ],
+        [
+          1719.0,
+          911.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "发",
+      "points": [
+        [
+          1749.0,
+          855.0
+        ],
+        [
+          1795.0,
+          907.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "时",
+      "points": [
+        [
+          1824.0,
+          856.0
+        ],
+        [
+          1875.0,
+          911.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "刻",
+      "points": [
+        [
+          1893.0,
+          850.0
+        ],
+        [
+          1952.0,
+          910.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "在",
+      "points": [
+        [
+          1981.0,
+          850.0
+        ],
+        [
+          2038.0,
+          900.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "出",
+      "points": [
+        [
+          2055.0,
+          850.0
+        ],
+        [
+          2102.0,
+          900.0
+        ]
+      ],
+      "group_id": 8,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          109.0,
+          959.0
+        ],
+        [
+          157.0,
+          1019.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "需",
+      "points": [
+        [
+          191.0,
+          954.0
+        ],
+        [
+          243.0,
+          1029.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "求",
+      "points": [
+        [
+          279.0,
+          963.0
+        ],
+        [
+          321.0,
+          1017.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "旺",
+      "points": [
+        [
+          354.0,
+          969.0
+        ],
+        [
+          422.0,
+          1013.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "盛",
+      "points": [
+        [
+          442.0,
+          955.0
+        ],
+        [
+          503.0,
+          1021.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "的",
+      "points": [
+        [
+          521.0,
+          966.0
+        ],
+        [
+          573.0,
+          1028.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "区",
+      "points": [
+        [
+          607.0,
+          965.0
+        ],
+        [
+          653.0,
+          1012.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "间",
+      "points": [
+        [
+          676.0,
+          964.0
+        ],
+        [
+          722.0,
+          1021.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "扩",
+      "points": [
+        [
+          754.0,
+          956.0
+        ],
+        [
+          809.1142101677253,
+          1020.1292852104502
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "充",
+      "points": [
+        [
+          823.0,
+          957.0
+        ],
+        [
+          874.0,
+          1015.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "运",
+      "points": [
+        [
+          899.0,
+          960.0
+        ],
+        [
+          959.7434592714881,
+          1026.6783829975702
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "能",
+      "points": [
+        [
+          968.0,
+          958.0
+        ],
+        [
+          1034.4031740446574,
+          1022.7489243252983
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "增",
+      "points": [
+        [
+          1066.0,
+          961.0
+        ],
+        [
+          1135.0,
+          1029.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "加",
+      "points": [
+        [
+          1165.0,
+          973.0
+        ],
+        [
+          1230.3238201393947,
+          1031.0731691584565
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "中",
+      "points": [
+        [
+          1260.0,
+          968.0
+        ],
+        [
+          1299.0,
+          1034.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "间",
+      "points": [
+        [
+          1327.0,
+          970.0
+        ],
+        [
+          1380.4136942147666,
+          1035.5093230720142
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "站",
+      "points": [
+        [
+          1406.0,
+          968.0
+        ],
+        [
+          1465.0,
+          1022.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "停",
+      "points": [
+        [
+          1492.0,
+          964.0
+        ],
+        [
+          1550.0,
+          1028.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "站",
+      "points": [
+        [
+          1568.0,
+          966.0
+        ],
+        [
+          1633.0,
+          1016.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "提",
+      "points": [
+        [
+          1665.0,
+          960.0
+        ],
+        [
+          1741.0,
+          1022.0
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "升",
+      "points": [
+        [
+          1744.9148718847437,
+          945.2979484033972
+        ],
+        [
+          1801.9148718847437,
+          1029.2979484033972
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "干",
+      "points": [
+        [
+          1807.3935898559293,
+          944.516025360176
+        ],
+        [
+          1862.3935898559293,
+          1031.516025360176
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "线",
+      "points": [
+        [
+          1869.4787179711861,
+          942.7341023169547
+        ],
+        [
+          1932.4787179711861,
+          1030.7341023169547
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "高",
+      "points": [
+        [
+          1955.7393589855933,
+          927.7766663745831
+        ],
+        [
+          2005.7393589855933,
+          1030.776666374583
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          2024.7393589855928,
+          925.3830765186533
+        ],
+        [
+          2104.739358985593,
+          1023.3830765186533
+        ]
+      ],
+      "group_id": 9,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "辐",
+      "points": [
+        [
+          98.0,
+          1067.0
+        ],
+        [
+          163.0,
+          1130.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "射",
+      "points": [
+        [
+          180.0,
+          1067.0
+        ],
+        [
+          239.0,
+          1126.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "效",
+      "points": [
+        [
+          271.0,
+          1060.0
+        ],
+        [
+          332.0,
+          1115.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "应",
+      "points": [
+        [
+          357.0,
+          1055.0
+        ],
+        [
+          405.0,
+          1112.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "促",
+      "points": [
+        [
+          450.0,
+          1058.0
+        ],
+        [
+          508.0,
+          1108.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "进",
+      "points": [
+        [
+          527.0,
+          1058.0
+        ],
+        [
+          587.5079549398596,
+          1123.4417840079525
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "人",
+      "points": [
+        [
+          601.0,
+          1057.0
+        ],
+        [
+          650.0,
+          1101.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "员",
+      "points": [
+        [
+          680.0,
+          1050.0
+        ],
+        [
+          722.0,
+          1110.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "跨",
+      "points": [
+        [
+          754.0,
+          1046.0
+        ],
+        [
+          818.8300016557787,
+          1112.4671705778073
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "区",
+      "points": [
+        [
+          840.0,
+          1050.0
+        ],
+        [
+          889.2385605452823,
+          1105.0557433262804
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "域",
+      "points": [
+        [
+          907.0,
+          1046.0
+        ],
+        [
+          974.6125013849837,
+          1114.747609732123
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "流",
+      "points": [
+        [
+          987.0,
+          1046.0
+        ],
+        [
+          1055.5680913631982,
+          1121.018817406492
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "动",
+      "points": [
+        [
+          1069.0,
+          1050.0
+        ],
+        [
+          1145.0753281700972,
+          1120.7337625122022
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "京",
+      "points": [
+        [
+          1178.0,
+          1046.0
+        ],
+        [
+          1219.0,
+          1108.0
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "沪",
+      "points": [
+        [
+          1254.0,
+          1046.0
+        ],
+        [
+          1298.149806403552,
+          1117.8832135693074
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "高",
+      "points": [
+        [
+          1331.643756482567,
+          1041.34597445258
+        ],
+        [
+          1380.9582531946483,
+          1112.609698024952
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "铁",
+      "points": [
+        [
+          1406.0,
+          1047.0
+        ],
+        [
+          1482.4377955617058,
+          1108.191347163465
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          1494.0,
+          1054.0
+        ],
+        [
+          1551.2785525326171,
+          1126.0072780565579
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          1563.0,
+          1048.0
+        ],
+        [
+          1613.4205194877254,
+          1115.6027744149915
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "将",
+      "points": [
+        [
+          1628.0,
+          1050.0
+        ],
+        [
+          1693.235889888782,
+          1114.4625548378335
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "全",
+      "points": [
+        [
+          1726.0,
+          1046.0
+        ],
+        [
+          1777.0420288098915,
+          1106.481017797728
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "部",
+      "points": [
+        [
+          1794.7154322558395,
+          1037.2126784853826
+        ],
+        [
+          1852.2965209023162,
+          1114.177499943544
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "采",
+      "points": [
+        [
+          1873.6756379740277,
+          1037.7827882739614
+        ],
+        [
+          1934.9624402462673,
+          1104.200578643412
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "用",
+      "points": [
+        [
+          1947.8717156573675,
+          1037.7274000287932
+        ],
+        [
+          2001.9503404042966,
+          1102.7753041719645
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "复",
+      "points": [
+        [
+          2015.6915382593265,
+          1025.2979484033967
+        ],
+        [
+          2085.392486977659,
+          1105.748426703346
+        ]
+      ],
+      "group_id": 10,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "兴",
+      "points": [
+        [
+          108.0,
+          1158.0
+        ],
+        [
+          151.0,
+          1205.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "号",
+      "points": [
+        [
+          189.0,
+          1147.0
+        ],
+        [
+          234.0,
+          1206.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          264.0,
+          1151.0
+        ],
+        [
+          317.0,
+          1210.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          345.0,
+          1146.0
+        ],
+        [
+          385.0,
+          1211.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "担",
+      "points": [
+        [
+          416.0,
+          1150.0
+        ],
+        [
+          473.2009423297751,
+          1214.5168227334436
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "当",
+      "points": [
+        [
+          489.0,
+          1150.0
+        ],
+        [
+          528.0,
+          1206.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "并",
+      "points": [
+        [
+          558.0,
+          1145.0
+        ],
+        [
+          602.1882819957682,
+          1220.6455029606675
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "按",
+      "points": [
+        [
+          634.0,
+          1149.0
+        ],
+        [
+          704.0,
+          1202.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "时",
+      "points": [
+        [
+          731.0,
+          1145.0
+        ],
+        [
+          787.1889083896456,
+          1213.0915482619962
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "速",
+      "points": [
+        [
+          804.0,
+          1145.0
+        ],
+        [
+          862.0,
+          1205.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "公",
+      "points": [
+        [
+          886.0,
+          1145.0
+        ],
+        [
+          929.0,
+          1196.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "里",
+      "points": [
+        [
+          957.0,
+          1145.0
+        ],
+        [
+          1001.0,
+          1196.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "高",
+      "points": [
+        [
+          1035.4345059513946,
+          1128.3265965540518
+        ],
+        [
+          1090.4345059513946,
+          1218.3265965540518
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "标",
+      "points": [
+        [
+          1113.8551646828685,
+          1127.8967063426308
+        ],
+        [
+          1183.557738899178,
+          1207.5329778233513
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "运",
+      "points": [
+        [
+          1192.0,
+          1146.0
+        ],
+        [
+          1249.0,
+          1202.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          1253.0,
+          1145.0
+        ],
+        [
+          1302.0,
+          1202.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "平",
+      "points": [
+        [
+          1340.7655130998305,
+          1137.124418933848
+        ],
+        [
+          1380.0,
+          1202.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "均",
+      "points": [
+        [
+          1407.75341325786,
+          1132.2784857309266
+        ],
+        [
+          1463.0,
+          1194.0
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "旅",
+      "points": [
+        [
+          1493.710329365737,
+          1128.1817612369205
+        ],
+        [
+          1566.9565717185387,
+          1193.2802331088767
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          1582.0,
+          1128.1817612369202
+        ],
+        [
+          1632.2341425108316,
+          1196.1307820517718
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "速",
+      "points": [
+        [
+          1652.0046157399736,
+          1124.1909927168674
+        ],
+        [
+          1712.7621501476117,
+          1195.418144816048
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "度",
+      "points": [
+        [
+          1727.149451057105,
+          1120.485279091104
+        ],
+        [
+          1802.5544418488003,
+          1203.3996818561536
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "达",
+      "points": [
+        [
+          1814.5747255285528,
+          1123.335828033999
+        ],
+        [
+          1879.2342084126724,
+          1186.0113333044949
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "到",
+      "points": [
+        [
+          1894.5701097885787,
+          1111.3635224738405
+        ],
+        [
+          1947.0772732535704,
+          1183.1607843616
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "全",
+      "points": [
+        [
+          1978.5608783086323,
+          1111.078467579551
+        ],
+        [
+          2043.7108824177067,
+          1174.4666100857705
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "部",
+      "points": [
+        [
+          2061.1448353171313,
+          1109.938248002393
+        ],
+        [
+          2123.8113077130524,
+          1191.8549586374295
+        ]
+      ],
+      "group_id": 11,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "为",
+      "points": [
+        [
+          105.0,
+          1232.0
+        ],
+        [
+          144.0,
+          1296.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "字",
+      "points": [
+        [
+          189.0,
+          1232.0
+        ],
+        [
+          243.0,
+          1297.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "头",
+      "points": [
+        [
+          261.0,
+          1239.0
+        ],
+        [
+          319.0,
+          1286.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          349.0,
+          1237.0
+        ],
+        [
+          399.0,
+          1292.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          427.0,
+          1232.0
+        ],
+        [
+          464.0,
+          1295.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "北",
+      "points": [
+        [
+          494.0,
+          1239.0
+        ],
+        [
+          554.0,
+          1293.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "京",
+      "points": [
+        [
+          584.0,
+          1232.0
+        ],
+        [
+          626.0,
+          1297.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "南",
+      "points": [
+        [
+          660.0,
+          1233.0
+        ],
+        [
+          707.0,
+          1305.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "至",
+      "points": [
+        [
+          742.0,
+          1232.0
+        ],
+        [
+          791.0,
+          1290.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "上",
+      "points": [
+        [
+          811.0,
+          1238.0
+        ],
+        [
+          856.0,
+          1286.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "海",
+      "points": [
+        [
+          879.0,
+          1232.0
+        ],
+        [
+          936.0,
+          1295.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "虹",
+      "points": [
+        [
+          960.0,
+          1235.0
+        ],
+        [
+          1030.0,
+          1290.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "桥",
+      "points": [
+        [
+          1046.0,
+          1232.0
+        ],
+        [
+          1106.0,
+          1304.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "首",
+      "points": [
+        [
+          1145.0,
+          1232.0
+        ],
+        [
+          1182.0,
+          1291.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "次",
+      "points": [
+        [
+          1205.0,
+          1238.0
+        ],
+        [
+          1257.0,
+          1289.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "开",
+      "points": [
+        [
+          1284.0,
+          1236.0
+        ],
+        [
+          1322.0,
+          1290.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "行",
+      "points": [
+        [
+          1349.0,
+          1233.0
+        ],
+        [
+          1402.0,
+          1296.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "一",
+      "points": [
+        [
+          1440.0,
+          1245.0
+        ],
+        [
+          1471.0,
+          1254.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "站",
+      "points": [
+        [
+          1498.400869641917,
+          1216.7972618877595
+        ],
+        [
+          1566.0,
+          1272.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "直",
+      "points": [
+        [
+          1580.3541517501449,
+          1211.5237463434041
+        ],
+        [
+          1643.0,
+          1271.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "达",
+      "points": [
+        [
+          1655.893698736859,
+          1217.5098991234834
+        ],
+        [
+          1718.0,
+          1278.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "列",
+      "points": [
+        [
+          1734.5688495607574,
+          1217.2248442291936
+        ],
+        [
+          1796.0,
+          1280.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "车",
+      "points": [
+        [
+          1817.0922414575641,
+          1219.790338277799
+        ],
+        [
+          1856.0,
+          1284.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "两",
+      "points": [
+        [
+          1898.6179412243578,
+          1216.3696795463252
+        ],
+        [
+          1941.0,
+          1272.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "地",
+      "points": [
+        [
+          1970.166719691019,
+          1216.3696795463252
+        ],
+        [
+          2043.0,
+          1269.0
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "间",
+      "points": [
+        [
+          2058.5839570085,
+          1204.9197850424985
+        ],
+        [
+          2117.8251549329734,
+          1272.8105486156437
+        ]
+      ],
+      "group_id": 12,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "source.jpg",
+  "imageData": null,
+  "imageHeight": 3056,
+  "imageWidth": 2305
+}

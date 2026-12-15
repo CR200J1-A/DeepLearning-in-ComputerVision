@@ -1,0 +1,46 @@
+{
+  "signature": {
+    "model": "torchvision.resnet50",
+    "weights": "IMAGENET1K_V2",
+    "weights_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+    "torch_version": "2.15.0+cu132",
+    "torchvision_version": "0.29.2+cu132",
+    "feature_dim": 2048,
+    "feature_dtype": "float32",
+    "inference_precision": "fp16",
+    "preprocessing": {
+      "rgb": true,
+      "crop_size": 224,
+      "resize_size": [
+        232
+      ],
+      "interpolation": "InterpolationMode.BILINEAR",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "antialias": true
+    },
+    "split": "val",
+    "annotation_sha256": "afe3b30e403dd7f228e2373023abbd60042a6e10ec6874d3652df034d289ebb9",
+    "selected_ids_sha256": "650f780b44aa5a9b65c66ecb0a7ea5345919bb427ea4e6ef8dd42bd3083351b8",
+    "image_directory": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment2\\dataset\\coco2017\\val2017"
+  },
+  "status": "complete",
+  "created_at": "2026-12-15T13:54:06.058550+00:00",
+  "total_images": 5000,
+  "successful_images": 5000,
+  "failed_images": 0,
+  "shards": 3,
+  "elapsed_seconds_this_run": 34.74613849999878,
+  "newly_extracted_this_run": 5000,
+  "seconds_per_new_image": 0.006949227699999756,
+  "images_per_second": 143.9008826837024,
+  "updated_at": "2026-12-15T13:54:41.072302+00:00"
+}

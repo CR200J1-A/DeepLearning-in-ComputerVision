@@ -1,0 +1,21 @@
+{
+  "data": "/home/ubuntu/casia_20261212_2255/dataset/CASIA-HWDB1.1",
+  "handwritten": "/home/ubuntu/casia_20261212_2255/dataset/handwritten",
+  "output": "result/resnet",
+  "models": [
+    "resnet"
+  ],
+  "epochs": 50,
+  "batch_size": 128,
+  "image_size": 64,
+  "workers": 6,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "val_ratio": 0.15,
+  "official_weight": 0.5,
+  "seed": 42,
+  "device": "cuda",
+  "smoke": false,
+  "smoke_samples": 128,
+  "resume": null
+}

@@ -1,0 +1,6 @@
+Verified resnet
+Verified dscnn
+Verified basic
+Verified basic
+Verified resnet
+Verified dscnn

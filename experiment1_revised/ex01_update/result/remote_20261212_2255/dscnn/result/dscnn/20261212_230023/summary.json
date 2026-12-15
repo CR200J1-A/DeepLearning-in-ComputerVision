@@ -1,0 +1,23 @@
+{
+  "selected_model": "dscnn",
+  "models": {
+    "dscnn": {
+      "best_epoch": 38,
+      "best_selection_score": 0.9000123457404634,
+      "parameters": 623766,
+      "training_seconds": 2987.89904932199
+    }
+  },
+  "official_test": {
+    "loss": 0.29361108727182506,
+    "accuracy": 0.9244411428181089,
+    "correct": 216530,
+    "samples": 234228
+  },
+  "handwritten_test": {
+    "loss": 0.4283864243535806,
+    "accuracy": 0.8973509933774835,
+    "correct": 271,
+    "samples": 302
+  }
+}

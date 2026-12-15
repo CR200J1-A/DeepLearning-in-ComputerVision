@@ -116,7 +116,10 @@
 
 == 实验流程
 
-［在此处插入实验流程图，例如：数据准备与 CNN 特征缓存 → 词表构建 → tanh RNN / LSTM 并行训练 → 公开测试集 BLEU 评估与自摄测试图定性分析。］
+#figure(
+  image("figures/experiment2_pipeline.svg", width: 90%),
+  caption: [图像描述生成与双解码器对比实验流程],
+) <fig:experiment2-pipeline>
 
 = 实验数据与可视化
 

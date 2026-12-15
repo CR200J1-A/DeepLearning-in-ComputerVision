@@ -1,0 +1,23 @@
+{
+  "selected_model": "resnet",
+  "models": {
+    "resnet": {
+      "best_epoch": 21,
+      "best_selection_score": 0.9008171168931984,
+      "parameters": 1202294,
+      "training_seconds": 2964.462282007007
+    }
+  },
+  "official_test": {
+    "loss": 0.21566515708381986,
+    "accuracy": 0.9461721058114316,
+    "correct": 221620,
+    "samples": 234228
+  },
+  "handwritten_test": {
+    "loss": 0.3519952490629739,
+    "accuracy": 0.8841059602649006,
+    "correct": 267,
+    "samples": 302
+  }
+}

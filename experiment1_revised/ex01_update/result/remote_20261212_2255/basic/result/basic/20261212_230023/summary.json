@@ -1,0 +1,23 @@
+{
+  "selected_model": "basic",
+  "models": {
+    "basic": {
+      "best_epoch": 15,
+      "best_selection_score": 0.8852930839910371,
+      "parameters": 793334,
+      "training_seconds": 3531.565321853006
+    }
+  },
+  "official_test": {
+    "loss": 0.3268699149102411,
+    "accuracy": 0.9146984988985092,
+    "correct": 214248,
+    "samples": 234228
+  },
+  "handwritten_test": {
+    "loss": 0.507516033207344,
+    "accuracy": 0.8708609271523179,
+    "correct": 263,
+    "samples": 302
+  }
+}

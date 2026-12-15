@@ -1,0 +1,17 @@
+﻿2026-12-12T16:00:49+00:00
+logs/basic.log
+鏈€缁堟ā鍨?basic: official_test=91.470%, handwritten_test=87.086%
+缁撴灉锛?home/ubuntu/casia_20261212_2255/result/basic/20261212_230023
+logs/dscnn.log
+鏈€缁堟ā鍨?dscnn: official_test=92.444%, handwritten_test=89.735%
+缁撴灉锛?home/ubuntu/casia_20261212_2255/result/dscnn/20261212_230023
+logs/prepare.log
+2026-12-12T23:50:30+08:00 finished dscnn
+2026-12-12T23:59:34+08:00 finished basic
+logs/resnet.log
+鏈€缁堟ā鍨?resnet: official_test=94.617%, handwritten_test=88.411%
+缁撴灉锛?home/ubuntu/casia_20261212_2255/result/resnet/20261212_230023
+69faef78f3cac70a6c18416085d72c0eb0a97505bd87a7a341d8ed8a51414552  basic.tar
+526c21d0cac1dd026da1bba90e9f8ccb47aca8b8a3cd64a7ea1ce33a7ac42bfd  resnet.tar
+ddd767c51aec1efdf0e9a9b19a094162556e63336840bd5bbf24530f9b5b9514  dscnn.tar
+CHECKED

@@ -1,117 +1,147 @@
-"""使用冻结的 ImageNet 预训练 ResNet50（AMP 混合精度）提取并缓存全部 COCO 2017 图像的 2048 维 FP16 特征。"""
-
+﻿"""Extract resumable, indexed, float32 ResNet50 feature shards."""
 import argparse
+import hashlib
 import json
+import os
+import time
+from datetime import datetime, timezone
 from pathlib import Path
-from time import perf_counter
 
-from PIL import Image
 import torch
-from torch import nn
-from torch.utils.data import DataLoader, Dataset
-from torchvision import models, transforms
+from torch.utils.data import DataLoader
+from tqdm import tqdm
+from coco_feature_extractor import CocoImages, collate, selected_images, sha256
+from feature_dataset import scan_cache
+from resnet_encoder import ResNetEncoder
+
+HERE = Path(__file__).resolve().parent
 
 
-class ImageListDataset(Dataset):
-    def __init__(self, records, coco_dir: Path, transform):
-        self.records = records
-        self.coco_dir = coco_dir
-        self.transform = transform
-
-    def __len__(self):
-        return len(self.records)
-
-    def __getitem__(self, idx):
-        rec = self.records[idx]
-        with Image.open(self.coco_dir / rec["file_name"]) as img:
-            tensor = self.transform(img.convert("RGB"))
-        return rec["image_id"], tensor
-
-
-def build_resnet50_encoder(device):
-    weights = models.ResNet50_Weights.IMAGENET1K_V2
-    model = models.resnet50(weights=weights)
-    model.fc = nn.Identity()
-    for p in model.parameters():
-        p.requires_grad = False
-    model.eval().to(device)
-    return model
-
-
-def extract_split(encoder, samples_path: Path, coco_dir: Path, out_path: Path, batch_size: int, num_workers: int, device):
-    if out_path.is_file():
-        print(f"[Skip] {out_path.name} already exists.", flush=True)
-        return
-
-    records = json.loads(samples_path.read_text(encoding="utf-8"))
-    transform = transforms.Compose([
-        transforms.Resize((224, 224)),
-        transforms.ToTensor(),
-        transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
-    ])
-    dataset = ImageListDataset(records, coco_dir, transform)
-    loader = DataLoader(
-        dataset,
-        batch_size=batch_size,
-        shuffle=False,
-        num_workers=num_workers,
-        pin_memory=(device.type == "cuda"),
-        persistent_workers=(num_workers > 0),
-    )
-
-    n = len(records)
-    features = torch.empty((n, 2048), dtype=torch.float16)
-    image_ids = torch.empty((n,), dtype=torch.long)
-
-    t0 = perf_counter()
-    offset = 0
-    with torch.no_grad():
-        for batch_idx, (ids, imgs) in enumerate(loader):
-            imgs = imgs.to(device, non_blocking=True)
-            with torch.amp.autocast("cuda", enabled=(device.type == "cuda")):
-                feats = encoder(imgs)
-            bs = feats.shape[0]
-            features[offset : offset + bs] = feats.to(torch.float16).cpu()
-            image_ids[offset : offset + bs] = ids
-            offset += bs
-            if (batch_idx + 1) % 200 == 0 or offset == n:
-                elapsed = perf_counter() - t0
-                print(
-                    f"  [{out_path.stem}] {offset}/{n} ({offset / n:.1%}) "
-                    f"elapsed={elapsed:.1f}s ({offset / max(1e-6, elapsed):.1f} img/s)",
-                    flush=True,
-                )
-
-    id_to_idx = {int(img_id): i for i, img_id in enumerate(image_ids.tolist())}
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    torch.save({"image_ids": image_ids, "id_to_idx": id_to_idx, "features": features}, out_path)
-    print(f"[Saved] {out_path} ({features.shape}, {out_path.stat().st_size / 1024**2:.1f} MB)", flush=True)
+def atomic_json(path, data):
+    path = Path(path)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, path)
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--coco-dir", type=Path, default=Path(__file__).resolve().parents[1] / "dataset" / "coco2017")
-    parser.add_argument("--data-dir", type=Path, default=Path(__file__).resolve().parents[1] / "result" / "data")
-    parser.add_argument("--out-dir", type=Path, default=Path(__file__).resolve().parents[1] / "result" / "features")
-    parser.add_argument("--batch-size", type=int, default=32)
-    parser.add_argument("--workers", type=int, default=4)
-    args = parser.parse_args()
-
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--config", type=Path, default=HERE / "configs/feature_extraction.yaml")
+    p.add_argument("--split", required=True, choices=("train", "val", "test"))
+    for name in ("batch_size", "num_workers", "image_size", "shard_size"):
+        p.add_argument("--" + name, "--" + name.replace("_", "-"), type=int)
+    p.add_argument("--precision", choices=("fp32", "fp16", "bf16"))
+    p.add_argument("--weights", choices=("IMAGENET1K_V1", "IMAGENET1K_V2"))
+    p.add_argument("--limit", type=int, help="Use only the first N selected images; use a separate cache for experiments")
+    p.add_argument("--cache-root", type=Path)
+    args = p.parse_args()
+    config_path = args.config.resolve()
+    cfg = json.loads(config_path.read_text(encoding="utf-8-sig"))
+    base = config_path.parent
+    for key in ("batch_size", "num_workers", "image_size", "shard_size", "precision", "weights"):
+        if getattr(args, key) is not None:
+            cfg[key] = getattr(args, key)
+    if min(cfg["batch_size"], cfg["image_size"], cfg["shard_size"]) <= 0 or cfg["num_workers"] < 0 or (args.limit is not None and args.limit <= 0):
+        p.error("Sizes and limit must be positive; num_workers must be nonnegative")
+    records, ann = selected_images(cfg, args.split, base)
+    if args.limit is not None:
+        records = records[:args.limit]
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    encoder = build_resnet50_encoder(device)
-    print(f"ResNet50 frozen encoder ready on {device}, batch_size={args.batch_size}")
-
-    for split in ("val", "test", "train"):
-        extract_split(
-            encoder,
-            args.data_dir / f"{split}_samples.json",
-            args.coco_dir,
-            args.out_dir / f"{split}_features.pt",
-            args.batch_size,
-            args.workers,
-            device,
-        )
-
+    precision = cfg["precision"] if device.type == "cuda" else "fp32"
+    if precision == "bf16" and not torch.cuda.is_bf16_supported():
+        raise RuntimeError("GPU does not support BF16; select fp16 or fp32")
+    root = args.cache_root.resolve() if args.cache_root else (base / cfg["cache_root"]).resolve()
+    out = root / args.split
+    out.mkdir(parents=True, exist_ok=True)
+    encoder = ResNetEncoder(cfg["weights"])
+    transform = encoder.weights.transforms(crop_size=cfg["image_size"])
+    expected_ids = {i for i, _ in records}
+    ids_hash = hashlib.sha256(",".join(str(i) for i, _ in records).encode()).hexdigest()
+    signature = {"model": "torchvision.resnet50", "weights": cfg["weights"], "weights_url": encoder.weights.url,
+                 "torch_version": torch.__version__, "torchvision_version": __import__("torchvision").__version__,
+                 "feature_dim": 2048, "feature_dtype": "float32", "inference_precision": precision,
+                 "preprocessing": {"rgb": True, "crop_size": cfg["image_size"], "resize_size": list(transform.resize_size),
+                                   "interpolation": str(transform.interpolation), "mean": transform.mean, "std": transform.std,
+                                   "antialias": transform.antialias},
+                 "split": args.split, "annotation_sha256": sha256(ann), "selected_ids_sha256": ids_hash,
+                 "image_directory": str(Path(cfg["splits"][args.split]["images"]) if not records else Path(records[0][1]).parent)}
+    metadata_path = out / "metadata.json"
+    if metadata_path.exists():
+        old = json.loads(metadata_path.read_text(encoding="utf-8"))
+        if old["signature"] != signature:
+            raise RuntimeError(f"Cache configuration differs: {out}. Use a new --cache-root or remove the old cache explicitly.")
+    elif list(out.glob("features_*.pt")):
+        raise RuntimeError(f"Shards exist without metadata: {out}; refusing to mix caches")
+    else:
+        atomic_json(metadata_path, {"signature": signature, "status": "in_progress", "created_at": datetime.now(timezone.utc).isoformat()})
+    index = scan_cache(out, expected_ids)
+    failed_path = out / "errors.json"
+    failures = json.loads(failed_path.read_text(encoding="utf-8")) if failed_path.exists() else {}
+    for image_id in index:
+        failures.pop(str(image_id), None)
+    remaining = [(i, path) for i, path in records if i not in index]
+    loader = DataLoader(CocoImages(remaining, transform), batch_size=cfg["batch_size"], shuffle=False,
+                        num_workers=cfg["num_workers"], pin_memory=device.type == "cuda", collate_fn=collate)
+    encoder.to(device)
+    start = time.perf_counter()
+    initial = len(index)
+    batch_ids, batch_features = [], []
+    shard_no = max((int(p.stem.split("_")[-1]) for p in out.glob("features_*.pt")), default=-1) + 1
+    def flush():
+        nonlocal batch_ids, batch_features, shard_no
+        if not batch_ids:
+            return
+        features = torch.cat(batch_features)
+        if features.shape != (len(batch_ids), 2048) or not torch.isfinite(features).all():
+            raise ValueError("Encoder produced invalid features")
+        path = out / f"features_{shard_no:05d}.pt"
+        tmp = path.with_suffix(".pt.tmp")
+        torch.save({"image_ids": batch_ids, "features": features}, tmp)
+        os.replace(tmp, path)
+        for row, image_id in enumerate(batch_ids):
+            index[image_id] = (path.name, row)
+            failures.pop(str(image_id), None)
+        shard_no += 1
+        batch_ids, batch_features = [], []
+        atomic_json(failed_path, failures)
+    bar = tqdm(loader, desc=f"{args.split} ({device}, {precision})", unit="batch")
+    try:
+        for ids, images, errors in bar:
+            for image_id, error in errors:
+                failures[str(image_id)] = error
+            if images is not None:
+                with torch.inference_mode(), torch.autocast(device_type=device.type, enabled=precision != "fp32", dtype=torch.float16 if precision == "fp16" else torch.bfloat16):
+                    features = encoder(images.to(device, non_blocking=device.type == "cuda")).float().cpu()
+                batch_ids.extend(ids)
+                batch_features.append(features)
+                if len(batch_ids) >= cfg["shard_size"]:
+                    flush()
+                del images, features
+            elapsed = max(time.perf_counter() - start, 1e-9)
+            done = len(index) + len(batch_ids)
+            gpu = f"{torch.cuda.memory_allocated()/1024**2:.0f}MB" if device.type == "cuda" else "CPU"
+            bar.set_postfix(done=f"{done}/{len(records)}", failed=len(failures), rate=f"{(done-initial)/elapsed:.1f}/s", gpu=gpu)
+        flush()
+    finally:
+        bar.close()
+        atomic_json(failed_path, failures)
+    elapsed = time.perf_counter() - start
+    index = scan_cache(out, expected_ids)
+    atomic_json(out / "index.json", {str(i): [name, row] for i, (name, row) in index.items()})
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    stats = {"total_images": len(records), "successful_images": len(index), "failed_images": len(failures),
+             "shards": len(list(out.glob("features_*.pt"))), "elapsed_seconds_this_run": elapsed,
+             "newly_extracted_this_run": len(index)-initial,
+             "seconds_per_new_image": elapsed / (len(index)-initial) if len(index)>initial else None,
+             "images_per_second": (len(index)-initial)/elapsed if elapsed else None,
+             "updated_at": datetime.now(timezone.utc).isoformat()}
+    metadata.update({"status": "complete" if len(index) == len(records) else "partial", **stats})
+    atomic_json(metadata_path, metadata)
+    report_path = root / "feature_extraction_report.json"
+    report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
+    report[args.split] = stats
+    atomic_json(report_path, report)
+    print(json.dumps(stats, indent=2))
 
 if __name__ == "__main__":
     main()
