@@ -1,0 +1,138 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "best_epoch": 21,
+  "total_params": 1202294,
+  "module_params": {
+    "stem": 352,
+    "features": 695488,
+    "classifier": 506454
+  },
+  "history_key_epochs": {
+    "epoch1": {
+      "train_loss": 3.478675370721177,
+      "train_acc": 0.3935966351377942
+    },
+    "best": {
+      "epoch": 21,
+      "official_val_acc": 0.9602020087224582,
+      "hand_val_acc": 0.8414322250639387,
+      "hand_val_correct": 329,
+      "selection_score": 0.9008171168931984
+    },
+    "epoch50": {
+      "train_loss": 0.07819260798683994,
+      "train_acc": 0.9752723736140059,
+      "official_val_acc": 0.9672126489849843,
+      "hand_val_acc": 0.6214833759590793
+    }
+  },
+  "latency": {
+    "mean_ms": 1.799316900287522,
+    "median_ms": 1.6581500094616786,
+    "p95_ms": 3.075319988420233
+  },
+  "official_test": {
+    "samples": 234228,
+    "correct": 221623,
+    "top1": 0.94618491384463,
+    "top5": 0.9915637754666393,
+    "rank2_among_errors": 7487,
+    "macro_precision": 0.948255365024226,
+    "macro_recall": 0.9461912447327399,
+    "macro_f1": 0.9460237649443273
+  },
+  "handwritten_test": {
+    "samples": 302,
+    "correct": 267,
+    "top1": 0.8841059602649006,
+    "top5": 0.9900662251655629,
+    "rank2_among_errors": 24,
+    "macro_precision": 0.9262508122157245,
+    "macro_recall": 0.8981629157067754,
+    "macro_f1": 0.9058839910233099
+  },
+  "specific_confusions": {
+    "wei_to_mo": [
+      14,
+      59
+    ],
+    "jing_to_qing": [
+      15,
+      60
+    ]
+  },
+  "hand_errors_sample": [
+    {
+      "true": "一",
+      "pred1": "-",
+      "pred2": "一",
+      "file": "一_001_r05_c10.png"
+    },
+    {
+      "true": "一",
+      "pred1": "-",
+      "pred2": "一",
+      "file": "一_002_r12_c18.png"
+    },
+    {
+      "true": "两",
+      "pred1": "丙",
+      "pred2": "两",
+      "file": "两_001_r12_c24.png"
+    },
+    {
+      "true": "了",
+      "pred1": "]",
+      "pred2": "7",
+      "file": "了_001_r03_c14.png"
+    },
+    {
+      "true": "代",
+      "pred1": "氏",
+      "pred2": "什",
+      "file": "代_001_r04_c07.png"
+    },
+    {
+      "true": "优",
+      "pred1": "伏",
+      "pred2": "酞",
+      "file": "优_002_r05_c12.png"
+    },
+    {
+      "true": "促",
+      "pred1": "足",
+      "pred2": "促",
+      "file": "促_001_r05_c24.png"
+    },
+    {
+      "true": "促",
+      "pred1": "足",
+      "pred2": "R",
+      "file": "促_002_r10_c05.png"
+    },
+    {
+      "true": "停",
+      "pred1": "淳",
+      "pred2": "停",
+      "file": "停_001_r08_c16.png"
+    },
+    {
+      "true": "公",
+      "pred1": "≈",
+      "pred2": "公",
+      "file": "公_001_r11_c11.png"
+    },
+    {
+      "true": "兴",
+      "pred1": "*",
+      "pred2": "兴",
+      "file": "兴_001_r11_c01.png"
+    },
+    {
+      "true": "到",
+      "pred1": "列",
+      "pred2": "到",
+      "file": "到_001_r08_c21.png"
+    }
+  ]
+}

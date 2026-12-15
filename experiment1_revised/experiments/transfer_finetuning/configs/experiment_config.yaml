@@ -1,0 +1,13 @@
+﻿seed: 42
+input_size: 64
+classes: 3926
+device: cuda
+batch_size: 32
+optimizer: AdamW
+weight_decay: 0.0001
+max_epochs: 30
+early_stopping_patience: 8
+head_learning_rate: 0.0001
+backbone_learning_rate: 0.00001
+full_learning_rate: 0.00001
+training_policy: blocked_without_independent_target_training_pages

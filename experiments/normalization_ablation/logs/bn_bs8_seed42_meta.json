@@ -1,0 +1,22 @@
+{
+  "tag": "bn_bs8_seed42",
+  "norm": "bn",
+  "batch_size": 8,
+  "seed": 42,
+  "epochs": 50,
+  "params": 289460,
+  "best_epoch": 42,
+  "best_val_acc": 0.980474,
+  "best_val_loss": 0.071093,
+  "final_train_acc": 0.988224,
+  "final_val_acc": 0.977685,
+  "final_train_loss": 0.043715,
+  "final_val_loss": 0.070539,
+  "test_loss": 0.130846,
+  "test_acc": 0.967309,
+  "epoch_to_90_val": 5,
+  "epoch_to_95_val": 9,
+  "avg_epoch_sec": 5.3402,
+  "total_train_sec": 267.01,
+  "peak_gpu_mem_mb": 69.61
+}

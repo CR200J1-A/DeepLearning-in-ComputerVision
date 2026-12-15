@@ -1,0 +1,146 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "hand_val_samples": 391,
+  "hand_test_samples": 302,
+  "casia_subset_samples": 10000,
+  "models": {
+    "basic": {
+      "name": "BasicCNN",
+      "base_epoch": 15,
+      "zero_shot": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 263,
+          "top1": 0.8708609271523179,
+          "top5": 0.9768211920529801
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9114,
+          "top1": 0.9114,
+          "top5": 0.9823
+        }
+      },
+      "head_only_ft": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 271,
+          "top1": 0.8973509933774835,
+          "top5": 0.9867549668874173
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9001,
+          "top1": 0.9001,
+          "top5": 0.9808
+        }
+      },
+      "full_ft": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 292,
+          "top1": 0.9668874172185431,
+          "top5": 0.9966887417218543
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 8686,
+          "top1": 0.8686,
+          "top5": 0.9634
+        }
+      }
+    },
+    "resnet": {
+      "name": "SmallResNet",
+      "base_epoch": 21,
+      "zero_shot": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 267,
+          "top1": 0.8841059602649006,
+          "top5": 0.9900662251655629
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9451,
+          "top1": 0.9451,
+          "top5": 0.9929
+        }
+      },
+      "head_only_ft": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 272,
+          "top1": 0.9006622516556292,
+          "top5": 0.9900662251655629
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9431,
+          "top1": 0.9431,
+          "top5": 0.992
+        }
+      },
+      "full_ft": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 295,
+          "top1": 0.9768211920529801,
+          "top5": 1.0
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9232,
+          "top1": 0.9232,
+          "top5": 0.9843
+        }
+      }
+    },
+    "dscnn": {
+      "name": "DS-CNN",
+      "base_epoch": 38,
+      "zero_shot": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 271,
+          "top1": 0.8973509933774835,
+          "top5": 0.9768211920529801
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9220,
+          "top1": 0.922,
+          "top5": 0.9844
+        }
+      },
+      "head_only_ft": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 272,
+          "top1": 0.9006622516556292,
+          "top5": 0.9900662251655629
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 9167,
+          "top1": 0.9167,
+          "top5": 0.9843
+        }
+      },
+      "full_ft": {
+        "hand_test": {
+          "samples": 302,
+          "correct": 287,
+          "top1": 0.9503311258278145,
+          "top5": 0.9966887417218543
+        },
+        "casia_10k": {
+          "samples": 10000,
+          "correct": 8603,
+          "top1": 0.8603,
+          "top5": 0.9625
+        }
+      }
+    }
+  }
+}

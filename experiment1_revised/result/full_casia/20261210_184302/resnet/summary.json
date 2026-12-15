@@ -1,0 +1,18 @@
+{
+  "best_epoch": 1,
+  "best_selection_score": 0.0012787723785166241,
+  "parameters": 1202294,
+  "training_seconds": 1.4604360999983328,
+  "official_test": {
+    "loss": 8.239748477935791,
+    "accuracy": 0.0,
+    "correct": 0,
+    "samples": 16
+  },
+  "handwritten_test": {
+    "loss": 8.284532073317774,
+    "accuracy": 0.0,
+    "correct": 0,
+    "samples": 302
+  }
+}

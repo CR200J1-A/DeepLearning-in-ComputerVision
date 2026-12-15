@@ -1,0 +1,25 @@
+[
+  {
+    "epoch": 1,
+    "learning_rate": 0.001,
+    "train": {
+      "loss": 8.396738052368164,
+      "accuracy": 0.0,
+      "correct": 0,
+      "samples": 16
+    },
+    "official_val": {
+      "loss": 8.239912033081055,
+      "accuracy": 0.0,
+      "correct": 0,
+      "samples": 16
+    },
+    "handwritten_val": {
+      "loss": 8.27594908545999,
+      "accuracy": 0.0025575447570332483,
+      "correct": 1,
+      "samples": 391
+    },
+    "selection_score": 0.0012787723785166241
+  }
+]

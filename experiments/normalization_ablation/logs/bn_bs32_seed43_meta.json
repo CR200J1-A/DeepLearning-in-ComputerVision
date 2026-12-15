@@ -1,0 +1,22 @@
+{
+  "tag": "bn_bs32_seed43",
+  "norm": "bn",
+  "batch_size": 32,
+  "seed": 43,
+  "epochs": 50,
+  "params": 289460,
+  "best_epoch": 31,
+  "best_val_acc": 0.977685,
+  "best_val_loss": 0.095222,
+  "final_train_acc": 0.989941,
+  "final_val_acc": 0.970711,
+  "final_train_loss": 0.041405,
+  "final_val_loss": 0.082887,
+  "test_loss": 0.137473,
+  "test_acc": 0.960604,
+  "epoch_to_90_val": 4,
+  "epoch_to_95_val": 8,
+  "avg_epoch_sec": 1.8666,
+  "total_train_sec": 93.33,
+  "peak_gpu_mem_mb": 146.91
+}

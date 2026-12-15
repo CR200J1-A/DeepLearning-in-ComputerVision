@@ -1,0 +1,113 @@
+{
+  "basic": {
+    "model": "basic",
+    "strategy": "source_only",
+    "epoch": 15,
+    "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1_revised\\result\\remote_20261212_2255\\basic\\result\\basic\\20261212_230023\\basic\\best.pt",
+    "params": 793334,
+    "source_test": {
+      "loss": 0.3268699149102411,
+      "accuracy": 0.9146984988985092,
+      "correct": 214248,
+      "samples": 234228
+    },
+    "source_test_provenance": "prior official selected-checkpoint evaluation on remote server",
+    "target_test_used_in_checkpoint_selection": false,
+    "target_validation_used_in_source_checkpoint_selection": true,
+    "latency_ms_batch1_gpu_model_only_mean": 0.6474710028851405,
+    "latency_ms_batch1_p95": 0.8232700027292593,
+    "target_validation": {
+      "n": 391,
+      "correct": 327,
+      "top1": 0.8363171355498721,
+      "top5": 0.969309462915601,
+      "macro_accuracy_present_classes": 0.8274687118437118,
+      "loss": 0.639382715039241,
+      "classes_present": 208
+    },
+    "target_test": {
+      "n": 302,
+      "correct": 263,
+      "top1": 0.8708609271523179,
+      "top5": 0.9768211920529801,
+      "macro_accuracy_present_classes": 0.8785013881505109,
+      "loss": 0.5075202398742271,
+      "classes_present": 171
+    },
+    "peak_cuda_memory_mb": 69.11
+  },
+  "resnet": {
+    "model": "resnet",
+    "strategy": "source_only",
+    "epoch": 21,
+    "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1_revised\\result\\remote_20261212_2255\\resnet\\result\\resnet\\20261212_230023\\resnet\\best.pt",
+    "params": 1202294,
+    "source_test": {
+      "loss": 0.21566515708381986,
+      "accuracy": 0.9461721058114316,
+      "correct": 221620,
+      "samples": 234228
+    },
+    "source_test_provenance": "prior official selected-checkpoint evaluation on remote server",
+    "target_test_used_in_checkpoint_selection": false,
+    "target_validation_used_in_source_checkpoint_selection": true,
+    "latency_ms_batch1_gpu_model_only_mean": 1.7167030010023154,
+    "latency_ms_batch1_p95": 1.8842699966626242,
+    "target_validation": {
+      "n": 391,
+      "correct": 329,
+      "top1": 0.8414322250639387,
+      "top5": 0.9820971867007673,
+      "macro_accuracy_present_classes": 0.8488379675879677,
+      "loss": 0.5242731219057537,
+      "classes_present": 208
+    },
+    "target_test": {
+      "n": 302,
+      "correct": 267,
+      "top1": 0.8841059602649006,
+      "top5": 0.9900662251655629,
+      "macro_accuracy_present_classes": 0.8981629157067754,
+      "loss": 0.35207341048891183,
+      "classes_present": 171
+    },
+    "peak_cuda_memory_mb": 70.59
+  },
+  "dscnn": {
+    "model": "dscnn",
+    "strategy": "source_only",
+    "epoch": 38,
+    "checkpoint": "D:\\MyProgarm\\DeepLearning in ComputerVision\\experiment1_revised\\result\\remote_20261212_2255\\dscnn\\result\\dscnn\\20261212_230023\\dscnn\\best.pt",
+    "params": 623766,
+    "source_test": {
+      "loss": 0.29361108727182506,
+      "accuracy": 0.9244411428181089,
+      "correct": 216530,
+      "samples": 234228
+    },
+    "source_test_provenance": "prior official selected-checkpoint evaluation on remote server",
+    "target_test_used_in_checkpoint_selection": false,
+    "target_validation_used_in_source_checkpoint_selection": true,
+    "latency_ms_batch1_gpu_model_only_mean": 1.081514999968931,
+    "latency_ms_batch1_p95": 1.850024990562815,
+    "target_validation": {
+      "n": 391,
+      "correct": 335,
+      "top1": 0.8567774936061381,
+      "top5": 0.948849104859335,
+      "macro_accuracy_present_classes": 0.8627709096459097,
+      "loss": 0.6624162729705692,
+      "classes_present": 208
+    },
+    "target_test": {
+      "n": 302,
+      "correct": 271,
+      "top1": 0.8973509933774835,
+      "top5": 0.9768211920529801,
+      "macro_accuracy_present_classes": 0.908382066276803,
+      "loss": 0.42841354900638,
+      "classes_present": 171
+    },
+    "peak_cuda_memory_mb": 68.37
+  }
+}

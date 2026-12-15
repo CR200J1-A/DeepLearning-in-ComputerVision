@@ -1,0 +1,10 @@
+﻿2026-12-12T22:56:49 watcher PID 33356 started
+2026-12-12T23:00:23 watcher PID 28064 started
+2026-12-12T23:51:34 Downloading resnet
+2026-12-12T23:51:46 Verified resnet, 50 epochs and final evaluation
+2026-12-12T23:51:46 Downloading dscnn
+2026-12-12T23:51:49 Verified dscnn, 50 epochs and final evaluation
+2026-12-13T00:00:51 Downloading basic
+2026-12-13T00:00:55 Verified basic, 50 epochs and final evaluation
+2026-12-13T00:00:56 All models verified locally. Checking remote completion before cleanup.
+2026-12-13T00:00:57 All results transferred. Remote cleanup: REMOVED_VERIFIED_RUN

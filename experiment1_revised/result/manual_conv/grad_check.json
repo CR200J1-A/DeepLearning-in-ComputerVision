@@ -1,0 +1,35 @@
+{
+  "ManualConv2d": {
+    "forward_max_abs_err_vs_pytorch": 0.0,
+    "dX_max_abs_err_vs_pytorch": 4.440892098500626e-16,
+    "dW_max_abs_err_vs_pytorch": 7.105427357601002e-15,
+    "db_max_abs_err_vs_pytorch": 5.329070518200751e-15,
+    "dX_max_abs_err_vs_numerical": 3.5396954256583513e-09,
+    "dW_max_abs_err_vs_numerical": 4.533188047162184e-09
+  },
+  "ManualMaxPool2d": {
+    "forward_max_abs_err_vs_pytorch": 0.0,
+    "dX_max_abs_err_vs_pytorch": 0.0,
+    "dX_max_abs_err_vs_numerical": 5.823632687196323e-10
+  },
+  "ManualCNN_EndToEnd": {
+    "loss_abs_err_vs_pytorch": 3.9968028886505635e-14,
+    "logits_max_abs_err_vs_pytorch": 8.881784197001252e-16,
+    "dX_max_abs_err_vs_pytorch": 2.42861286636753e-17,
+    "conv1_dW_max_abs_err": 2.220446049250313e-16,
+    "conv2_dW_max_abs_err": 6.661338147750939e-16,
+    "fc_dW_max_abs_err": 5.551115123125783e-16
+  },
+  "BasicCNN_first_layer": {
+    "forward": 0.0,
+    "dX": 1.7763568394002505e-15,
+    "dW": 3.410605131648481e-13
+  },
+  "metadata": {
+    "chars": "铁路运输车站",
+    "epoch": 15,
+    "dtype": "float64",
+    "eps": 1e-06,
+    "passed": true
+  }
+}

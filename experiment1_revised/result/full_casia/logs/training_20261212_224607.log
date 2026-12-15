@@ -1,0 +1,45 @@
+读取索引缓存：D:\MyProgarm\DeepLearning in ComputerVision\experiment1_revised\dataset\index_full\train.npz
+读取索引缓存：D:\MyProgarm\DeepLearning in ComputerVision\experiment1_revised\dataset\index_full\test.npz
+设备=cuda 类别=3926 官方训练/验证/测试=797893/140786/234228 手写验证/测试=391/302
+手写验证/测试集中不属于 CASIA 类别的样本：0/1
+运行目录：D:\MyProgarm\DeepLearning in ComputerVision\experiment1_revised\result\full_casia\20261212_224624
+2026-12-12 22:46:25 basic epoch 1/50 start
+2026-12-12 22:47:27 batch 1/6234 loss=8.4321 acc=0.000%
+2026-12-12 22:47:48 batch 500/6234 loss=8.2923 acc=0.042%
+2026-12-12 22:48:06 batch 1000/6234 loss=8.2536 acc=0.052%
+2026-12-12 22:48:24 batch 1500/6234 loss=8.1129 acc=0.081%
+2026-12-12 22:48:42 batch 2000/6234 loss=7.8365 acc=0.266%
+2026-12-12 22:48:58 batch 2500/6234 loss=7.4700 acc=0.910%
+2026-12-12 22:49:16 batch 3000/6234 loss=7.0392 acc=2.419%
+2026-12-12 22:49:32 batch 3500/6234 loss=6.6046 acc=4.768%
+2026-12-12 22:49:49 batch 4000/6234 loss=6.2025 acc=7.535%
+2026-12-12 22:50:05 batch 4500/6234 loss=5.8398 acc=10.500%
+2026-12-12 22:50:22 batch 5000/6234 loss=5.5144 acc=13.496%
+2026-12-12 22:50:39 batch 5500/6234 loss=5.2246 acc=16.423%
+2026-12-12 22:50:55 batch 6000/6234 loss=4.9658 acc=19.202%
+basic epoch 1/50: train=20.432% val=67.592% handwritten_val=51.151% combined=59.371%
+2026-12-12 22:51:35 basic epoch 2/50 start
+2026-12-12 22:51:35 batch 1/6234 loss=1.6851 acc=62.500%
+2026-12-12 22:51:52 batch 500/6234 loss=1.8516 acc=55.323%
+2026-12-12 22:52:09 batch 1000/6234 loss=1.7969 acc=56.507%
+2026-12-12 22:52:26 batch 1500/6234 loss=1.7509 acc=57.470%
+2026-12-12 22:52:43 batch 2000/6234 loss=1.7016 acc=58.532%
+2026-12-12 22:53:00 batch 2500/6234 loss=1.6577 acc=59.495%
+2026-12-12 22:53:16 batch 3000/6234 loss=1.6207 acc=60.341%
+2026-12-12 22:53:33 batch 3500/6234 loss=1.5851 acc=61.108%
+2026-12-12 22:53:50 batch 4000/6234 loss=1.5501 acc=61.908%
+2026-12-12 22:54:08 batch 4500/6234 loss=1.5174 acc=62.632%
+2026-12-12 22:54:27 batch 5000/6234 loss=1.4884 acc=63.265%
+2026-12-12 22:54:45 batch 5500/6234 loss=1.4610 acc=63.875%
+2026-12-12 22:55:04 batch 6000/6234 loss=1.4348 acc=64.467%
+basic epoch 2/50: train=64.722% val=83.622% handwritten_val=73.402% combined=78.512%
+2026-12-12 22:56:27 basic epoch 3/50 start
+2026-12-12 22:56:27 batch 1/6234 loss=1.0171 acc=73.438%
+2026-12-12 22:56:44 batch 500/6234 loss=1.0693 acc=72.875%
+2026-12-12 22:57:01 batch 1000/6234 loss=1.0551 acc=73.152%
+2026-12-12 22:57:18 batch 1500/6234 loss=1.0458 acc=73.367%
+2026-12-12 22:57:35 batch 2000/6234 loss=1.0385 acc=73.597%
+2026-12-12 22:57:52 batch 2500/6234 loss=1.0295 acc=73.810%
+2026-12-12 22:58:10 batch 3000/6234 loss=1.0203 acc=74.008%
+2026-12-12 22:58:27 batch 3500/6234 loss=1.0103 acc=74.230%
+2026-12-12 22:58:44 batch 4000/6234 loss=1.0020 acc=74.408%

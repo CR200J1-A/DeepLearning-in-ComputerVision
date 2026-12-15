@@ -1,0 +1,22 @@
+{
+  "tag": "ln_bs64_seed44",
+  "norm": "ln",
+  "batch_size": 64,
+  "seed": 44,
+  "epochs": 50,
+  "params": 289460,
+  "best_epoch": 47,
+  "best_val_acc": 0.926081,
+  "best_val_loss": 0.236026,
+  "final_train_acc": 0.908243,
+  "final_val_acc": 0.920502,
+  "final_train_loss": 0.289101,
+  "final_val_loss": 0.23123,
+  "test_loss": 0.274258,
+  "test_acc": 0.918692,
+  "epoch_to_90_val": 33,
+  "epoch_to_95_val": null,
+  "avg_epoch_sec": 2.7587,
+  "total_train_sec": 137.94,
+  "peak_gpu_mem_mb": 512.34
+}

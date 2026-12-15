@@ -7,3 +7,4 @@
 /experiment2/code/__pycache__
 /experiment2/result/checkpoints
 *.pt
+/experiment1_revised/code/__pycache__

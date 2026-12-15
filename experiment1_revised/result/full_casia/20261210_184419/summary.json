@@ -1,0 +1,35 @@
+{
+  "selected_model": "resnet",
+  "models": {
+    "basic": {
+      "best_epoch": 1,
+      "best_selection_score": 0.0,
+      "parameters": 793334,
+      "training_seconds": 0.7103066999989096
+    },
+    "resnet": {
+      "best_epoch": 1,
+      "best_selection_score": 0.0012787723785166241,
+      "parameters": 1202294,
+      "training_seconds": 0.3710788999997021
+    },
+    "dscnn": {
+      "best_epoch": 1,
+      "best_selection_score": 0.0,
+      "parameters": 623766,
+      "training_seconds": 0.36074619999999413
+    }
+  },
+  "official_test": {
+    "loss": 8.25346565246582,
+    "accuracy": 0.0,
+    "correct": 0,
+    "samples": 16
+  },
+  "handwritten_test": {
+    "loss": 8.282775708381703,
+    "accuracy": 0.0,
+    "correct": 0,
+    "samples": 302
+  }
+}
