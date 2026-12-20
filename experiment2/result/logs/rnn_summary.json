@@ -1,0 +1,19 @@
+{
+  "model_type": "rnn",
+  "param_count": 13707340,
+  "vocab_size": 15948,
+  "embed_dim": 256,
+  "hidden_dim": 512,
+  "batch_size": 128,
+  "lr": 0.001,
+  "epochs": 20,
+  "grad_clip": 5.0,
+  "seed": 42,
+  "best_epoch": 3,
+  "best_val_loss": 2.575919,
+  "best_val_acc": 0.472141,
+  "final_train_loss": 2.320206,
+  "final_val_loss": 2.706674,
+  "avg_epoch_time_sec": 132.96,
+  "total_train_time_sec": 2659.2
+}

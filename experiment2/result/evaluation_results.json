@@ -1,0 +1,344 @@
+{
+  "rnn": {
+    "model_type": "rnn",
+    "param_count": 13707340,
+    "best_epoch": 3,
+    "best_val_loss": 2.5759,
+    "best_val_acc": 47.21,
+    "avg_epoch_time_sec": 132.96,
+    "total_train_time_sec": 2659.2,
+    "inference_ms_per_image": 11.241,
+    "overall_bleu": {
+      "BLEU-1": 67.42,
+      "BLEU-2": 49.53,
+      "BLEU-3": 35.05,
+      "BLEU-4": 24.6,
+      "count": 5000
+    },
+    "length_buckets": {
+      "short_1_10": {
+        "BLEU-1": 63.61,
+        "BLEU-2": 47.08,
+        "BLEU-3": 33.83,
+        "BLEU-4": 24.22,
+        "count": 534
+      },
+      "medium_11_20": {
+        "BLEU-1": 67.79,
+        "BLEU-2": 49.79,
+        "BLEU-3": 35.2,
+        "BLEU-4": 24.65,
+        "count": 4300
+      },
+      "long_21_30": {
+        "BLEU-1": 69.97,
+        "BLEU-2": 50.54,
+        "BLEU-3": 35.04,
+        "BLEU-4": 24.29,
+        "count": 166
+      }
+    }
+  },
+  "lstm": {
+    "model_type": "lstm",
+    "param_count": 15939148,
+    "best_epoch": 3,
+    "best_val_loss": 2.3485,
+    "best_val_acc": 50.2,
+    "avg_epoch_time_sec": 144.46,
+    "total_train_time_sec": 2889.195,
+    "inference_ms_per_image": 11.77,
+    "overall_bleu": {
+      "BLEU-1": 69.95,
+      "BLEU-2": 52.26,
+      "BLEU-3": 37.61,
+      "BLEU-4": 26.89,
+      "count": 5000
+    },
+    "length_buckets": {
+      "short_1_10": {
+        "BLEU-1": 67.0,
+        "BLEU-2": 49.96,
+        "BLEU-3": 36.16,
+        "BLEU-4": 26.12,
+        "count": 534
+      },
+      "medium_11_20": {
+        "BLEU-1": 70.26,
+        "BLEU-2": 52.57,
+        "BLEU-3": 37.88,
+        "BLEU-4": 27.11,
+        "count": 4300
+      },
+      "long_21_30": {
+        "BLEU-1": 71.06,
+        "BLEU-2": 51.35,
+        "BLEU-3": 34.83,
+        "BLEU-4": 23.55,
+        "count": 166
+      }
+    }
+  },
+  "qualitative_examples": [
+    {
+      "image_id": 321,
+      "file_name": "train2017/000000000321.jpg",
+      "references": [
+        "a close up of a plastic container with hot dogs",
+        "The takeout containers hold two hot dogs with condiments, and a steak sandwich.",
+        "Two styrofoam carryout containers, one with a steak sub with jalapeno peppers, and the other with two hot dogs.",
+        "A sub sandwich in a box next to two hot dogs.",
+        "two plastic containers holding onto a sandwich and hot dogs"
+      ],
+      "rnn_caption": "a hot dog with onions and mustard on a plate",
+      "lstm_caption": "two hot dogs with mustard and ketchup on a plate"
+    },
+    {
+      "image_id": 33156,
+      "file_name": "train2017/000000033156.jpg",
+      "references": [
+        "Several people posing for a photo with food on a table.",
+        "People are lined up for an office party while three people pose for the camera.",
+        "THREE PEOPLE GETTING FOOD, SMILING FOR A PICTURE",
+        "People plating cake in an office meeting room.",
+        "A group of people are posing for the camera."
+      ],
+      "rnn_caption": "a group of people standing around a table with a cake",
+      "lstm_caption": "a group of people standing around a table"
+    },
+    {
+      "image_id": 59985,
+      "file_name": "train2017/000000059985.jpg",
+      "references": [
+        "A man riding a bike down a small street next to a stop sign.",
+        "A man rides a bicycle past a stop sign",
+        "Bike rider navigates a beach side road past a stop sign.",
+        "A woman rides a bicycle down a street by the ocean.",
+        "A girl riding her bike down a street."
+      ],
+      "rnn_caption": "a man riding a bike down a street next to a street",
+      "lstm_caption": "a man is riding a bike down the street"
+    },
+    {
+      "image_id": 88470,
+      "file_name": "train2017/000000088470.jpg",
+      "references": [
+        "A large flock of birds sitting inside of a cage.",
+        "there are a number of parakeets in this cage",
+        "a cage full of birds is shot in black and white",
+        "A flock of parakeets in a cage sitting on perches.",
+        "Several parakeets sit perched in a large cage."
+      ],
+      "rnn_caption": "a group of people standing next to a fence",
+      "lstm_caption": "a group of cages standing in a cage"
+    },
+    {
+      "image_id": 118710,
+      "file_name": "train2017/000000118710.jpg",
+      "references": [
+        "The bus is going through the traffic light.",
+        "A blue and white bus driving down a street.",
+        "A bus is going through the green light of an intersection.",
+        "A blue and white bus passing under traffic light on a street.",
+        "a blue bus driving through a green light"
+      ],
+      "rnn_caption": "a bus is parked on the side of the road",
+      "lstm_caption": "a bus is stopped at a bus stop"
+    },
+    {
+      "image_id": 151699,
+      "file_name": "train2017/000000151699.jpg",
+      "references": [
+        "A woman holding an apple while the man aims at it with a bow and arrow.",
+        "A little girl dressed like a princess and an older man with a bow and arrow trying to hit an apple.",
+        "A woman sitting down with an apple on her hand next to an archer and a little girl.",
+        "A man holding a drawn bow aiming at a woman holding an apple.",
+        "Two people and a child wearing costumes hold archery equipment."
+      ],
+      "rnn_caption": "a group of people standing around a soccer ball",
+      "lstm_caption": "a woman and a boy are playing with a kite"
+    },
+    {
+      "image_id": 179504,
+      "file_name": "train2017/000000179504.jpg",
+      "references": [
+        "A man in a suit listens grimly to his cell phone as a woman looks on.",
+        "Man in a suit on the phone while a woman looks at him.",
+        "A man listens to the phone while a woman watches.",
+        "Girl with lollipop mad at man on cell phone.",
+        "Woman eating lollipop stares at man in suit on the phone"
+      ],
+      "rnn_caption": "a man and woman pose for a picture",
+      "lstm_caption": "a man and a woman are standing next to each other"
+    },
+    {
+      "image_id": 207463,
+      "file_name": "train2017/000000207463.jpg",
+      "references": [
+        "Four friends are playing the Wii in the living room.",
+        "A group of four people playing a game with the Wii controllers.",
+        "An Asian family playing Wii at their home.",
+        "Group of people standing in the living room holding up why controllers.",
+        "a couple o young kids play a game of wii"
+      ],
+      "rnn_caption": "a group of people standing around a living room",
+      "lstm_caption": "a group of people standing around a living room"
+    },
+    {
+      "image_id": 237247,
+      "file_name": "train2017/000000237247.jpg",
+      "references": [
+        "A person standing in a street by a skateboard.",
+        "He is looking at the skateboard in a distance.",
+        "a close up of a skate board on a city street",
+        "Several people are gathered on a street in the winter time.",
+        "A man in plaid shirt standing next to a skateboard."
+      ],
+      "rnn_caption": "a man on a skateboard in a skate park",
+      "lstm_caption": "a man is standing on a skateboard on a sidewalk"
+    },
+    {
+      "image_id": 265432,
+      "file_name": "train2017/000000265432.jpg",
+      "references": [
+        "A large bathroom sink covered in personal care supplies.",
+        "an image of a bathroom scene with lots of hair products on counter",
+        "a bathroom with open drawers, a full counter and a sink.",
+        "The bathroom is cluttered with many beauty car products.",
+        "a bathroom with a sink and open cupboards"
+      ],
+      "rnn_caption": "a bathroom with a sink and a mirror",
+      "lstm_caption": "a bathroom with a sink and a toilet"
+    },
+    {
+      "image_id": 292971,
+      "file_name": "train2017/000000292971.jpg",
+      "references": [
+        "A person holds glasses above a pizza with other people.",
+        "A man holds a pair of glasses over a pizza.",
+        "Someone holding a pair of glasses over a pizza while other people look at the pizza.",
+        "A group of people humorously admiring a pizza.",
+        "Guys looking at contents of a pizza with glasses."
+      ],
+      "rnn_caption": "a woman sitting at a table with a plate of food",
+      "lstm_caption": "a man and woman are sitting at a table with plates of food"
+    },
+    {
+      "image_id": 321794,
+      "file_name": "train2017/000000321794.jpg",
+      "references": [
+        "A woman makes a dangerous leap for a Frisbee.",
+        "A woman on a grass field diving forward while holding a frisbee in both of her hands and a crowd of people behind her watching.",
+        "A woman dives to catch a Frisbee in front of other onlookers.",
+        "A woman making a flying leap to catch a white Frisbee.",
+        "a person diving to catch a frisbee in a field"
+      ],
+      "rnn_caption": "a group of men playing a game of frisbee",
+      "lstm_caption": "a group of people playing frisbee in a field"
+    },
+    {
+      "image_id": 350953,
+      "file_name": "train2017/000000350953.jpg",
+      "references": [
+        "A wooden table with a computer on it next to a pile of clutter.",
+        "There is plenty of clutter by the computer on the desk.",
+        "a computer and other things on a wood desk",
+        "a desk with a lot of junk on it and a laptop",
+        "Pictures, cards, and other miscellaneous objects on a table next to a computer."
+      ],
+      "rnn_caption": "a kitchen with a refrigerator and a microwave",
+      "lstm_caption": "a desk with a laptop and a vase of flowers"
+    },
+    {
+      "image_id": 378652,
+      "file_name": "train2017/000000378652.jpg",
+      "references": [
+        "A man riding a wave on top of a surfboard.",
+        "The man is surfing on his surfboard in the ocean.",
+        "A man in blue shirt surfing on a white surfboard.",
+        "A man on a surfboard riding a wave in the ocean.",
+        "A person riding a surfboard on an ocean wave."
+      ],
+      "rnn_caption": "a man on a surf board riding a wave",
+      "lstm_caption": "a man riding a wave on top of a surfboard"
+    },
+    {
+      "image_id": 408818,
+      "file_name": "train2017/000000408818.jpg",
+      "references": [
+        "A red caboose with a man hanging off the back of it.",
+        "A red train at a station with people inside and a conductor standing on the front.",
+        "A man stands at the back of a train coach with others seated inside",
+        "A group of people riding on a train.",
+        "A peerson standing on the end of a trolley."
+      ],
+      "rnn_caption": "a red train is parked on the tracks",
+      "lstm_caption": "a red train parked in front of a train station"
+    },
+    {
+      "image_id": 435809,
+      "file_name": "train2017/000000435809.jpg",
+      "references": [
+        "A kitchen with a steel refrigerator, stove and oven and a metal smoke chute above the stove.",
+        "A large kitchen with a center island cooking top on a hardwood floor.",
+        "A large kitchen featuring a stove, oven and refrigerator.",
+        "a wood floored kitchen with a large range hood",
+        "The white and beige kitchen opens into a beige living room."
+      ],
+      "rnn_caption": "a kitchen with a sink and a refrigerator",
+      "lstm_caption": "a kitchen with a stove top oven and a microwave"
+    },
+    {
+      "image_id": 463649,
+      "file_name": "train2017/000000463649.jpg",
+      "references": [
+        "The men are playing a game of baseball in the field.",
+        "A man pitching a baseball on a baseball field.",
+        "A baseball player has just thrown a ball.",
+        "A guy in a white and red uniform pitching a baseball.",
+        "A baseball player throws the ball with a teammate standing behind him."
+      ],
+      "rnn_caption": "a baseball player pitching a ball on a field",
+      "lstm_caption": "a baseball player sliding into the base while another player is sliding into the base"
+    },
+    {
+      "image_id": 491958,
+      "file_name": "train2017/000000491958.jpg",
+      "references": [
+        "The sheep in the fence are laying on straw bedding.",
+        "A herd of sheep laying down in the hay",
+        "A small herd of sheep on hay in a barn.",
+        "Several sheep are pictured in an enclosure with hay.",
+        "a group of sheep sitting and standing on some grass"
+      ],
+      "rnn_caption": "a herd of sheep standing next to each other",
+      "lstm_caption": "a herd of sheep in a pen with hay and hay"
+    },
+    {
+      "image_id": 520342,
+      "file_name": "train2017/000000520342.jpg",
+      "references": [
+        "a white car parked at a parking meter",
+        "The emergency brake is enabled to keep the car from rolling down the hill.",
+        "A white luxury car in front of an apartment building marred by graffiti.",
+        "A car is parked on a steep incline.",
+        "A car that is parked near a coin meter."
+      ],
+      "rnn_caption": "a white car parked in front of a building",
+      "lstm_caption": "a white van parked next to a building"
+    },
+    {
+      "image_id": 551631,
+      "file_name": "train2017/000000551631.jpg",
+      "references": [
+        "Two young people riding over a snow covered ski slope while standing side by side.",
+        "a couple of people skiing along a hill besides some trees",
+        "Two people skiing on cross-country skis on the snow.",
+        "A man and a women skiing by some pine trees.",
+        "A man and woman on cross-country skis travel through snow-covered woods."
+      ],
+      "rnn_caption": "a man on skis goes down a snowy hill",
+      "lstm_caption": "a man is skiing down a hill in the snow"
+    }
+  ]
+}

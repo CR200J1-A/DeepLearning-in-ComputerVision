@@ -1,110 +1,105 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="420pt" height="294pt" viewBox="0 0 900 630" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="440pt" height="270pt" viewBox="0 0 900 552" role="img" aria-labelledby="title">
 <title id="title">基于 CNN-RNN 的图像描述生成与模型对比</title>
-<desc id="desc">冻结的 ResNet50 为每张图像提取一次全局特征。两种解码器共享缓存和训练条件，在公开数据与自摄照片上对比生成质量、效率和长距离依赖建模能力。</desc>
 <defs>
-  <marker id="tip" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#30523e"/></marker>
+  <marker id="tip" viewBox="0 0 8 8" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#30523e"/></marker>
   <style>
-    text {font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;text-anchor:middle;fill:#24382d;font-size:15px}
-    .title {font-size:21px;fill:white;font-weight:600}
-    .head {font-size:17px;font-weight:600;fill:#213e2e}
-    .sub {font-size:16px;font-weight:600}
-    .panel {fill:#e7f0e6;stroke:#8eaf95;stroke-width:1.25}
-    .box {fill:#fcfefd;stroke:#83a48b;stroke-width:1.2}
-    .branch {fill:#f7fbf7;stroke:#7cab85;stroke-width:1.4;stroke-dasharray:6 4}
+    text {font-family:"SimHei","Heiti SC","Microsoft YaHei",sans-serif;text-anchor:middle;fill:#24382d;font-size:18.5px}
+    .title {font-size:25px;fill:white;font-weight:600}
+    .head {font-size:21px;font-weight:600;fill:#213e2e}
+    .sub {font-size:19px;font-weight:600}
+    .panel {fill:#e7f0e6;stroke:#8eaf95;stroke-width:1.35}
+    .box {fill:#fcfefd;stroke:#83a48b;stroke-width:1.25}
+    .branch {fill:#f7fbf7;stroke:#7cab85;stroke-width:1.45;stroke-dasharray:6 4}
     .band {fill:#b2d0b4}
-    .link,.arrow {fill:none;stroke:#30523e;stroke-width:1.35;stroke-linejoin:round}
+    .link,.arrow {fill:none;stroke:#30523e;stroke-width:1.5;stroke-linejoin:round}
     .arrow {marker-end:url(#tip)}
   </style>
 </defs>
-<rect width="900" height="630" fill="white"/>
-<rect x="195" y="9" width="510" height="38" rx="8" fill="#416d55"/>
-<text class="title" x="450" y="35">基于 CNN-RNN 的图像描述生成与模型对比</text>
-<path class="arrow" d="M450 47V63"/>
+<rect width="900" height="552" fill="white"/>
+<rect x="130" y="10" width="640" height="44" rx="9" fill="#416d55"/>
+<text class="title" x="450" y="40">基于 CNN-RNN 的图像描述生成与模型对比</text>
+<path class="arrow" d="M450 54V70"/>
+
 <g id="data">
-  <rect class="panel" x="12" y="63" width="876" height="109" rx="11"/>
-  <text class="head" x="450" y="84">数据准备与预处理</text>
-  <rect class="box" x="24" y="92" width="420" height="48" rx="6"/>
-  <rect class="box" x="456" y="92" width="420" height="48" rx="6"/>
-  <text class="sub" x="234" y="111">MS COCO Caption 公开数据集</text>
-  <text x="234" y="131">按图像划分训练、验证和测试集，保留对应英文描述</text>
-  <text class="sub" x="666" y="111">自摄生活照片（至少 30 张）</text>
-  <text x="666" y="131">每图 1～2 句英文，按场景分组，验证 10 张、测试 20 张</text>
-  <text x="450" y="162">图像转为 RGB、缩放、裁剪与归一化　｜　英文描述分词、构建词表与序列编码</text>
+  <rect class="panel" x="12" y="70" width="876" height="84" rx="11"/>
+  <text class="head" x="450" y="96">数据准备与预处理</text>
+  <rect class="box" x="22" y="106" width="276" height="38" rx="6"/>
+  <text class="sub" x="160" y="132">MS COCO 2017 数据划分</text>
+  <rect class="box" x="312" y="106" width="276" height="38" rx="6"/>
+  <text class="sub" x="450" y="132">图像标准化与词表构建</text>
+  <rect class="box" x="602" y="106" width="276" height="38" rx="6"/>
+  <text class="sub" x="740" y="132">自摄验证集与测试集</text>
 </g>
-<path class="arrow" d="M450 172V188"/>
+<path class="arrow" d="M450 154V170"/>
+
 <g id="encoder">
-  <rect class="panel" x="12" y="188" width="876" height="87" rx="11"/>
-  <text class="head" x="450" y="209">冻结的 CNN 图像编码器</text>
-  <rect class="box" x="24" y="217" width="100" height="28" rx="5"/>
-  <text x="74" y="236">输入图像</text>
-  <path class="arrow" d="M124 231H145"/>
-  <rect class="box" x="145" y="217" width="226" height="28" rx="5"/>
-  <text x="258" y="236">ImageNet 预训练 ResNet50</text>
-  <path class="arrow" d="M371 231H392"/>
-  <rect class="box" x="392" y="217" width="201" height="28" rx="5"/>
-  <text x="492.5" y="236">Global Average Pooling</text>
-  <path class="arrow" d="M593 231H614"/>
-  <rect class="box" x="614" y="217" width="262" height="28" rx="5"/>
-  <text class="sub" x="745" y="237">2048 维图像特征缓存</text>
-  <text x="450" y="265">每张图像仅提取一次特征，按 image_id 建立索引，供两个解码器共享</text>
+  <rect class="panel" x="12" y="170" width="876" height="84" rx="11"/>
+  <text class="head" x="450" y="196">冻结 CNN 图像编码器</text>
+  <rect class="box" x="22" y="206" width="112" height="38" rx="6"/>
+  <text x="78" y="232">输入图像</text>
+  <path class="arrow" d="M134 225H158"/>
+  <rect class="box" x="158" y="206" width="206" height="38" rx="6"/>
+  <text x="261" y="232">预训练 ResNet50</text>
+  <path class="arrow" d="M364 225H388"/>
+  <rect class="box" x="388" y="206" width="242" height="38" rx="6"/>
+  <text x="509" y="232">Global Average Pooling</text>
+  <path class="arrow" d="M630 225H654"/>
+  <rect class="box" x="654" y="206" width="224" height="38" rx="6"/>
+  <text class="sub" x="766" y="232">2048 维特征缓存</text>
 </g>
-<path class="link" d="M450 275V286"/>
-<path class="arrow" d="M450 286H163V298"/>
-<path class="arrow" d="M450 286H737V298"/>
-<g id="rnn" transform="translate(0 0)">
-  <rect class="branch" x="12" y="298" width="302" height="147" rx="11"/>
-  <rect class="band" x="45" y="307" width="236" height="26" rx="6"/>
-  <text class="head" x="163" y="326">Vanilla RNN 解码器</text>
-  <rect class="box" x="23" y="340" width="280" height="25" rx="5"/>
-  <text x="163" y="358">用图像特征初始化隐藏状态</text>
-  <path class="arrow" d="M163 365V375"/>
-  <rect class="box" x="23" y="375" width="280" height="25" rx="5"/>
-  <text class="sub" x="163" y="393">词嵌入 → 普通 tanh RNN</text>
-  <path class="arrow" d="M163 400V410"/>
-  <rect class="box" x="23" y="410" width="280" height="25" rx="5"/>
-  <text x="163" y="428">线性层 + Softmax → 逐词生成英文描述</text>
+
+<path class="link" d="M450 254V266"/>
+<path class="arrow" d="M450 266H166V278"/>
+<path class="arrow" d="M450 266H734V278"/>
+
+<g id="rnn">
+  <rect class="branch" x="12" y="278" width="308" height="174" rx="11"/>
+  <rect class="band" x="38" y="288" width="256" height="32" rx="6"/>
+  <text class="head" x="166" y="311">Vanilla RNN 解码器</text>
+  <rect class="box" x="23" y="328" width="286" height="32" rx="6"/>
+  <text x="166" y="351">图像特征初始化隐状态</text>
+  <path class="arrow" d="M166 360V371"/>
+  <rect class="box" x="23" y="371" width="286" height="32" rx="6"/>
+  <text class="sub" x="166" y="394">词嵌入 → 普通 tanh RNN</text>
+  <path class="arrow" d="M166 403V414"/>
+  <rect class="box" x="23" y="414" width="286" height="32" rx="6"/>
+  <text x="166" y="437">线性层 + Softmax 逐词生成</text>
 </g>
-<g id="lstm" transform="translate(574 0)">
-  <rect class="branch" x="12" y="298" width="302" height="147" rx="11"/>
-  <rect class="band" x="45" y="307" width="236" height="26" rx="6"/>
-  <text class="head" x="163" y="326">LSTM 解码器</text>
-  <rect class="box" x="23" y="340" width="280" height="25" rx="5"/>
-  <text x="163" y="358">用图像特征初始化隐藏状态</text>
-  <path class="arrow" d="M163 365V375"/>
-  <rect class="box" x="23" y="375" width="280" height="25" rx="5"/>
-  <text class="sub" x="163" y="393">词嵌入 → LSTM 门控记忆单元</text>
-  <path class="arrow" d="M163 400V410"/>
-  <rect class="box" x="23" y="410" width="280" height="25" rx="5"/>
-  <text x="163" y="428">线性层 + Softmax → 逐词生成英文描述</text>
+
+<g id="lstm" transform="translate(568 0)">
+  <rect class="branch" x="12" y="278" width="308" height="174" rx="11"/>
+  <rect class="band" x="38" y="288" width="256" height="32" rx="6"/>
+  <text class="head" x="166" y="311">LSTM 解码器</text>
+  <rect class="box" x="23" y="328" width="286" height="32" rx="6"/>
+  <text x="166" y="351">图像特征初始化 h0 与 c0</text>
+  <path class="arrow" d="M166 360V371"/>
+  <rect class="box" x="23" y="371" width="286" height="32" rx="6"/>
+  <text class="sub" x="166" y="394">词嵌入 → LSTM 门控单元</text>
+  <path class="arrow" d="M166 403V414"/>
+  <rect class="box" x="23" y="414" width="286" height="32" rx="6"/>
+  <text x="166" y="437">线性层 + Softmax 逐词生成</text>
 </g>
+
 <g id="controls">
-  <rect class="panel" x="332" y="298" width="236" height="147" rx="10"/>
-  <text class="head" x="450" y="325">统一实验条件</text>
-  <text x="450" y="349">共享图像特征与词表</text>
-  <text x="450" y="370">相同隐藏层维度</text>
-  <text x="450" y="391">相同优化器与学习率</text>
-  <text x="450" y="412">相同损失函数与训练预算</text>
-  <text x="450" y="433">Teacher Forcing 训练</text>
-  <path class="arrow" d="M332 371H314"/>
-  <path class="arrow" d="M568 371H586"/>
+  <rect class="panel" x="334" y="278" width="232" height="174" rx="10"/>
+  <text class="head" x="450" y="314">统一实验条件</text>
+  <text x="450" y="354">共享特征与词表</text>
+  <text x="450" y="390">相同维度与超参数</text>
+  <text x="450" y="426">Teacher Forcing 训练</text>
+  <path class="arrow" d="M334 365H320"/>
+  <path class="arrow" d="M566 365H580"/>
 </g>
-<path class="link" d="M163 445V456H737V445"/>
-<path class="arrow" d="M228 456V468"/>
-<path class="arrow" d="M672 456V468"/>
+
+<path class="link" d="M166 452V464H734V452"/>
+<path class="arrow" d="M228 464V476"/>
+<path class="arrow" d="M672 464V476"/>
+
 <g id="analysis">
-  <rect class="box" x="12" y="468" width="432" height="96" rx="9"/>
-  <rect class="box" x="456" y="468" width="432" height="96" rx="9"/>
-  <text class="head" x="228" y="490">生成质量与性能评价</text>
-  <text x="228" y="512">训练与验证损失曲线、BLEU-1 和 BLEU-4</text>
-  <text x="228" y="533">参数量、训练耗时与单图推理时间</text>
-  <text x="228" y="554">自摄测试照片中的错词、动作误判与目标遗漏</text>
-  <text class="head" x="672" y="490">RNN 与 LSTM 训练机制分析</text>
-  <text x="672" y="512">循环权重与 tanh 导数连乘引起的梯度消失或爆炸</text>
-  <text x="672" y="533">LSTM 门控机制与细胞状态传递</text>
-  <text x="672" y="554">按描述长度比较生成表现与长距离依赖建模能力</text>
+  <rect class="box" x="12" y="476" width="432" height="66" rx="9"/>
+  <text class="head" x="228" y="502">模型性能与生成质量评价</text>
+  <text x="228" y="530">BLEU-1/4 · 效率指标 · 自摄测试</text>
+  <rect class="box" x="456" y="476" width="432" height="66" rx="9"/>
+  <text class="head" x="672" y="502">RNN 与 LSTM 对比及机制分析</text>
+  <text x="672" y="530">分句长对比 · 梯度消失 · 总结</text>
 </g>
-<path class="link" d="M228 564V574H672V564"/>
-<path class="arrow" d="M450 574V584"/>
-<rect x="50" y="584" width="800" height="36" rx="7" fill="#dcebdc" stroke="#779e7e" stroke-width="1.3"/>
-<text class="head" x="450" y="608">实验总结　｜　比较 Vanilla RNN 与 LSTM 的生成质量、训练效率和长序列建模能力</text>
 </svg>

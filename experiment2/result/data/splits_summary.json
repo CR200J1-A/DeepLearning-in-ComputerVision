@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "min_freq": 2,
+  "max_len": 30,
+  "raw_train_tokens": 26347,
+  "vocab_size": 15948,
+  "train_images": 113287,
+  "train_captions": 566746,
+  "val_images": 5000,
+  "val_captions": 25014,
+  "test_images": 5000,
+  "test_captions": 25007,
+  "zero_overlap_verified": true
+}
