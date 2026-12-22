@@ -163,4 +163,192 @@
 
   renderList();
   selectItem(D.own_captions[0]);
+
+  // === Live browser custom-image captioning via quantized ONNX ===
+  const e2Sessions = {};
+  let itos = null;
+  const START_IDX = 2;
+  const END_IDX = 3;
+  const MAX_LEN = 30;
+  const MEAN = [0.485, 0.456, 0.406];
+  const STD = [0.229, 0.224, 0.225];
+
+  const setCustomStatus = (msg, cls = "") => {
+    const el = $("#e2CustomStatus");
+    el.textContent = msg;
+    el.className = "status-bar " + cls;
+  };
+
+  async function ensureE2Models() {
+    if (!window.ort) throw new Error("ONNX Runtime Web 未加载成功，请检查网络连接。");
+    ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/";
+    if (!itos) {
+      setCustomStatus("正在加载词表 itos.json (15,949 词元)...");
+      const r = await fetch("models/exp2/itos.json");
+      if (!r.ok) throw new Error("itos.json 加载失败");
+      itos = await r.json();
+    }
+    const defs = [
+      ["enc", "models/exp2/resnet50_enc.onnx", "ResNet50 图像编码器"],
+      ["ri", "models/exp2/rnn_init.onnx", "Vanilla RNN 初始化"],
+      ["rs", "models/exp2/rnn_step.onnx", "Vanilla RNN 解码器"],
+      ["li", "models/exp2/lstm_init.onnx", "LSTM 初始化"],
+      ["ls", "models/exp2/lstm_step.onnx", "LSTM 解码器"],
+    ];
+    for (const [k, url, label] of defs) {
+      if (!e2Sessions[k]) {
+        setCustomStatus(`正在加载 ${label}（首次运行后将缓存在浏览器）...`);
+        e2Sessions[k] = await ort.InferenceSession.create(url, { executionProviders: ["wasm"] });
+      }
+    }
+  }
+
+  function imgToResNetTensor(imgEl) {
+    const cv = document.createElement("canvas");
+    cv.width = 224; cv.height = 224;
+    const ctx = cv.getContext("2d");
+    ctx.drawImage(imgEl, 0, 0, 224, 224);
+    const data = ctx.getImageData(0, 0, 224, 224).data;
+    const out = new Float32Array(3 * 224 * 224);
+    const plane = 224 * 224;
+    for (let i = 0; i < plane; i++) {
+      out[i] = (data[i * 4] / 255 - MEAN[0]) / STD[0];
+      out[plane + i] = (data[i * 4 + 1] / 255 - MEAN[1]) / STD[1];
+      out[2 * plane + i] = (data[i * 4 + 2] / 255 - MEAN[2]) / STD[2];
+    }
+    return new ort.Tensor("float32", out, [1, 3, 224, 224]);
+  }
+
+  function argmax(arr) {
+    let bi = 0, bv = arr[0];
+    for (let i = 1; i < arr.length; i++) {
+      if (arr[i] > bv) { bv = arr[i]; bi = i; }
+    }
+    return bi;
+  }
+
+  function logSoftmaxTopK(logits, k) {
+    let mx = -Infinity;
+    for (let i = 0; i < logits.length; i++) if (logits[i] > mx) mx = logits[i];
+    let sumExp = 0;
+    for (let i = 0; i < logits.length; i++) sumExp += Math.exp(logits[i] - mx);
+    const logZ = mx + Math.log(sumExp);
+    const top = [];
+    for (let i = 0; i < logits.length; i++) {
+      const lp = logits[i] - logZ;
+      if (top.length < k || lp > top[top.length - 1].lp) {
+        top.push({ id: i, lp });
+        top.sort((a, b) => b.lp - a.lp);
+        if (top.length > k) top.pop();
+      }
+    }
+    return top;
+  }
+
+  async function decodeRnnGreedy(featTensor) {
+    const t0 = performance.now();
+    let { h0 } = await e2Sessions.ri.run({ features: featTensor });
+    let h = h0;
+    let tok = new ort.Tensor("int64", BigInt64Array.from([BigInt(START_IDX)]), [1]);
+    const words = [];
+    for (let s = 0; s < MAX_LEN; s++) {
+      const out = await e2Sessions.rs.run({ token: tok, h });
+      const nid = argmax(out.logits.data);
+      if (nid === END_IDX) break;
+      words.push(itos[nid] || "<unk>");
+      h = out.h_next;
+      tok = new ort.Tensor("int64", BigInt64Array.from([BigInt(nid)]), [1]);
+    }
+    return { text: words.join(" "), ms: performance.now() - t0 };
+  }
+
+  async function decodeLstmGreedy(featTensor) {
+    const t0 = performance.now();
+    let { h0, c0 } = await e2Sessions.li.run({ features: featTensor });
+    let h = h0, c = c0;
+    let tok = new ort.Tensor("int64", BigInt64Array.from([BigInt(START_IDX)]), [1]);
+    const words = [];
+    for (let s = 0; s < MAX_LEN; s++) {
+      const out = await e2Sessions.ls.run({ token: tok, h, c });
+      const nid = argmax(out.logits.data);
+      if (nid === END_IDX) break;
+      words.push(itos[nid] || "<unk>");
+      h = out.h_next;
+      c = out.c_next;
+      tok = new ort.Tensor("int64", BigInt64Array.from([BigInt(nid)]), [1]);
+    }
+    return { text: words.join(" "), ms: performance.now() - t0 };
+  }
+
+  async function decodeLstmBeam(featTensor, width = 3) {
+    const t0 = performance.now();
+    const { h0, c0 } = await e2Sessions.li.run({ features: featTensor });
+    let beams = [{ ids: [], logP: 0, h: h0, c: c0, lastTok: START_IDX, done: false }];
+    for (let s = 0; s < MAX_LEN; s++) {
+      const nextBeams = [];
+      let allDone = true;
+      for (const b of beams) {
+        if (b.done) { nextBeams.push(b); continue; }
+        allDone = false;
+        const tok = new ort.Tensor("int64", BigInt64Array.from([BigInt(b.lastTok)]), [1]);
+        const out = await e2Sessions.ls.run({ token: tok, h: b.h, c: b.c });
+        const top = logSoftmaxTopK(out.logits.data, width);
+        for (const cand of top) {
+          if (cand.id === END_IDX) {
+            nextBeams.push({ ids: b.ids.slice(), logP: b.logP + cand.lp, h: out.h_next, c: out.c_next, lastTok: cand.id, done: true });
+          } else {
+            nextBeams.push({ ids: b.ids.concat(cand.id), logP: b.logP + cand.lp, h: out.h_next, c: out.c_next, lastTok: cand.id, done: false });
+          }
+        }
+      }
+      if (allDone) break;
+      nextBeams.sort((a, b) => (b.logP / Math.pow(Math.max(1, b.ids.length), 0.7)) - (a.logP / Math.pow(Math.max(1, a.ids.length), 0.7)));
+      beams = nextBeams.slice(0, width);
+    }
+    const best = beams[0];
+    return { text: best.ids.map((id) => itos[id] || "<unk>").join(" "), ms: performance.now() - t0 };
+  }
+
+  $("#e2UploadBtn").addEventListener("click", () => $("#e2FileInput").click());
+  $("#e2FileInput").addEventListener("change", async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const btn = $("#e2UploadBtn");
+    btn.disabled = true;
+    const url = URL.createObjectURL(file);
+    try {
+      const imgEl = $("#e2CustomImg");
+      await new Promise((res, rej) => {
+        imgEl.onload = res;
+        imgEl.onerror = rej;
+        imgEl.src = url;
+      });
+      $("#e2CustomResult").style.display = "flex";
+      await ensureE2Models();
+
+      setCustomStatus("正在运行 ResNet50 特征提取与 RNN / LSTM / Beam-3 解码...");
+      const tEnc = performance.now();
+      const encOut = await e2Sessions.enc.run({ input: imgToResNetTensor(imgEl) });
+      const encMs = performance.now() - tEnc;
+      const feat = encOut.features;
+
+      const rnnRes = await decodeRnnGreedy(feat);
+      const lstmRes = await decodeLstmGreedy(feat);
+      const beamRes = await decodeLstmBeam(feat, 3);
+
+      $("#e2CustomRnn").textContent = rnnRes.text || "(empty)";
+      $("#e2CustomRnnTime").textContent = `${rnnRes.ms.toFixed(0)} ms`;
+      $("#e2CustomLstm").textContent = lstmRes.text || "(empty)";
+      $("#e2CustomLstmTime").textContent = `${lstmRes.ms.toFixed(0)} ms`;
+      $("#e2CustomBeam").textContent = beamRes.text || "(empty)";
+      $("#e2CustomBeamTime").textContent = `${beamRes.ms.toFixed(0)} ms`;
+      setCustomStatus(`推理完成！（ResNet50 编码耗时 ${encMs.toFixed(0)} ms）`, "ok");
+    } catch (err) {
+      console.error(err);
+      setCustomStatus("推理出错：" + err.message, "error");
+    } finally {
+      btn.disabled = false;
+      URL.revokeObjectURL(url);
+    }
+  });
 })();

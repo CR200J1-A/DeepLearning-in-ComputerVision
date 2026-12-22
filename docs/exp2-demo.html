@@ -36,6 +36,41 @@
         </div>
       </div>
 
+      <div class="card" style="margin-bottom:20px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <div>
+            <h3 style="margin:0;">📤 上传你自己的照片进行实时推理（纯浏览器运行）</h3>
+            <p style="margin:4px 0 0;font-size:13px;color:var(--muted);">无需后端服务器：本地加载量化后的 ResNet50 编码器与 Vanilla RNN / LSTM 解码器（ONNX Runtime Web），实时生成英文描述。</p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <input id="e2FileInput" type="file" accept="image/*" hidden>
+            <button id="e2UploadBtn" class="tool-btn primary" type="button">📁 选择图片并生成描述</button>
+          </div>
+        </div>
+        <div id="e2CustomStatus" class="status-bar" style="margin-bottom:12px;">
+          提示：点击按钮选择任意本地照片即可体验实时推理（首次运行将自动下载约 55 MB 量化 ONNX 模型并缓存在浏览器中）。
+        </div>
+        <div id="e2CustomResult" style="display:none;gap:16px;align-items:start;flex-wrap:wrap;">
+          <div style="width:220px;height:165px;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:#0f172a;flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+            <img id="e2CustomImg" src="" alt="uploaded" style="width:100%;height:100%;object-fit:contain;">
+          </div>
+          <div style="flex:1;min-width:260px;">
+            <div class="stream-card" style="margin-bottom:8px;">
+              <div class="stream-head"><strong>Vanilla tanh RNN (Greedy)</strong><span id="e2CustomRnnTime" class="pill"></span></div>
+              <div id="e2CustomRnn" style="font-size:14.5px;font-weight:600;"></div>
+            </div>
+            <div class="stream-card" style="margin-bottom:8px;">
+              <div class="stream-head"><strong>LSTM (Greedy)</strong><span id="e2CustomLstmTime" class="pill"></span></div>
+              <div id="e2CustomLstm" style="font-size:14.5px;font-weight:600;"></div>
+            </div>
+            <div class="stream-card" style="margin-bottom:0;">
+              <div class="stream-head"><strong>LSTM (Beam Search, k = 3)</strong><span id="e2CustomBeamTime" class="pill"></span></div>
+              <div id="e2CustomBeam" style="font-size:14.5px;font-weight:600;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="e2-layout">
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
@@ -128,6 +163,7 @@
     CVDL2026 · 实验 2 图像描述交互演示 · 杨君亿 (2024304010) · 西北工业大学民航学院
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
   <script src="data.js"></script>
   <script src="exp2-demo.js"></script>
 </body>
