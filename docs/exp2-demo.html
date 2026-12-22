@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实验 2 交互演示：RNN / LSTM 图像描述逐词回放 | CVDL2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="exp2-demo.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/nwpu_logo.jpg" alt="NWPU Logo">
+        <div>
+          <span>CVDL2026</span>
+          <small>实验 2 · 图像描述交互演示</small>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html">← 返回总览</a>
+        <a href="demo.html">实验 1 体验</a>
+        <a href="exp2-demo.html" class="active">实验 2 演示</a>
+        <button id="themeToggle" class="theme-btn" type="button">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="exp-section" style="margin-top:24px;">
+      <div class="section-head">
+        <div>
+          <span class="section-tag teal">Interactive Caption Playback · 31 Self-Captured Photos</span>
+          <h2>实验 2 交互演示：RNN / LSTM / Beam Search 逐词生成对比</h2>
+          <p>零加载延迟、纯前端交互：从 31 张自摄照片中任选一张，逐词回放 Vanilla RNN、LSTM (Greedy) 与 LSTM (Beam-3) 的生成过程并比对关键词命中情况。</p>
+        </div>
+      </div>
+
+      <div class="e2-layout">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <h3 style="margin:0;">选择自摄照片</h3>
+            <span id="e2PickCount" class="pill">31 张</span>
+          </div>
+          <div class="filters" style="margin-bottom:10px;">
+            <select id="e2Split" style="flex:1;">
+              <option value="all">全部划分</option>
+              <option value="val">验证集 (10)</option>
+              <option value="test">测试集 (21)</option>
+            </select>
+            <select id="e2Cat" style="flex:1;">
+              <option value="all">全部场景</option>
+            </select>
+          </div>
+          <button id="btnRandomE2" class="tool-btn" type="button" style="width:100%;margin-bottom:10px;">🎲 随机切换一张照片</button>
+          <div id="e2List" class="e2-list"></div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="e2-stage-top">
+              <div>
+                <div class="e2-photo-box"><img id="stageImg" src="" alt=""></div>
+                <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <strong id="stageTitle" style="font-size:15px;">1.jpg</strong>
+                  <div id="stageMeta" class="photo-meta"></div>
+                </div>
+              </div>
+              <div>
+                <div class="player-controls">
+                  <button id="btnPlay" class="tool-btn primary" type="button">▶ 逐词播放</button>
+                  <button id="btnPrev" class="tool-btn" type="button">‹ 上一步</button>
+                  <button id="btnNext" class="tool-btn" type="button">下一步 ›</button>
+                  <button id="btnReset" class="tool-btn" type="button">重置</button>
+                  <button id="btnAll" class="tool-btn" type="button">显示全句</button>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+                  <span id="stepLabel" class="pill">Step 1 / 1</span>
+                  <input id="stepSlider" class="step-slider" type="range" min="0" max="10" value="0">
+                </div>
+
+                <div class="stream-card">
+                  <div class="stream-head"><strong>Vanilla tanh RNN (Greedy)</strong><span id="scoreRnn" class="pill"></span></div>
+                  <div id="tokRnn" class="tokens"></div>
+                </div>
+                <div class="stream-card">
+                  <div class="stream-head"><strong>LSTM (Greedy)</strong><span id="scoreLstm" class="pill"></span></div>
+                  <div id="tokLstm" class="tokens"></div>
+                </div>
+                <div class="stream-card">
+                  <div class="stream-head"><strong>LSTM (Beam Search, k = 3)</strong><span id="scoreBeam" class="pill"></span></div>
+                  <div id="tokBeam" class="tokens"></div>
+                </div>
+
+                <div class="legend-row">
+                  <span><i class="legend-dot" style="background:var(--primary);"></i>当前生成词</span>
+                  <span><i class="legend-dot" style="background:var(--teal);"></i>命中参考句关键词</span>
+                  <span><i class="legend-dot" style="background:var(--amber);"></i>相邻重复词</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
+              <h4 style="margin:0 0 6px;font-size:14px;">全部 5 条规范化英文参考描述（Ground Truth）</h4>
+              <ol id="refList" class="ref-list"></ol>
+              <div style="margin-top:12px;font-size:12.5px;color:var(--muted);">
+                🤗 完整 PyTorch 模型权重与词表已托管至 Hugging Face：<a href="https://huggingface.co/jyi0814/cvdl2026-models" target="_blank" rel="noopener">jyi0814/cvdl2026-models ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>空间注意力逐词关注热力图</h3>
+              <div class="figure-box"><img src="assets/exp2/attention_overlays.png" alt="Attention overlays"></div>
+            </div>
+            <div class="card">
+              <h3>RNN vs LSTM 梯度衰减与 BPTT 对比</h3>
+              <div class="figure-box"><img src="assets/exp2/gradient_decay_rnn_vs_lstm.png" alt="Gradient decay"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    CVDL2026 · 实验 2 图像描述交互演示 · 杨君亿 (2024304010) · 西北工业大学民航学院
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="exp2-demo.js"></script>
+</body>
+</html>
