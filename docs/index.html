@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CVDL2026 | 计算机视觉中的深度学习课程作业</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/nwpu_logo.jpg" alt="NWPU Logo">
+        <div>
+          <span>CVDL2026</span>
+          <small>计算机视觉中的深度学习课程作业</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#overview" class="active">总览</a>
+        <a href="#exp1">实验 1：CNN 手写汉字</a>
+        <a href="#exp2">实验 2：RNN 图像描述</a>
+        <a href="#own-gallery">自摄图库 (31)</a>
+        <button id="themeToggle" class="theme-btn" type="button">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="overview" class="hero">
+      <span class="hero-badge">Northwest Polytechnical University · U10M11118.01 · 2026-2027 秋</span>
+      <h1>CVDL2026 · 计算机视觉中的深度学习课程作业</h1>
+      <p class="subtitle">完整展示实验 1（基于 CNN 的手写汉字图像分类）与实验 2（基于 RNN 实现图像描述）的数据集设计、网络框架、定量结果、消融与选做实验以及典型案例分析。</p>
+      <div class="hero-meta">
+        <span>👤 杨君亿（2024304010）</span>
+        <span>🏫 民航学院</span>
+        <span>👨‍🏫 指导教师：王鹏、索伟</span>
+        <span>💻 PyTorch · ResNet50 · CASIA-HWDB1.1 · MS COCO 2017</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#exp1">浏览实验 1 结果</a>
+        <a class="btn btn-ghost" href="#exp2">浏览实验 2 结果</a>
+        <a class="btn btn-ghost" href="https://github.com/CR200J1-A/DeepLearning-in-ComputerVision" target="_blank" rel="noopener">GitHub 源码仓库 ↗</a>
+      </div>
+    </section>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">实验 1 · 公开测试最高 Top-1</div>
+        <div class="kpi-value">95.38%</div>
+        <div class="kpi-note">SmallResNet（仅公开验证选模，3,926 类）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">实验 1 · 整页手写识别 CER</div>
+        <div class="kpi-value">5.61%</div>
+        <div class="kpi-note">OpenCV + 微调 SmallResNet（检测 F1 = 97.69%）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">实验 2 · LSTM 语料级 BLEU-4</div>
+        <div class="kpi-value">26.89%</div>
+        <div class="kpi-note">BLEU-1 = 69.95%（优于 Vanilla RNN +2.29%）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">实验 2 · 自摄跨域评测集</div>
+        <div class="kpi-value">31 张</div>
+        <div class="kpi-note">155 条规范化英文参考句（10 验证 / 21 测试）</div>
+      </div>
+    </div>
+
+    <!-- EXPERIMENT 1 -->
+    <section id="exp1" class="exp-section">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">实验 1 · Image Classification &amp; OCR</span>
+          <h2>实验 1：基于 CNN 的手写汉字图像分类</h2>
+          <p>CASIA-HWDB1.1 全类别（3,926 类）单字识别、三类 CNN 与 HOG-MLP 对比、BN/LN 消融及端到端整页识别。</p>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="e1-data">数据与流程</button>
+        <button class="tab-btn" data-tab="e1-arch">网络框架</button>
+        <button class="tab-btn" data-tab="e1-results">完整结果</button>
+        <button class="tab-btn" data-tab="e1-ablation">微调与消融</button>
+        <button class="tab-btn" data-tab="e1-ocr">整页识别与验证</button>
+      </div>
+
+      <div id="e1-data" class="tab-panel active">
+        <div class="grid-2">
+          <div class="card">
+            <h3>数据集划分与职责隔离</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>划分</th><th>书写者</th><th>样本数</th><th>职责</th></tr></thead>
+                <tbody>
+                  <tr><td>公开训练集</td><td>204 人</td><td>797,893</td><td class="td-left">唯一参与梯度更新</td></tr>
+                  <tr><td>公开验证集</td><td>36 人</td><td>140,786</td><td class="td-left"><strong>唯一选模依据（best.pt）</strong></td></tr>
+                  <tr><td>公开测试集</td><td>60 人</td><td>234,228</td><td class="td-left">最终公开基准定量评估</td></tr>
+                  <tr><td>自写验证集</td><td>1 页</td><td>391 字</td><td class="td-left">仅监测未知书写者泛化 / 微调</td></tr>
+                  <tr><td>自写测试集</td><td>1 页</td><td>302 / 303</td><td class="td-left">完整手写识别系统端到端测试</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout teal">统一预处理：灰度化 → 等比例缩放 → 居中白底填充至 64×64 → 归一化至 [-1, 1]。训练增强为随机仿射变换（±8°、±5% 平移、0.95–1.05 缩放）。</div>
+          </div>
+          <div class="card">
+            <h3>实验流程与样本可视化</h3>
+            <div class="figure-box" data-zoom data-caption="实验 1：手写汉字识别完整实验流程图">
+              <img src="assets/exp1/experiment_flow.svg" alt="Experiment 1 flow">
+              <div class="figure-caption">点击放大：手写汉字识别实验流程图</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>CASIA-HWDB1.1 训练集代表性单字样本</h3>
+          <div class="figure-box" data-zoom data-caption="CASIA-HWDB1.1 训练集单字样本示例">
+            <img src="assets/exp1/casia_full_samples.png" alt="CASIA samples">
+          </div>
+        </div>
+      </div>
+
+      <div id="e1-arch" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <h3>BasicCNN（793,334 参数）</h3>
+            <div class="figure-box" data-zoom data-caption="BasicCNN 网络结构">
+              <img src="assets/exp1/basiccnn.svg" alt="BasicCNN architecture">
+            </div>
+          </div>
+          <div class="card">
+            <h3>SmallResNet（1,202,294 参数）</h3>
+            <div class="figure-box" data-zoom data-caption="SmallResNet 网络结构与残差块">
+              <img src="assets/exp1/smallresnet.svg" alt="SmallResNet architecture">
+            </div>
+          </div>
+          <div class="card">
+            <h3>DS-CNN（623,766 参数）</h3>
+            <div class="figure-box" data-zoom data-caption="DS-CNN 深度可分离卷积网络结构">
+              <img src="assets/exp1/dscnn.svg" alt="DS-CNN architecture">
+            </div>
+          </div>
+          <div class="card">
+            <h3>HOG-MLP 基线（991,958 参数）</h3>
+            <div class="figure-box" data-zoom data-caption="HOG-MLP 特征提取与分类网络结构">
+              <img src="assets/exp1/hog_mlp.svg" alt="HOG-MLP architecture">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="e1-results" class="tab-panel">
+        <div class="card">
+          <h3>仅公开验证集选模（Option A）四模型汇总对比</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>模型</th><th>参数量</th><th>最佳轮次</th><th>训练耗时</th><th>单字推理</th>
+                  <th>公开验证</th><th>手写验证</th><th>公开测试 Top-1</th><th>自写测试 Top-1</th><th>早期 1:1 对照</th>
+                </tr>
+              </thead>
+              <tbody id="exp1ModelTable"></tbody>
+            </table>
+          </div>
+          <div class="callout amber">核心发现：剥离手写验证集选模后，<strong>SmallResNet</strong> 在公开测试集达到最高 <strong>95.38%</strong>，但在零样本自写测试集上因后期过拟合 CASIA 书写风格骤降至 <strong>58.61%</strong>；而 <strong>BasicCNN</strong>（86.09%）与 <strong>DS-CNN</strong>（80.79%）保持了更稳健的跨书写者泛化能力。</div>
+        </div>
+        <div class="grid-2">
+          <div class="card"><h3>公开测试集 Top-1 准确率</h3><div id="exp1Bars"></div></div>
+          <div class="card"><h3>自写测试集 Top-1 准确率（Zero-shot）</h3><div id="exp1HwBars"></div></div>
+        </div>
+        <div class="card">
+          <h3>总体性能对比图</h3>
+          <div class="figure-box" data-zoom data-caption="仅公开验证集选模下四种模型的准确率与推理延迟对比">
+            <img src="assets/exp1/model_comparison.svg" alt="Exp1 model comparison">
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>BasicCNN 训练曲线</h3>
+            <div class="figure-box" data-zoom data-caption="BasicCNN 50 轮训练与验证曲线"><img src="assets/exp1/basic_history.svg" alt="BasicCNN history"></div>
+          </div>
+          <div class="card">
+            <h3>SmallResNet 训练曲线</h3>
+            <div class="figure-box" data-zoom data-caption="SmallResNet 50 轮训练与验证曲线"><img src="assets/exp1/resnet_history.svg" alt="SmallResNet history"></div>
+          </div>
+          <div class="card">
+            <h3>DS-CNN 训练曲线</h3>
+            <div class="figure-box" data-zoom data-caption="DS-CNN 50 轮训练与验证曲线"><img src="assets/exp1/dscnn_history.svg" alt="DS-CNN history"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="e1-ablation" class="tab-panel">
+        <div class="card">
+          <h3>迁移微调与源域遗忘分析（基于 391 字自写验证集微调）</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>模型</th><th>微调策略</th><th>自写测试 Top-1</th><th>相对增益</th><th>CASIA-10k</th><th>源域遗忘</th></tr></thead>
+              <tbody id="exp1FinetuneTable"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>20 类 BatchNorm2d vs LayerNorm2d 批大小敏感性消融（3 随机种子）</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>编号</th><th>方法</th><th>BS</th><th>验证准确率 (%)</th><th>测试准确率 (%)</th><th>最佳轮次</th><th>耗时/轮 (s)</th><th>显存 (MB)</th><th>BS=1 (ms)</th></tr></thead>
+              <tbody id="exp1NormTable"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="figure-box" data-zoom data-caption="BN 与 LN 在不同批大小下的验证准确率变化">
+              <img src="assets/exp1/norm_bs_vs_acc.png" alt="Norm sensitivity">
+            </div>
+          </div>
+          <div class="card">
+            <div class="figure-box" data-zoom data-caption="BN 与 LN 汇总对比">
+              <img src="assets/exp1/norm_summary.png" alt="Norm summary">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="e1-ocr" class="tab-panel">
+        <div class="card">
+          <h3>OpenCV 切分 + SmallResNet 端到端整页识别</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>页面</th><th>检测 P</th><th>检测 R</th><th>检测 F1</th><th>识别器</th><th>匹配框 Top-1</th><th>整页 CER</th><th>耗时</th></tr></thead>
+              <tbody id="exp1OcrTable"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>测试页端到端识别标注结果</h3>
+            <div class="figure-box" data-zoom data-caption="自写测试页 OpenCV + 微调 SmallResNet 端到端识别结果">
+              <img src="assets/exp1/test_annotated_ocr.png" alt="Test page OCR">
+            </div>
+          </div>
+          <div class="card">
+            <h3>特征图演化与局部混淆矩阵</h3>
+            <div class="figure-box" data-zoom data-caption="手写样本各卷积块特征图演化" style="margin-bottom:12px;">
+              <img src="assets/exp1/basic_maps_top2.png" alt="Feature maps">
+            </div>
+            <div class="figure-box" data-zoom data-caption="公开测试集局部形近字混淆矩阵">
+              <img src="assets/exp1/basic_local_cm.png" alt="Confusion matrix">
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>纯 NumPy 手写卷积/池化梯度核对（float64）</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>核对对象</th><th>验证量</th><th>vs PyTorch 最大误差</th><th>vs 数值梯度最大误差</th></tr></thead>
+              <tbody id="exp1GradTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIMENT 2 -->
+    <section id="exp2" class="exp-section">
+      <div class="section-head">
+        <div>
+          <span class="section-tag teal">实验 2 · Image Captioning</span>
+          <h2>实验 2：基于 RNN 实现图像描述</h2>
+          <p>冻结 ResNet50 编码器 + Vanilla tanh RNN / LSTM 双解码器对比、Beam Search (k=3)、手写 BPTT 梯度核验与空间注意力机制。</p>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="e2-data">数据与流程</button>
+        <button class="tab-btn" data-tab="e2-arch">网络框架</button>
+        <button class="tab-btn" data-tab="e2-results">完整结果</button>
+        <button class="tab-btn" data-tab="e2-bonus">选做加分项</button>
+      </div>
+
+      <div id="e2-data" class="tab-panel active">
+        <div class="grid-2">
+          <div class="card">
+            <h3>MS COCO 2017 数据划分</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>划分</th><th>图像数</th><th>描述条数</th><th>图均描述</th><th>平均词数</th></tr></thead>
+                <tbody>
+                  <tr><td>训练集</td><td>113,287</td><td>566,738</td><td>5.00</td><td>10.48</td></tr>
+                  <tr><td>验证集</td><td>5,000</td><td>25,014</td><td>5.00</td><td>10.46</td></tr>
+                  <tr><td>公开测试集</td><td>5,000</td><td>25,015</td><td>5.00</td><td>10.48</td></tr>
+                  <tr><td><strong>合计</strong></td><td><strong>123,287</strong></td><td><strong>616,767</strong></td><td><strong>5.00</strong></td><td><strong>10.48</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout">词表严格仅由训练集构建（min_freq = 2），共 <strong>15,949</strong> 词元；最大生成长度 30 覆盖 99.93% 的训练句。自摄数据集共 <strong>31 张</strong>（10 验证 / 21 测试，155 条规范化英文参考句）。</div>
+          </div>
+          <div class="card">
+            <h3>实验流程</h3>
+            <div class="figure-box" data-zoom data-caption="实验 2：图像描述生成与双解码器对比实验流程">
+              <img src="assets/exp2/experiment2_pipeline.svg" alt="Experiment 2 pipeline">
+            </div>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>COCO 代表性样本</h3>
+            <div class="figure-box" data-zoom data-caption="MS COCO 2017 训练集代表性样本"><img src="assets/exp2/coco_samples.png" alt="COCO samples"></div>
+          </div>
+          <div class="card">
+            <h3>描述长度分布与高频词</h3>
+            <div class="figure-box" data-zoom data-caption="MS COCO 2017 长度分布与前 15 高频词"><img src="assets/exp2/coco_stats.svg" alt="COCO stats"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="e2-arch" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <h3>冻结预训练 ResNet50 图像编码器</h3>
+            <div class="figure-box" data-zoom data-caption="ResNet50 特征提取结构（2048 维 FP16 离线缓存）">
+              <img src="assets/exp2/resnet50_feature_extraction.svg" alt="ResNet50 encoder">
+            </div>
+          </div>
+          <div class="card">
+            <h3>Vanilla tanh RNN 解码器</h3>
+            <div class="figure-box" data-zoom data-caption="普通 tanh RNN 解码器结构">
+              <img src="assets/exp2/vanilla_rnn_architecture.svg" alt="Vanilla RNN">
+            </div>
+          </div>
+          <div class="card">
+            <h3>LSTM 解码器（门控记忆通路）</h3>
+            <div class="figure-box" data-zoom data-caption="LSTM 解码器结构">
+              <img src="assets/exp2/lstm_architecture.svg" alt="LSTM">
+            </div>
+          </div>
+          <div class="card">
+            <h3>LSTM + 空间注意力解码器（选做）</h3>
+            <div class="figure-box" data-zoom data-caption="空间注意力 LSTM 解码器结构">
+              <img src="assets/exp2/spatial_attention_lstm_architecture.svg" alt="Spatial Attention LSTM">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="e2-results" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <h3>MS COCO 测试集（5,000 图）核心指标</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>指标</th><th>Vanilla RNN (tanh)</th><th>LSTM</th></tr></thead>
+                <tbody id="exp2MainTable"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card">
+            <h3>句长分桶 BLEU 对比</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>长度分桶</th><th>图像数</th><th>RNN B-1</th><th>LSTM B-1</th><th>RNN B-4</th><th>LSTM B-4</th></tr></thead>
+                <tbody id="exp2BucketTable"></tbody>
+              </table>
+            </div>
+            <h3 style="margin-top:16px;">自摄照片 BLEU 与推理耗时</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>模型 / 解码</th><th>Val (10 张) B-1/B-4</th><th>Test (21 张) B-1/B-4</th><th>平均延迟</th></tr></thead>
+                <tbody id="exp2OwnBleuTable"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Vanilla RNN 训练曲线</h3>
+            <div class="figure-box" data-zoom data-caption="Vanilla RNN 训练与验证曲线"><img src="assets/exp2/rnn_curves.png" alt="RNN curves"></div>
+          </div>
+          <div class="card">
+            <h3>LSTM 训练曲线</h3>
+            <div class="figure-box" data-zoom data-caption="LSTM 训练与验证曲线"><img src="assets/exp2/lstm_curves.png" alt="LSTM curves"></div>
+          </div>
+          <div class="card">
+            <h3>双解码器综合对比</h3>
+            <div class="figure-box" data-zoom data-caption="Vanilla RNN vs LSTM 曲线与 BLEU 对比"><img src="assets/exp2/rnn_vs_lstm_comparison.png" alt="RNN vs LSTM"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="e2-bonus" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <h3>空间注意力机制对比（8,000 训练子集，8 轮）</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>模型</th><th>参数量</th><th>最佳 Loss</th><th>BLEU-1</th><th>BLEU-4</th><th>延迟</th></tr></thead>
+                <tbody id="exp2AttnTable"></tbody>
+              </table>
+            </div>
+            <div class="figure-box" data-zoom data-caption="空间注意力训练曲线" style="margin-top:14px;">
+              <img src="assets/exp2/attention_training_curves.png" alt="Attention curves">
+            </div>
+          </div>
+          <div class="card">
+            <h3>空间注意力热力图可视化</h3>
+            <div class="figure-box" data-zoom data-caption="空间注意力逐词关注区域叠加图">
+              <img src="assets/exp2/attention_overlays.png" alt="Attention overlays">
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>手写 RNN 单元与 BPTT 梯度核对及梯度衰减</h3>
+          <p id="exp2BpttMeta"></p>
+          <div class="grid-2">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>步长 T</th><th>RNN ||dh0||</th><th>相对变化</th><th>LSTM ||dh0||</th><th>相对变化</th><th>LSTM ||dc0||</th><th>相对变化</th></tr></thead>
+                <tbody id="exp2BpttTable"></tbody>
+              </table>
+            </div>
+            <div class="figure-box" data-zoom data-caption="训练后 RNN vs LSTM 随序列步长 T 的梯度范数变化">
+              <img src="assets/exp2/gradient_decay_rnn_vs_lstm.png" alt="Gradient decay">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELF-CAPTURED GALLERY -->
+    <section id="own-gallery" class="exp-section">
+      <div class="section-head">
+        <div>
+          <span class="section-tag teal">Interactive Gallery · 31 Photos</span>
+          <h2>自摄照片完整标注与模型输出画廊</h2>
+          <p>支持按划分（val / test）、场景类别、难度筛选及关键词搜索，点击任意照片可全屏放大。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="filters">
+          <select id="filterSplit">
+            <option value="all">全部划分 (val + test)</option>
+            <option value="val">验证集 val (10)</option>
+            <option value="test">测试集 test (21)</option>
+          </select>
+          <select id="filterCat">
+            <option value="all">全部场景类别</option>
+          </select>
+          <select id="filterDiff">
+            <option value="all">全部难度</option>
+            <option value="easy">easy</option>
+            <option value="medium">medium</option>
+            <option value="hard">hard</option>
+          </select>
+          <input id="filterSearch" type="search" placeholder="搜索文件名、参考句或模型输出…">
+          <span id="galleryCount" class="pill">显示 31 / 31 张照片</span>
+        </div>
+        <div id="ownGallery" class="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    CVDL2026 · 计算机视觉中的深度学习课程作业 · 杨君亿 (2024304010) · 西北工业大学民航学院
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <button id="lightboxClose" class="lightbox-close" aria-label="关闭">×</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="">
+      <div id="lightboxCap" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

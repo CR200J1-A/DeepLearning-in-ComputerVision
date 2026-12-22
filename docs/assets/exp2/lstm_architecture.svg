@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432pt" height="292pt" viewBox="0 0 1120 756">
+<title>LSTM Captioning Decoder</title>
+<defs>
+<marker id="arrow" viewBox="0 0 8 8" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z"/></marker>
+<style>
+text{font-family:Arial,"Noto Sans CJK SC",sans-serif;font-size:18px;text-anchor:middle;fill:#151515}
+.title{font-size:28px;font-weight:bold}
+.h{font-size:22px;font-weight:bold}
+.b{font-weight:bold}
+.small{font-size:16.5px}
+.w,.a{stroke:#111;stroke-width:1.65;fill:none}
+.a{marker-end:url(#arrow)}
+</style>
+</defs>
+<rect width="1120" height="756" fill="white"/>
+
+<g id="decoder">
+<text x="355" y="38" class="title">LSTM Captioning Decoder</text>
+<text x="355" y="68" class="small">Single-Layer LSTM  ·  Gated Cell Highway  ·  Greedy Decoding</text>
+
+<text x="344" y="114" class="b">Cached ResNet50 Feature</text>
+<text x="609" y="114">2048-d</text>
+<path class="a" d="M344 121V146"/>
+
+<text x="116" y="168" class="b">State Init</text>
+<rect x="218" y="146" width="252" height="36" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="170">2× Linear(2048, 512) + tanh</text>
+<text x="609" y="168">h₀, c₀ : 1 × 512</text>
+<path class="a" d="M344 182V220"/>
+
+<text x="116" y="242" class="b">Text Input</text>
+<rect x="218" y="220" width="252" height="34" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="243">Token IDs (&lt;START&gt;, w₁..wₜ)</text>
+<text x="609" y="242">B × T</text>
+<path class="a" d="M344 254V286"/>
+
+<text x="116" y="308" class="b">Embedding</text>
+<rect x="218" y="286" width="252" height="34" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="309">Embedding(15948, 256)</text>
+<text x="609" y="308">B × T × 256</text>
+<path class="a" d="M344 320V356"/>
+
+<g id="lstm_stage">
+<text x="116" y="420" class="b">Recurrent</text>
+<text x="116" y="446" class="small">T ≤ 30 steps</text>
+<rect x="218" y="356" width="252" height="34" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="379">Step 1: LSTM Gated Cell</text>
+<path class="a" d="M344 390v20"/>
+<rect x="218" y="410" width="252" height="34" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="433">Step t: LSTM Gated Cell</text>
+<path class="a" d="M344 444v20"/>
+<rect x="218" y="464" width="252" height="34" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="487">Step T: LSTM Gated Cell</text>
+<path class="a" d="M344 345H476 C546 345 546 508 476 508H344"/>
+<text x="609" y="433">B × T × 512</text>
+</g>
+<path class="a" d="M344 498V538"/>
+
+<text x="116" y="560" class="b">Classifier</text>
+<rect x="218" y="538" width="252" height="34" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="561">Linear(512, 15948)</text>
+<text x="609" y="560">B × T × 15948</text>
+<path class="a" d="M344 572V612"/>
+
+<rect x="195" y="612" width="298" height="38" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="637" class="b">CrossEntropy (ignore PAD = 0)</text>
+<text x="609" y="637">Loss / Logits</text>
+<text x="344" y="688" class="small">Gradient Clipping: max norm = 5.0  ·  Adam (lr = 0.001)</text>
+<text x="344" y="716" class="small">Separate cell state cₜ decouples memory from step output</text>
+</g>
+
+<path d="M713 20V535" stroke="#b7b7b7" stroke-width="1"/>
+
+<g id="detail">
+<text x="916" y="39" class="h">LSTM Gated Cell</text>
+<text x="916" y="68" class="small">Additive cell highway  ·  3 sigmoid gates</text>
+
+<text x="772" y="132" class="b">cₜ₋₁</text>
+<path class="a" d="M794 126H836"/>
+<circle cx="850" cy="126" r="13" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="850" y="132">×</text>
+<path class="a" d="M863 126H937"/>
+<circle cx="950" cy="126" r="13" fill="white" stroke="black" stroke-width="1.8"/>
+<path class="w" d="M942 126h16M950 118v16"/>
+<path class="a" d="M963 126H1046"/>
+<text x="1068" y="132" class="b">cₜ</text>
+
+<rect x="742" y="232" width="66" height="36" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="775" y="256">fₜ (σ)</text>
+<path class="a" d="M775 232V166H850V139"/>
+
+<rect x="822" y="232" width="66" height="36" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="855" y="256">iₜ (σ)</text>
+
+<rect x="902" y="232" width="84" height="36" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="944" y="256">gₜ (tanh)</text>
+
+<circle cx="950" cy="186" r="13" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="950" y="192">×</text>
+<path class="a" d="M855 232V186H937"/>
+<path class="a" d="M944 232V199"/>
+<path class="a" d="M950 173V139"/>
+
+<rect x="1002" y="232" width="76" height="36" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="1040" y="256">oₜ (σ)</text>
+
+<rect x="1002" y="318" width="76" height="36" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="1040" y="342">tanh</text>
+<path class="a" d="M1040 126V318"/>
+<path class="a" d="M1040 268V300H1088V394H1053"/>
+<circle cx="1040" cy="394" r="13" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="1040" y="400">×</text>
+<path class="a" d="M1040 354V381"/>
+<path class="a" d="M1040 407V442"/>
+<text x="1040" y="466" class="b">hₜ (512-d)</text>
+
+<rect x="742" y="342" width="212" height="38" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="848" y="367">Concat [ xₜ , hₜ₋₁ ]</text>
+<path class="a" d="M775 342V268"/>
+<path class="a" d="M855 342V268"/>
+<path class="a" d="M944 342V268"/>
+<path class="a" d="M848 380V404H988V250H1002"/>
+
+<text x="790" y="454" class="small">xₜ (256-d)</text>
+<text x="898" y="454" class="small">hₜ₋₁ (512-d)</text>
+<path class="a" d="M790 434V380"/>
+<path class="a" d="M898 434V380"/>
+
+<text x="916" y="502" class="small">cₜ = fₜ ⊙ cₜ₋₁ + iₜ ⊙ gₜ keeps gradients</text>
+<text x="916" y="524" class="small">bounded and steady over long steps</text>
+</g>
+
+<g id="summary">
+<path d="M735 554H1097" stroke="#aaa"/>
+<text x="916" y="592" class="b">Model Summary</text>
+<text x="916" y="624">Parameters: 15,939,148</text>
+<text x="916" y="652">Best Val Epoch: 3  ·  Loss: 2.3485</text>
+<text x="916" y="680">Test BLEU-1: 69.95%  ·  BLEU-4: 26.89%</text>
+<text x="916" y="710" class="small">Avg Train: 144.46 s/ep  ·  Infer: 11.770 ms</text>
+</g>
+</svg>

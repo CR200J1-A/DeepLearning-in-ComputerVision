@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432pt" height="292pt" viewBox="0 0 1120 756">
+<title>Vanilla tanh RNN Captioning Decoder</title>
+<defs>
+<marker id="arrow" viewBox="0 0 8 8" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z"/></marker>
+<style>
+text{font-family:Arial,"Noto Sans CJK SC",sans-serif;font-size:18px;text-anchor:middle;fill:#151515}
+.title{font-size:28px;font-weight:bold}
+.h{font-size:22px;font-weight:bold}
+.b{font-weight:bold}
+.small{font-size:16.5px}
+.w,.a{stroke:#111;stroke-width:1.65;fill:none}
+.a{marker-end:url(#arrow)}
+</style>
+</defs>
+<rect width="1120" height="756" fill="white"/>
+
+<g id="decoder">
+<text x="355" y="38" class="title">Vanilla tanh RNN Decoder</text>
+<text x="355" y="68" class="small">Single-Layer RNN  ·  Teacher Forcing  ·  Greedy Decoding</text>
+
+<text x="344" y="114" class="b">Cached ResNet50 Feature</text>
+<text x="609" y="114">2048-d</text>
+<path class="a" d="M344 121V146"/>
+
+<text x="116" y="168" class="b">State Init</text>
+<rect x="218" y="146" width="252" height="34" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="169">Linear(2048, 512) + tanh</text>
+<text x="609" y="168">h₀ : 1 × 512</text>
+<path class="a" d="M344 180V220"/>
+
+<text x="116" y="242" class="b">Text Input</text>
+<rect x="218" y="220" width="252" height="34" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="243">Token IDs (&lt;START&gt;, w₁..wₜ)</text>
+<text x="609" y="242">B × T</text>
+<path class="a" d="M344 254V286"/>
+
+<text x="116" y="308" class="b">Embedding</text>
+<rect x="218" y="286" width="252" height="34" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="309">Embedding(15948, 256)</text>
+<text x="609" y="308">B × T × 256</text>
+<path class="a" d="M344 320V356"/>
+
+<g id="rnn_stage">
+<text x="116" y="420" class="b">Recurrent</text>
+<text x="116" y="446" class="small">T ≤ 30 steps</text>
+<rect x="218" y="356" width="252" height="34" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="379">Step 1: tanh RNN Cell</text>
+<path class="a" d="M344 390v20"/>
+<rect x="218" y="410" width="252" height="34" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="433">Step t: tanh RNN Cell</text>
+<path class="a" d="M344 444v20"/>
+<rect x="218" y="464" width="252" height="34" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="487">Step T: tanh RNN Cell</text>
+<path class="a" d="M344 345H476 C546 345 546 508 476 508H344"/>
+<text x="609" y="433">B × T × 512</text>
+</g>
+<path class="a" d="M344 498V538"/>
+
+<text x="116" y="560" class="b">Classifier</text>
+<rect x="218" y="538" width="252" height="34" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="561">Linear(512, 15948)</text>
+<text x="609" y="560">B × T × 15948</text>
+<path class="a" d="M344 572V612"/>
+
+<rect x="195" y="612" width="298" height="38" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="637" class="b">CrossEntropy (ignore PAD = 0)</text>
+<text x="609" y="637">Loss / Logits</text>
+<text x="344" y="688" class="small">Gradient Clipping: max norm = 5.0  ·  Adam (lr = 0.001)</text>
+<text x="344" y="716" class="small">Shared hₜ carries both short-term syntax and visual memory</text>
+</g>
+
+<path d="M713 20V535" stroke="#b7b7b7" stroke-width="1"/>
+
+<g id="detail">
+<text x="916" y="39" class="h">Vanilla tanh RNN Cell</text>
+<text x="916" y="68" class="small">No gating  ·  Single hidden path</text>
+
+<text x="822" y="122" class="b">xₜ (256-d)</text>
+<text x="1008" y="122" class="b">hₜ₋₁ (512-d)</text>
+<path class="a" d="M822 130V168"/>
+<path class="a" d="M1008 130V168"/>
+
+<rect x="744" y="168" width="156" height="40" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="822" y="194">Wᵢₕ xₜ + bᵢₕ</text>
+
+<rect x="930" y="168" width="156" height="40" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="1008" y="194">Wₕₕ hₜ₋₁ + bₕₕ</text>
+
+<path class="a" d="M822 208V270H902"/>
+<path class="a" d="M1008 208V270H928"/>
+
+<circle cx="915" cy="270" r="14" fill="white" stroke="black" stroke-width="1.8"/>
+<path class="w" d="M907 270h16M915 262v16"/>
+<text x="915" y="310" class="small">Pre-activation</text>
+
+<path class="a" d="M915 284V338"/>
+<rect x="828" y="338" width="174" height="40" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="915" y="364" class="b">tanh</text>
+
+<path class="a" d="M915 378V430"/>
+<text x="915" y="454" class="b">hₜ (512-d)</text>
+<path class="a" d="M1002 358H1065V450H972"/>
+<text x="1032" y="410" class="small">to next t</text>
+
+<text x="916" y="502" class="small">Backprop multiplies (1 - hₜ²) · Wₕₕ</text>
+<text x="916" y="524" class="small">across every recurrent step</text>
+</g>
+
+<g id="summary">
+<path d="M735 554H1097" stroke="#aaa"/>
+<text x="916" y="592" class="b">Model Summary</text>
+<text x="916" y="624">Parameters: 13,707,340</text>
+<text x="916" y="652">Best Val Epoch: 3  ·  Loss: 2.5759</text>
+<text x="916" y="680">Test BLEU-1: 67.42%  ·  BLEU-4: 24.60%</text>
+<text x="916" y="710" class="small">Avg Train: 132.96 s/ep  ·  Infer: 11.241 ms</text>
+</g>
+</svg>
