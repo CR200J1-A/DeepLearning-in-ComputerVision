@@ -234,3 +234,62 @@
   border-radius: 8px;
   margin: 0 auto 8px;
 }
+
+.hw-browser-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.hw-char-btn {
+  border: 1px solid var(--border);
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #1f2937;
+  font-size: 11px;
+  transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+}
+.hw-char-btn:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+.hw-char-btn.active {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-soft);
+}
+.hw-char-btn img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+.hw-char-meta {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.hw-tag {
+  font-size: 9.5px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  color: #334155;
+}
+.hw-tag.val { background: #dbeafe; color: #1d4ed8; }
+.hw-tag.test { background: #ccfbf1; color: #0f766e; }
+.gt-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--amber-soft);
+  color: var(--amber);
+  font-size: 12.5px;
+  font-weight: 700;
+}

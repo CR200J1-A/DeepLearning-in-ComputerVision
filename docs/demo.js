@@ -70,8 +70,18 @@
     redraw();
   };
   const endDraw = () => { currentStroke = null; };
+  const setGtLabel = (label) => {
+    const badge = $("#gtBadge");
+    if (!badge) return;
+    if (label) {
+      badge.textContent = `真实标签：${label}`;
+      badge.style.display = "inline-block";
+    } else {
+      badge.style.display = "none";
+    }
+  };
 
-  drawCanvas.addEventListener("mousedown", startDraw);
+  drawCanvas.addEventListener("mousedown", (e) => { setGtLabel(null); startDraw(e); });
   drawCanvas.addEventListener("mousemove", moveDraw);
   window.addEventListener("mouseup", endDraw);
   drawCanvas.addEventListener("touchstart", startDraw, { passive: false });
@@ -114,6 +124,7 @@
 
   $$(".sample-btn").forEach((btn) => {
     btn.addEventListener("click", async () => {
+      setGtLabel(btn.querySelector("span")?.textContent || null);
       await loadImageToCanvas(btn.dataset.src);
       runInference();
     });
@@ -527,5 +538,76 @@
   $("#btnPredict").addEventListener("click", runInference);
 
   // Auto-load sample 1 visually onto the canvas (without auto-downloading ONNX until clicked)
+  setGtLabel("铁");
   loadImageToCanvas("assets/exp1/demo_samples/s1.png").then(() => preprocess());
+
+  // Full 694-char handwritten dataset browser
+  let hwItems = [];
+  let hwFiltered = [];
+  let hwShown = 0;
+  const HW_PAGE = 72;
+
+  const renderHwGrid = (append = false) => {
+    const grid = $("#hwGrid");
+    if (!append) {
+      grid.innerHTML = "";
+      hwShown = 0;
+    }
+    const next = hwFiltered.slice(hwShown, hwShown + HW_PAGE);
+    for (const item of next) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "hw-char-btn";
+      btn.innerHTML = `
+        <img src="assets/exp1/handwritten_all/${item.file}" alt="${item.label}" loading="lazy">
+        <div class="hw-char-meta"><strong>${item.label}</strong><span class="hw-tag ${item.split}">${item.split}</span></div>
+      `;
+      btn.addEventListener("click", async () => {
+        $$(".hw-char-btn.active").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        setGtLabel(`${item.label} (${item.split})`);
+        await loadImageToCanvas(`assets/exp1/handwritten_all/${item.file}`);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        runInference();
+      });
+      grid.appendChild(btn);
+    }
+    hwShown += next.length;
+    $("#hwCount").textContent = `显示 ${hwShown} / ${hwFiltered.length} 字`;
+    $("#hwLoadMore").style.display = hwShown < hwFiltered.length ? "inline-block" : "none";
+  };
+
+  const applyHwFilter = () => {
+    const sp = $("#hwSplitFilter").value;
+    const q = $("#hwSearch").value.trim();
+    hwFiltered = hwItems.filter((item) => {
+      if (sp !== "all" && item.split !== sp) return false;
+      if (q && !item.label.includes(q)) return false;
+      return true;
+    });
+    renderHwGrid(false);
+  };
+
+  $("#hwSplitFilter").addEventListener("change", applyHwFilter);
+  $("#hwSearch").addEventListener("input", applyHwFilter);
+  $("#hwLoadMore").addEventListener("click", () => renderHwGrid(true));
+  $("#hwRandom").addEventListener("click", async () => {
+    if (!hwFiltered.length) return;
+    const item = hwFiltered[Math.floor(Math.random() * hwFiltered.length)];
+    setGtLabel(`${item.label} (${item.split})`);
+    await loadImageToCanvas(`assets/exp1/handwritten_all/${item.file}`);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    runInference();
+  });
+
+  fetch("assets/exp1/handwritten_all/manifest.json")
+    .then((r) => r.json())
+    .then((data) => {
+      hwItems = data;
+      applyHwFilter();
+    })
+    .catch((err) => {
+      console.error(err);
+      $("#hwCount").textContent = "数据集清单加载失败";
+    });
 })();

@@ -84,7 +84,7 @@
           </div>
 
           <div class="card">
-            <h3>3. 四模型 Top-5 预测结果与耗时</h3>
+            <h3>3. 四模型 Top-5 预测结果与耗时 <span id="gtBadge" class="gt-badge" style="display:none;"></span></h3>
             <div id="predGrid" class="pred-grid">
               <p style="color:var(--muted);font-size:13.5px;grid-column:1/-1;margin:0;">等待运行推理…</p>
             </div>
@@ -102,6 +102,25 @@
               <p style="color:var(--muted);font-size:13.5px;margin:0;">点击「开始识别并可视化」后，这里将实时显示三个卷积阶段的 Top-6 高响应特征图与 HOG 8×8 梯度方向直方图。</p>
             </div>
           </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px;">
+        <h3>5. 完整自写手写汉字数据集浏览器（694 字：验证集 391 + 测试集 303）</h3>
+        <p>点击任意手写单字即可自动载入画板、执行四模型推理并查看特征图；可按划分或汉字检索筛选。</p>
+        <div class="filters">
+          <select id="hwSplitFilter">
+            <option value="all">全部划分 (694)</option>
+            <option value="val">验证集 val (391)</option>
+            <option value="test">测试集 test (303)</option>
+          </select>
+          <input id="hwSearch" type="search" placeholder="输入汉字搜索（如：铁、路、运、输）…">
+          <span id="hwCount" class="pill">加载中…</span>
+          <button id="hwRandom" class="tool-btn" type="button">🎲 随机选一字</button>
+        </div>
+        <div id="hwGrid" class="hw-browser-grid"></div>
+        <div style="text-align:center;margin-top:14px;">
+          <button id="hwLoadMore" class="tool-btn" type="button" style="display:none;">加载更多</button>
         </div>
       </div>
     </section>
