@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>在线体验：手写汉字四模型实时推理与特征图 | CVDL2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/nwpu_logo.jpg" alt="NWPU Logo">
+        <div>
+          <span>CVDL2026</span>
+          <small>实验 1 · 在线实时推理与特征图</small>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html">← 返回总览</a>
+        <a href="demo.html" class="active">在线体验</a>
+        <button id="themeToggle" class="theme-btn" type="button">🌙 深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="exp-section" style="margin-top:24px;">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">Live Browser Inference · ONNX Runtime Web</span>
+          <h2>实验 1 在线体验：手写汉字四模型识别与特征图可视化</h2>
+          <p>纯前端运行（零后端服务器），直接加载 Option A 仅公开验证集选模的四个真实权重：BasicCNN、SmallResNet、DS-CNN 与 HOG-MLP。</p>
+        </div>
+      </div>
+
+      <div id="statusBar" class="status-bar">
+        请手写一个汉字、上传图片或点击内置示例字，然后点击「开始识别并可视化」（首次运行将自动加载约 14 MB ONNX 模型至浏览器缓存）。
+      </div>
+
+      <div class="demo-layout">
+        <div class="card">
+          <h3>1. 输入手写汉字</h3>
+          <div class="canvas-wrap">
+            <canvas id="drawCanvas" width="256" height="256"></canvas>
+          </div>
+          <div class="stroke-row">
+            <span>笔刷粗细</span>
+            <input id="strokeRange" type="range" min="6" max="24" value="14">
+            <strong id="strokeVal">14</strong>
+          </div>
+          <div class="canvas-tools">
+            <button id="btnUndo" class="tool-btn" type="button">撤销</button>
+            <button id="btnClear" class="tool-btn" type="button">清空</button>
+            <button id="btnPredict" class="tool-btn primary" type="button">▶ 开始识别并可视化</button>
+          </div>
+
+          <div id="uploadZone" class="upload-zone">
+            📁 点击上传手写汉字图片（PNG / JPG / WebP）
+            <input id="fileInput" type="file" accept="image/*" hidden>
+          </div>
+
+          <h4 style="margin:0 0 8px;font-size:13px;color:var(--muted);">内置手写测试集示例（点击加载并识别）</h4>
+          <div class="sample-grid">
+            <button class="sample-btn" type="button" data-src="assets/exp1/demo_samples/s1.png"><img src="assets/exp1/demo_samples/s1.png" alt="铁"><span>铁</span></button>
+            <button class="sample-btn" type="button" data-src="assets/exp1/demo_samples/s2.png"><img src="assets/exp1/demo_samples/s2.png" alt="路"><span>路</span></button>
+            <button class="sample-btn" type="button" data-src="assets/exp1/demo_samples/s3.png"><img src="assets/exp1/demo_samples/s3.png" alt="运"><span>运</span></button>
+            <button class="sample-btn" type="button" data-src="assets/exp1/demo_samples/s4.png"><img src="assets/exp1/demo_samples/s4.png" alt="输"><span>输</span></button>
+            <button class="sample-btn" type="button" data-src="assets/exp1/demo_samples/s5.png"><img src="assets/exp1/demo_samples/s5.png" alt="车"><span>车</span></button>
+            <button class="sample-btn" type="button" data-src="assets/exp1/demo_samples/s6.png"><img src="assets/exp1/demo_samples/s6.png" alt="站"><span>站</span></button>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h3>2. 实时预处理过程</h3>
+            <div class="prep-grid">
+              <div class="prep-item"><canvas id="prepOrig" width="64" height="64"></canvas><span>原图输入</span></div>
+              <div class="prep-item"><canvas id="prepGray" width="64" height="64"></canvas><span>灰度化</span></div>
+              <div class="prep-item"><canvas id="prepLb" width="64" height="64"></canvas><span>Letterbox 64×64</span></div>
+              <div class="prep-item"><canvas id="prepNorm" width="64" height="64"></canvas><span>归一化 [-1, 1]</span></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>3. 四模型 Top-5 预测结果与耗时</h3>
+            <div id="predGrid" class="pred-grid">
+              <p style="color:var(--muted);font-size:13.5px;grid-column:1/-1;margin:0;">等待运行推理…</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>4. 处理过程特征图可视化</h3>
+            <div class="tabs" style="margin-bottom:14px;">
+              <button class="tab-btn feat-tab active" data-model="basic" type="button">BasicCNN</button>
+              <button class="tab-btn feat-tab" data-model="resnet" type="button">SmallResNet</button>
+              <button class="tab-btn feat-tab" data-model="dscnn" type="button">DS-CNN</button>
+              <button class="tab-btn feat-tab" data-model="hog" type="button">HOG-MLP</button>
+            </div>
+            <div id="featContainer">
+              <p style="color:var(--muted);font-size:13.5px;margin:0;">点击「开始识别并可视化」后，这里将实时显示三个卷积阶段的 Top-6 高响应特征图与 HOG 8×8 梯度方向直方图。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    CVDL2026 · 实验 1 纯前端实时推理演示 · 杨君亿 (2024304010) · 西北工业大学民航学院
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
