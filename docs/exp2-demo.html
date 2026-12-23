@@ -71,6 +71,29 @@
         </div>
       </div>
 
+      <div class="card" style="margin-bottom:20px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+          <div>
+            <h3 style="margin:0;">🔬 循环单元逐步展开与门控流可视化（Vanilla RNN vs LSTM）</h3>
+            <p style="margin:4px 0 0;font-size:13px;color:var(--muted);">点击播放或时间步标签，观察每个词元如何依次流经隐状态/细胞状态门控通路并结合实测 BPTT 梯度衰减；切换照片或上传新图会自动同步！</p>
+          </div>
+          <div class="tabs" style="margin:0;">
+            <button class="tab-btn rnn-mode-btn" data-mode="rnn" type="button">Vanilla tanh RNN</button>
+            <button class="tab-btn rnn-mode-btn active" data-mode="lstm" type="button">LSTM 门控单元</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
+          <button id="btnRnnPlay" class="tool-btn primary" type="button">▶ 逐步展开</button>
+          <button id="btnRnnPrev" class="tool-btn" type="button">‹ 上一步</button>
+          <button id="btnRnnNext" class="tool-btn" type="button">下一步 ›</button>
+          <button id="btnRnnReset" class="tool-btn" type="button">重置</button>
+          <span id="rnnStepLabel" class="pill">t = 0 / 0</span>
+          <span id="rnnVizSource" class="pill">当前来源：1.jpg</span>
+        </div>
+        <div id="rnnTape" class="rnn-tape"></div>
+        <div id="rnnCellViz"></div>
+      </div>
+
       <div class="e2-layout">
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
@@ -165,6 +188,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
   <script src="data.js"></script>
+  <script src="rnn-viz.js"></script>
   <script src="exp2-demo.js"></script>
 </body>
 </html>

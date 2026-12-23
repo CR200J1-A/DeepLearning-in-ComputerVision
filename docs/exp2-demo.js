@@ -114,6 +114,7 @@
     );
     step = maxStep - 1;
     updateStage();
+    if (window.setRnnVizCaption) window.setRnnVizCaption(item.rnn_greedy, item.lstm_greedy, item.file_name);
     $$(".e2-pick").forEach((b) => b.classList.toggle("active", b.dataset.file === item.file_name));
   };
 
@@ -342,6 +343,7 @@
       $("#e2CustomLstmTime").textContent = `${lstmRes.ms.toFixed(0)} ms`;
       $("#e2CustomBeam").textContent = beamRes.text || "(empty)";
       $("#e2CustomBeamTime").textContent = `${beamRes.ms.toFixed(0)} ms`;
+      if (window.setRnnVizCaption) window.setRnnVizCaption(rnnRes.text, lstmRes.text, `上传图片 (${file.name})`);
       setCustomStatus(`推理完成！（ResNet50 编码耗时 ${encMs.toFixed(0)} ms）`, "ok");
     } catch (err) {
       console.error(err);
