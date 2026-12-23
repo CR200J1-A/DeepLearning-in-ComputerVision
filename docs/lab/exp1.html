@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handwritten Character Recognition Lab | CVDL2026</title>
+  <link rel="stylesheet" href="lab.css">
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="brand-title">Handwritten Character Recognition Lab</span>
+        <span class="brand-sub">Pure-Browser ONNX Runtime Web · Real Intermediate Feature Maps</span>
+      </div>
+      <nav class="nav">
+        <a href="../index.html">← 课程总览</a>
+        <a href="index.html">Lab 首页</a>
+        <a href="exp1.html" class="active">实验一</a>
+        <a href="exp2.html">实验二</a>
+        <a href="#sec-compare">模型对比</a>
+        <a href="#sec-grad">梯度核验</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Handwritten Character Recognition Lab</h1>
+      <p>纯浏览器端运行 <strong>ONNX Runtime Web</strong>，实时提取 <strong>Basic CNN</strong>、<strong>SmallResNet</strong> 与 <strong>DS-CNN</strong> 的真实中间层张量（CASIA-HWDB1.1 实际权重：3,926 类，输入 1×64×64）。</p>
+    </div>
+
+    <div class="control-strip">
+      <div class="seg-group" id="modelSwitch">
+        <button class="seg-btn active" data-model="basic">Basic CNN</button>
+        <button class="seg-btn" data-model="resnet">ResNet</button>
+        <button class="seg-btn" data-model="dscnn">DS-CNN</button>
+      </div>
+      <select id="sampleSelect"></select>
+      <label class="btn" style="cursor:pointer;">
+        Upload Image
+        <input id="fileInput" type="file" accept="image/*" hidden>
+      </label>
+      <button id="btnRun" class="btn primary">Run Inference</button>
+      <button id="btnReset" class="btn">Reset</button>
+    </div>
+
+    <div id="statusLine" class="status-line">正在加载元数据与 ONNX Runtime Web 模型…</div>
+
+    <!-- Module 1: Input Image -->
+    <section class="layer-section" id="sec-input">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">INPUT</span>
+          <span class="layer-name">Input Image &amp; Preprocessing</span>
+          <span class="layer-shape">Tensor: [1, 1, 64, 64] · [-1, 1]</span>
+        </div>
+        <div class="layer-actions">
+          <span id="gtPill" class="badge">Ground Truth: —</span>
+          <button class="btn small" data-toggle-math="math-input">Math</button>
+        </div>
+      </div>
+      <div class="layer-body">
+        <div id="prepStrip" class="prep-strip"></div>
+        <div id="math-input" class="math-drawer">实际预处理流程（来自 train_full.py）：
+1. Grayscale: L = 0.299R + 0.587G + 0.114B
+2. Letterbox Resize: 保持宽高比缩放至 64×64，居中粘贴至纯白(255)画布
+3. Normalize: x_norm = (x / 255.0 - 0.5) / 0.5  ∈ [-1, 1]</div>
+      </div>
+    </section>
+
+    <div class="layer-connector">↓</div>
+
+    <!-- Dynamic Layer Stack -->
+    <div id="layerStack"></div>
+
+    <!-- Special Residual / DS-CNN internal explorer -->
+    <section id="sec-special" class="layer-section" style="display:none;">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx" id="specialIdx">BLOCK</span>
+          <span class="layer-name" id="specialTitle">Internal Block Structure</span>
+        </div>
+        <div class="layer-actions">
+          <select id="specialBlockSelect">
+            <option value="block1">Block 1 (32ch)</option>
+            <option value="block2">Block 2 (64ch)</option>
+            <option value="block3">Block 3 (128ch)</option>
+          </select>
+          <span style="font-size:12px;color:var(--muted);">Channel:</span>
+          <input id="specialCh" type="number" min="0" max="127" value="0" style="width:68px;padding:4px 6px;border:1px solid var(--border-strong);border-radius:6px;">
+          <button id="specialLoad" class="btn small">刷新分支</button>
+        </div>
+      </div>
+      <div class="layer-body" id="specialBody"></div>
+    </section>
+
+    <div class="layer-connector">↓</div>
+
+    <!-- Classification Output -->
+    <section class="layer-section" id="sec-output">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">OUTPUT</span>
+          <span class="layer-name">Classification Output (Softmax over 3,926 Classes)</span>
+        </div>
+        <div class="layer-actions">
+          <div class="seg-group" id="topkSwitch">
+            <button class="seg-btn active" data-k="5">Top-5</button>
+            <button class="seg-btn" data-k="10">Top-10</button>
+          </div>
+        </div>
+      </div>
+      <div class="layer-body" id="outputBody">
+        <p style="color:var(--muted);margin:0;">正在等待推理结果…</p>
+      </div>
+    </section>
+
+    <!-- 3-Model Side-by-Side Comparison -->
+    <section class="layer-section" id="sec-compare" style="margin-top:26px;">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">COMPARE</span>
+          <span class="layer-name">Basic CNN vs SmallResNet vs DS-CNN（同一输入实时推理）</span>
+        </div>
+      </div>
+      <div class="layer-body" id="compareBody"></div>
+    </section>
+
+    <!-- NumPy Gradient Verification -->
+    <section class="layer-section" id="sec-grad" style="margin-top:26px;">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">GRAD</span>
+          <span class="layer-name">NumPy CNN Gradient Verification (真实 grad_check.json)</span>
+        </div>
+      </div>
+      <div class="layer-body" id="gradBody"></div>
+    </section>
+  </main>
+
+  <script src="exp1.js"></script>
+</body>
+</html>
