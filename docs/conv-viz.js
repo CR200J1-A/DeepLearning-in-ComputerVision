@@ -98,12 +98,10 @@
         if (mode === "input") {
           const g = Math.round(((v + 1) * 0.5) * 255);
           cell.style.background = `rgb(${g},${g},${g})`;
-          cell.style.color = g < 130 ? "#fff" : "#111827";
         } else {
           cell.style.background = divColor(v, maxAbs);
-          cell.style.color = Math.abs(v) / Math.max(1e-6, maxAbs) > 0.65 ? "#fff" : "#111827";
         }
-        cell.textContent = v.toFixed(2);
+        cell.title = v.toFixed(3);
         el.appendChild(cell);
       }
     }
