@@ -293,3 +293,108 @@
   font-size: 12.5px;
   font-weight: 700;
 }
+
+/* === Interactive LeNet-style Convolution Scanner === */
+.kpick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+  gap: 5px;
+  margin-bottom: 14px;
+}
+.kpick-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 6px;
+  padding: 3px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+  color: var(--muted);
+}
+.kpick-btn.active {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+}
+.kpick-btn canvas {
+  width: 30px;
+  height: 30px;
+  image-rendering: pixelated;
+  border-radius: 3px;
+}
+
+.scan-stage {
+  display: grid;
+  grid-template-columns: 260px 1fr 260px;
+  gap: 16px;
+  align-items: center;
+}
+@media (max-width: 1050px) {
+  .scan-stage { grid-template-columns: 1fr; justify-items: center; }
+}
+.scan-canvas-box {
+  text-align: center;
+}
+.scan-canvas-box canvas {
+  width: 256px;
+  height: 256px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: crosshair;
+  image-rendering: pixelated;
+  display: block;
+  margin: 0 auto 6px;
+}
+.scan-canvas-box span {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.kmath-wrap {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  width: 100%;
+}
+.kmath-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+.kmath-op { font-size: 18px; font-weight: 800; color: var(--muted); }
+.kgrid-box { text-align: center; }
+.kgrid-box small { display: block; font-size: 11px; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+.kgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 40px);
+  grid-template-rows: repeat(3, 34px);
+  gap: 2px;
+}
+.kcell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 600;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+.kformula {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--text);
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}

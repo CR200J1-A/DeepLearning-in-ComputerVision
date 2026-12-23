@@ -208,6 +208,7 @@
       nImg.data[i * 4 + 3] = 255;
     }
     nctx.putImageData(nImg, 0, 0);
+    if (window.refreshConvScanner) window.refreshConvScanner(false);
     return { tensor, gray01 };
   }
 

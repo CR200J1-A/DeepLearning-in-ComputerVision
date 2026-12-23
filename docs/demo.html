@@ -107,6 +107,60 @@
       </div>
 
       <div class="card" style="margin-top:20px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
+          <div>
+            <h3 style="margin:0;">🔬 卷积核逐步扫描可视化（真实训练权重 · Conv1 + BN 折叠 + ReLU）</h3>
+            <p style="margin:4px 0 0;font-size:13px;color:var(--muted);">灵感参考 LeNet 交互式可视化：选择真实训练好的 3×3 卷积核，点击播放或点击任意像素，实时查看滑动窗口逐元素相乘、求和与 ReLU 响应。</p>
+          </div>
+          <div class="tabs" style="margin:0;">
+            <button class="tab-btn scan-model-btn active" data-model="basic" type="button">BasicCNN</button>
+            <button class="tab-btn scan-model-btn" data-model="resnet" type="button">SmallResNet</button>
+            <button class="tab-btn scan-model-btn" data-model="dscnn" type="button">DS-CNN</button>
+          </div>
+        </div>
+
+        <div id="kernelPicker" class="kpick-grid"></div>
+
+        <div class="scan-controls" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;">
+          <button id="btnScanPlay" class="tool-btn primary" type="button">▶ 开始扫描</button>
+          <button id="btnScanPrev" class="tool-btn" type="button">‹ 上一步</button>
+          <button id="btnScanStep" class="tool-btn" type="button">下一步 ›</button>
+          <button id="btnScanReset" class="tool-btn" type="button">重置</button>
+          <button id="btnScanAll" class="tool-btn" type="button">显示全图</button>
+          <select id="scanSpeed" class="tool-btn">
+            <option value="1">速度 1× (慢速教学)</option>
+            <option value="8" selected>速度 8× (标准)</option>
+            <option value="32">速度 32× (快速)</option>
+            <option value="96">速度 96× (极速)</option>
+          </select>
+          <input id="scanSlider" type="range" min="0" max="4095" value="1048" style="flex:1;min-width:140px;">
+          <span id="scanPct" class="pill">0%</span>
+        </div>
+
+        <div class="scan-stage">
+          <div class="scan-canvas-box">
+            <canvas id="cvScanIn" width="256" height="256"></canvas>
+            <span>输入 64×64（点击任意位置定位窗口）</span>
+          </div>
+          <div class="kmath-wrap">
+            <div id="kPos" style="font-size:12px;color:var(--muted);font-weight:700;">扫描位置: (row=0, col=0)</div>
+            <div class="kmath-row">
+              <div class="kgrid-box"><small>3×3 输入局部像素</small><div id="kPatch" class="kgrid"></div></div>
+              <span class="kmath-op">×</span>
+              <div class="kgrid-box"><small>3×3 卷积核权重</small><div id="kWeight" class="kgrid"></div></div>
+              <span class="kmath-op">=</span>
+              <div class="kgrid-box"><small>逐元素乘积</small><div id="kProd" class="kgrid"></div></div>
+            </div>
+            <div id="kFormula" class="kformula">等待加载卷积核…</div>
+          </div>
+          <div class="scan-canvas-box">
+            <canvas id="cvScanOut" width="256" height="256"></canvas>
+            <span>ReLU 输出响应图（点击查看计算细节）</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px;">
         <h3>5. 完整自写手写汉字数据集浏览器（694 字：验证集 391 + 测试集 303）</h3>
         <p>点击任意手写单字即可自动载入画板、执行四模型推理并查看特征图；可按划分或汉字检索筛选。</p>
         <div class="filters">
@@ -133,5 +187,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
   <script src="demo.js"></script>
+  <script src="conv-viz.js"></script>
 </body>
 </html>
