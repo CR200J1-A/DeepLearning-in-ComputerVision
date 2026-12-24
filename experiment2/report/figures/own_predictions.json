@@ -1,0 +1,261 @@
+{
+  "1.jpg": {
+    "image_id": 1,
+    "split": "val",
+    "rnn_greedy": "a man sitting at a table with a plate of food",
+    "lstm_greedy": "a man is holding a plate of food at a table",
+    "lstm_beam3": "a man holding a plate of food at a table"
+  },
+  "2.jpg": {
+    "image_id": 2,
+    "split": "test",
+    "rnn_greedy": "a picture taken from behind a large building",
+    "lstm_greedy": "a night shot of a street with a night scene of a night scene",
+    "lstm_beam3": "a night view of a city street with a traffic light",
+    "no_attn_caption": "a large long view of a city street",
+    "spatial_attn_caption": "a picture of a train with a lot of people on it"
+  },
+  "3.jpg": {
+    "image_id": 3,
+    "split": "val",
+    "rnn_greedy": "a crowd of people standing around a plane",
+    "lstm_greedy": "a group of people standing around a large plane",
+    "lstm_beam3": "a group of people standing in front of an airplane"
+  },
+  "4.jpg": {
+    "image_id": 4,
+    "split": "test",
+    "rnn_greedy": "a crowd of people standing around a train",
+    "lstm_greedy": "a group of people standing around a train station",
+    "lstm_beam3": "a group of people standing around a train station",
+    "no_attn_caption": "a group of people standing on a train platform",
+    "spatial_attn_caption": "a group of people standing on a train station"
+  },
+  "5.jpg": {
+    "image_id": 5,
+    "split": "val",
+    "rnn_greedy": "a group of people walking on a sidewalk with skateboards",
+    "lstm_greedy": "a group of people riding skateboards down a street",
+    "lstm_beam3": "a group of people riding skateboards down a street"
+  },
+  "6.jpg": {
+    "image_id": 6,
+    "split": "val",
+    "rnn_greedy": "a dog is sitting on a couch with a cat",
+    "lstm_greedy": "a cat is sitting in a toy car",
+    "lstm_beam3": "a cat is sitting in a toy car"
+  },
+  "7.jpg": {
+    "image_id": 7,
+    "split": "val",
+    "rnn_greedy": "a man in a suit and tie holding a tennis racquet",
+    "lstm_greedy": "a man standing next to a sign with a tie",
+    "lstm_beam3": "a man with a tie standing next to a sign"
+  },
+  "8.jpg": {
+    "image_id": 8,
+    "split": "val",
+    "rnn_greedy": "a bag of luggage sitting on top of a sidewalk",
+    "lstm_greedy": "a bag of luggage sitting on top of a table",
+    "lstm_beam3": "a bag of luggage sitting on top of a table"
+  },
+  "9.jpg": {
+    "image_id": 9,
+    "split": "test",
+    "rnn_greedy": "a man in a white shirt and black tie sitting on a bed",
+    "lstm_greedy": "a man laying in bed with a white shirt and a white shirt",
+    "lstm_beam3": "a man laying in bed with a remote control",
+    "no_attn_caption": "a man is holding a pair of shoes",
+    "spatial_attn_caption": "a man is sitting on a bed with a white shirt"
+  },
+  "10.jpg": {
+    "image_id": 10,
+    "split": "val",
+    "rnn_greedy": "a man sitting at a table with a laptop",
+    "lstm_greedy": "a man sitting at a table with a laptop",
+    "lstm_beam3": "a man sitting at a desk with a laptop computer"
+  },
+  "11.jpg": {
+    "image_id": 11,
+    "split": "test",
+    "rnn_greedy": "a man on a skateboard in a street",
+    "lstm_greedy": "a man riding a skateboard down a street next to a building",
+    "lstm_beam3": "a man riding a skateboard down the side of a road",
+    "no_attn_caption": "a man is riding a skateboard on a sidewalk",
+    "spatial_attn_caption": "a man is riding a skateboard down a street"
+  },
+  "12.jpg": {
+    "image_id": 12,
+    "split": "test",
+    "rnn_greedy": "a woman sitting in a chair holding a laptop",
+    "lstm_greedy": "a group of people sitting at a table with laptops",
+    "lstm_beam3": "a group of people sitting at a table with laptops",
+    "no_attn_caption": "a woman sitting on a laptop while a woman is sitting on a laptop",
+    "spatial_attn_caption": "a woman is sitting down at a laptop computer"
+  },
+  "13.jpg": {
+    "image_id": 13,
+    "split": "test",
+    "rnn_greedy": "a young boy sitting at a table with a plate of food",
+    "lstm_greedy": "a boy is sitting at a table with a plate of food",
+    "lstm_beam3": "a little boy sitting at a table with food",
+    "no_attn_caption": "a man cutting a cake with a knife",
+    "spatial_attn_caption": "a man sitting at a table with a sandwich"
+  },
+  "14.jpg": {
+    "image_id": 14,
+    "split": "val",
+    "rnn_greedy": "a large plane is parked on the tarmac",
+    "lstm_greedy": "a large plane is parked at the airport",
+    "lstm_beam3": "a large plane sitting on top of an airport tarmac"
+  },
+  "15.jpg": {
+    "image_id": 15,
+    "split": "test",
+    "rnn_greedy": "a train on a train track near a building",
+    "lstm_greedy": "a train that is sitting on the tracks",
+    "lstm_beam3": "a passenger train that is stopped at a station",
+    "no_attn_caption": "a white train is sitting on a track",
+    "spatial_attn_caption": "two trains parked on a train track"
+  },
+  "16.jpg": {
+    "image_id": 16,
+    "split": "test",
+    "rnn_greedy": "a group of people standing in front of a bus",
+    "lstm_greedy": "a group of people walking down a street with a bus",
+    "lstm_beam3": "a group of people walking down a city street",
+    "no_attn_caption": "a man is walking down a street with a bus",
+    "spatial_attn_caption": "a man is standing on a bus stop"
+  },
+  "17.jpg": {
+    "image_id": 17,
+    "split": "test",
+    "rnn_greedy": "a bowl of food with a spoon and a spoon",
+    "lstm_greedy": "a tray of food that includes rice and vegetables",
+    "lstm_beam3": "a white plate topped with meat and vegetables",
+    "no_attn_caption": "a plate of food with a spoon and a spoon",
+    "spatial_attn_caption": "a plate of food with a bowl of food and a bowl of food"
+  },
+  "18.jpg": {
+    "image_id": 18,
+    "split": "val",
+    "rnn_greedy": "a large white airplane sitting on top of an airport tarmac",
+    "lstm_greedy": "a large jetliner sitting on top of an airport tarmac",
+    "lstm_beam3": "a large jetliner sitting on top of an airport tarmac"
+  },
+  "19.jpg": {
+    "image_id": 19,
+    "split": "test",
+    "rnn_greedy": "a crowd of people walking across a street",
+    "lstm_greedy": "a group of people standing around a train station",
+    "lstm_beam3": "a crowd of people standing around a train station",
+    "no_attn_caption": "a group of people standing on a train track",
+    "spatial_attn_caption": "a group of people walking around a train station"
+  },
+  "20.jpg": {
+    "image_id": 20,
+    "split": "test",
+    "rnn_greedy": "a group of people standing in front of a building",
+    "lstm_greedy": "a train station with a train going through the station",
+    "lstm_beam3": "a train parked in a train station next to a loading platform",
+    "no_attn_caption": "a train is sitting on a track near a building",
+    "spatial_attn_caption": "a large group of people sitting on a bench"
+  },
+  "21.jpg": {
+    "image_id": 21,
+    "split": "test",
+    "rnn_greedy": "a street with a traffic light and a building",
+    "lstm_greedy": "a street sign on a pole on a street",
+    "lstm_beam3": "a street sign that is on the side of a road",
+    "no_attn_caption": "a street sign is shown with a stop sign",
+    "spatial_attn_caption": "a street sign with a lot of people and a lot of people"
+  },
+  "22.jpg": {
+    "image_id": 22,
+    "split": "val",
+    "rnn_greedy": "a view of a river with a bridge and a lake",
+    "lstm_greedy": "a large body of water with a bridge in the background",
+    "lstm_beam3": "a large body of water with a bridge in the background"
+  },
+  "23.jpg": {
+    "image_id": 23,
+    "split": "test",
+    "rnn_greedy": "a toy turtle is sitting on a table",
+    "lstm_greedy": "a small white and orange cat sitting on a table",
+    "lstm_beam3": "a small brown and white cat sitting on top of a table",
+    "no_attn_caption": "a small white and black cat sitting on a table",
+    "spatial_attn_caption": "a close up of a cat sitting on a table"
+  },
+  "24.jpg": {
+    "image_id": 24,
+    "split": "test",
+    "rnn_greedy": "a group of people standing around a fire hydrant",
+    "lstm_greedy": "a man and a woman are holding a guitar",
+    "lstm_beam3": "a man holding a guitar and a guitar on top of a table",
+    "no_attn_caption": "a man in a suit and tie standing next to a wall",
+    "spatial_attn_caption": "a man standing next to a boat with a surfboard"
+  },
+  "25.jpg": {
+    "image_id": 25,
+    "split": "test",
+    "rnn_greedy": "a man on a horse and a cow in a field",
+    "lstm_greedy": "a man riding a white horse down a street",
+    "lstm_beam3": "a man riding a white horse down a street",
+    "no_attn_caption": "a couple of sheep riding on a rocky road",
+    "spatial_attn_caption": "a woman in a cage with a large animal"
+  },
+  "26.jpg": {
+    "image_id": 26,
+    "split": "test",
+    "rnn_greedy": "a cat sitting on a car hood next to a car",
+    "lstm_greedy": "a cat sitting in a car looking out the window",
+    "lstm_beam3": "a cat sitting in a car looking out the window",
+    "no_attn_caption": "a cat is sitting on a window sill",
+    "spatial_attn_caption": "a cat is looking at something in a cage"
+  },
+  "27.jpg": {
+    "image_id": 27,
+    "split": "test",
+    "rnn_greedy": "a bus is parked in front of a building",
+    "lstm_greedy": "a city street with a bus and a car driving down it",
+    "lstm_beam3": "a city street filled with lots of traffic",
+    "no_attn_caption": "a street with a lot of cars driving down the street",
+    "spatial_attn_caption": "a bus driving down a street next to a street"
+  },
+  "28.jpg": {
+    "image_id": 28,
+    "split": "test",
+    "rnn_greedy": "a plant in a garden with a bunch of leaves",
+    "lstm_greedy": "a bunch of plants that are in a tree",
+    "lstm_beam3": "a bunch of unripe bananas hanging from a tree",
+    "no_attn_caption": "a bunch of bananas sitting on a tree branch",
+    "spatial_attn_caption": "a couple of flowers are sitting on a table"
+  },
+  "29.jpg": {
+    "image_id": 29,
+    "split": "test",
+    "rnn_greedy": "a woman sitting at a desk with a laptop",
+    "lstm_greedy": "a man sitting at a desk with a laptop computer",
+    "lstm_beam3": "a man sitting in front of a laptop computer",
+    "no_attn_caption": "a woman is sitting on a laptop computer",
+    "spatial_attn_caption": "a man is typing on a laptop computer"
+  },
+  "30.jpg": {
+    "image_id": 30,
+    "split": "test",
+    "rnn_greedy": "two men in suits and ties standing in front of a building",
+    "lstm_greedy": "a man and a woman are standing next to each other",
+    "lstm_beam3": "a couple of men standing next to each other",
+    "no_attn_caption": "a man in a suit and tie is wearing a suit and tie",
+    "spatial_attn_caption": "a man wearing a suit and tie standing next to a man"
+  },
+  "31.jpg": {
+    "image_id": 31,
+    "split": "test",
+    "rnn_greedy": "a group of people standing outside of a bus",
+    "lstm_greedy": "a group of people standing around a bus",
+    "lstm_beam3": "a group of people standing next to a bus",
+    "no_attn_caption": "a man standing in front of a bus stop in front of a crowd of people",
+    "spatial_attn_caption": "a man standing next to a bus with a bus"
+  }
+}

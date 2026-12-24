@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CVDL2026 Interactive Neural Network Lab</title>
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="brand-title">CVDL2026 Interactive Lab</span>
+        <span class="brand-sub">LeNet-5 Visual Guide 风格 · 真实 PyTorch Forward Hooks 逐层可视化</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="active">首页</a>
+        <a href="exp1.html">实验一：手写汉字 CNN</a>
+        <a href="exp2.html">实验二：图像描述 RNN/LSTM</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Interactive Visualization of Neural Networks</h1>
+      <p>基于真实已训练权重与 PyTorch Forward Hooks，逐层、逐时间步观察神经网络内部特征流动与数学计算过程。</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="layer-section">
+        <div class="layer-head">
+          <div class="layer-title-group">
+            <span class="layer-idx">LAB 01</span>
+            <span class="layer-name">Handwritten Character Recognition Lab</span>
+          </div>
+          <a class="btn primary small" href="exp1.html">进入实验一 →</a>
+        </div>
+        <div class="layer-body">
+          <p style="margin-top:0;color:var(--muted);">CASIA-HWDB1.1 真实 <strong>3,926 类</strong>（输入 <span class="mono">1×64×64</span>），支持实时上传手写汉字或选择测试样本，按需加载真实特征图：</p>
+          <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted);">
+            <li><strong>Basic CNN</strong>：逐层 Conv / BN / ReLU / MaxPool + Raw/Activated 切换 + Math 公式</li>
+            <li><strong>SmallResNet</strong>：展开 Main Branch / Shortcut (AvgPool+1×1 Conv+BN) / Element-wise Sum / ReLU</li>
+            <li><strong>DS-CNN</strong>：展开 Depthwise / Pointwise 分离卷积与真实参数量公式对比</li>
+            <li><strong>三模型同图对比</strong> + <strong>Top-5/Top-10 分类概率</strong> + <strong>NumPy 梯度核验</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="layer-section">
+        <div class="layer-head">
+          <div class="layer-title-group">
+            <span class="layer-idx">LAB 02</span>
+            <span class="layer-name">Image Captioning Visual Guide</span>
+          </div>
+          <a class="btn primary small" href="exp2.html">进入实验二 →</a>
+        </div>
+        <div class="layer-body">
+          <p style="margin-top:0;color:var(--muted);">MS COCO 2017 真实模型（冻结 <strong>ResNet50</strong> + <strong>Vanilla RNN / LSTM</strong>，词表 15,948）：</p>
+          <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted);">
+            <li><strong>ResNet50 Encoder</strong>：逐层真实特征图（Conv1 / MaxPool / Layer1–4）+ Channel 选择 + Math</li>
+            <li><strong>2048 维全局特征向量</strong>：颜色激活条、统计量与点击查看任意维度数值</li>
+            <li><strong>RNN / LSTM 逐时间步展开</strong>：真实提取 <strong>f_t / i_t / g_t / o_t / c_t / h_t</strong> 门控热力图</li>
+            <li><strong>RNN vs LSTM 同步时间步对比</strong> + Top-5/Top-10 Softmax 分布 + 真实 BLEU 评价指标</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

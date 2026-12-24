@@ -1,4 +1,4 @@
-﻿"""Full 3926-class HOG baseline. Run hog_features.py before this file."""
+"""Full 3926-class HOG baseline. Run hog_features.py before this file."""
 import json
 import time
 import numpy as np
@@ -69,7 +69,7 @@ def main():
             hits+=(z.detach().argmax(1)==b).sum()
         v=evaluate(model,va)
         h=evaluate(model,hv)
-        score=(v['accuracy']+h['accuracy'])/2
+        score=v['accuracy']
         row=dict(epoch=epoch,lr=opt.param_groups[0]['lr'],train=dict(loss=loss_sum.item()/len(y),
                  accuracy=hits.item()/len(y)),official_val=v,handwritten_val=h,selection_score=score)
         history.append(row)

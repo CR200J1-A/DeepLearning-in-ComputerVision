@@ -1,0 +1,36 @@
+Starting train
+{
+  "total_images": 113287,
+  "successful_images": 113287,
+  "failed_images": 0,
+  "shards": 56,
+  "elapsed_seconds_this_run": 488.0725911999998,
+  "newly_extracted_this_run": 113287,
+  "seconds_per_new_image": 0.004308284191478279,
+  "images_per_second": 232.11096472651104,
+  "updated_at": "2026-12-15T13:53:59.780226+00:00"
+}
+Starting val
+{
+  "total_images": 5000,
+  "successful_images": 5000,
+  "failed_images": 0,
+  "shards": 3,
+  "elapsed_seconds_this_run": 34.74613849999878,
+  "newly_extracted_this_run": 5000,
+  "seconds_per_new_image": 0.006949227699999756,
+  "images_per_second": 143.9008826837024,
+  "updated_at": "2026-12-15T13:54:41.072302+00:00"
+}
+Starting test
+{
+  "total_images": 5000,
+  "successful_images": 5000,
+  "failed_images": 0,
+  "shards": 3,
+  "elapsed_seconds_this_run": 39.00760029999947,
+  "newly_extracted_this_run": 5000,
+  "seconds_per_new_image": 0.007801520059999893,
+  "images_per_second": 128.1801485235191,
+  "updated_at": "2026-12-15T13:55:27.400742+00:00"
+}

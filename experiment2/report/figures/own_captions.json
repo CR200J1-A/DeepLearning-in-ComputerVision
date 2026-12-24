@@ -1,0 +1,1099 @@
+{
+    "info":  {
+                 "description":  "Self-captured image captioning annotations in MS COCO format (reviewed and normalized)",
+                 "version":  "1.3",
+                 "year":  2026
+             },
+    "licenses":  [
+
+                 ],
+    "images":  [
+                   {
+                       "id":  1,
+                       "file_name":  "1.jpg",
+                       "width":  3072,
+                       "height":  4096,
+                       "category":  "indoor_scene",
+                       "subcategory":  "cafeteria_dining",
+                       "difficulty":  "medium",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  2,
+                       "file_name":  "2.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "night_highway",
+                       "difficulty":  "hard",
+                       "lighting":  "night_low_light"
+                   },
+                   {
+                       "id":  3,
+                       "file_name":  "3.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "airport_tarmac",
+                       "difficulty":  "hard",
+                       "lighting":  "night_artificial"
+                   },
+                   {
+                       "id":  4,
+                       "file_name":  "4.jpg",
+                       "width":  3072,
+                       "height":  4096,
+                       "category":  "traffic_transport",
+                       "subcategory":  "train_station",
+                       "difficulty":  "hard",
+                       "lighting":  "daylight_covered"
+                   },
+                   {
+                       "id":  5,
+                       "file_name":  "5.jpg",
+                       "width":  4608,
+                       "height":  3456,
+                       "category":  "outdoor_street",
+                       "subcategory":  "campus_tree_road",
+                       "difficulty":  "medium",
+                       "lighting":  "overcast_daylight"
+                   },
+                   {
+                       "id":  6,
+                       "file_name":  "6.jpg",
+                       "width":  1279,
+                       "height":  1706,
+                       "category":  "animal_pet",
+                       "subcategory":  "indoor_rabbit",
+                       "difficulty":  "easy",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  7,
+                       "file_name":  "7.jpg",
+                       "width":  1280,
+                       "height":  853,
+                       "category":  "indoor_event",
+                       "subcategory":  "stage_speech",
+                       "difficulty":  "easy",
+                       "lighting":  "stage_indoor"
+                   },
+                   {
+                       "id":  8,
+                       "file_name":  "8.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "indoor_object",
+                       "subcategory":  "shopping_bags",
+                       "difficulty":  "medium",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  9,
+                       "file_name":  "9.jpg",
+                       "width":  886,
+                       "height":  1920,
+                       "category":  "indoor_portrait",
+                       "subcategory":  "leaning_wall",
+                       "difficulty":  "easy",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  10,
+                       "file_name":  "10.jpg",
+                       "width":  3072,
+                       "height":  4096,
+                       "category":  "indoor_workspace",
+                       "subcategory":  "office_phone",
+                       "difficulty":  "medium",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  11,
+                       "file_name":  "11.jpg",
+                       "width":  3072,
+                       "height":  4096,
+                       "category":  "outdoor_street",
+                       "subcategory":  "sidewalk_curb",
+                       "difficulty":  "medium",
+                       "lighting":  "sunny_daylight"
+                   },
+                   {
+                       "id":  12,
+                       "file_name":  "12.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "indoor_workspace",
+                       "subcategory":  "office_two_people",
+                       "difficulty":  "hard",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  13,
+                       "file_name":  "13.jpg",
+                       "width":  3072,
+                       "height":  4096,
+                       "category":  "indoor_scene",
+                       "subcategory":  "cafeteria_eating",
+                       "difficulty":  "medium",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  14,
+                       "file_name":  "14.jpg",
+                       "width":  2133,
+                       "height":  1600,
+                       "category":  "traffic_transport",
+                       "subcategory":  "airplane_hangar",
+                       "difficulty":  "medium",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  15,
+                       "file_name":  "15.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "train_station_platform",
+                       "difficulty":  "medium",
+                       "lighting":  "night_artificial"
+                   },
+                   {
+                       "id":  16,
+                       "file_name":  "16.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "outdoor_street",
+                       "subcategory":  "city_bus_street",
+                       "difficulty":  "hard",
+                       "lighting":  "overcast_daylight"
+                   },
+                   {
+                       "id":  17,
+                       "file_name":  "17.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "indoor_object",
+                       "subcategory":  "food_tray",
+                       "difficulty":  "easy",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  18,
+                       "file_name":  "18.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "airport_gate",
+                       "difficulty":  "medium",
+                       "lighting":  "daylight_hazy"
+                   },
+                   {
+                       "id":  19,
+                       "file_name":  "19.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "outdoor_train_platform",
+                       "difficulty":  "hard",
+                       "lighting":  "overcast_daylight"
+                   },
+                   {
+                       "id":  20,
+                       "file_name":  "20.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "train_station_overlook",
+                       "difficulty":  "hard",
+                       "lighting":  "daylight_covered"
+                   },
+                   {
+                       "id":  21,
+                       "file_name":  "21.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "outdoor_street",
+                       "subcategory":  "road_construction_mountains",
+                       "difficulty":  "medium",
+                       "lighting":  "sunny_daylight"
+                   },
+                   {
+                       "id":  22,
+                       "file_name":  "22.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "outdoor_landscape",
+                       "subcategory":  "lake_mountains_building",
+                       "difficulty":  "easy",
+                       "lighting":  "sunny_daylight"
+                   },
+                   {
+                       "id":  23,
+                       "file_name":  "23.jpg",
+                       "width":  3072,
+                       "height":  4096,
+                       "category":  "animal_pet",
+                       "subcategory":  "rabbit_on_appliance",
+                       "difficulty":  "easy",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  24,
+                       "file_name":  "24.jpg",
+                       "width":  823,
+                       "height":  1295,
+                       "category":  "indoor_event",
+                       "subcategory":  "stage_guitar_performance",
+                       "difficulty":  "medium",
+                       "lighting":  "stage_indoor"
+                   },
+                   {
+                       "id":  25,
+                       "file_name":  "25.jpg",
+                       "width":  1728,
+                       "height":  2146,
+                       "category":  "animal_pet",
+                       "subcategory":  "white_yak_road",
+                       "difficulty":  "medium",
+                       "lighting":  "overcast_daylight"
+                   },
+                   {
+                       "id":  26,
+                       "file_name":  "26.jpg",
+                       "width":  3456,
+                       "height":  4608,
+                       "category":  "animal_pet",
+                       "subcategory":  "white_cat_dark",
+                       "difficulty":  "easy",
+                       "lighting":  "night_low_light"
+                   },
+                   {
+                       "id":  27,
+                       "file_name":  "27.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "traffic_transport",
+                       "subcategory":  "city_bus_stop",
+                       "difficulty":  "medium",
+                       "lighting":  "sunny_daylight"
+                   },
+                   {
+                       "id":  28,
+                       "file_name":  "28.jpg",
+                       "width":  4608,
+                       "height":  3456,
+                       "category":  "outdoor_nature",
+                       "subcategory":  "grape_vines",
+                       "difficulty":  "medium",
+                       "lighting":  "overcast_daylight"
+                   },
+                   {
+                       "id":  29,
+                       "file_name":  "29.jpg",
+                       "width":  4096,
+                       "height":  3072,
+                       "category":  "indoor_workspace",
+                       "subcategory":  "laptop_desk",
+                       "difficulty":  "easy",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  30,
+                       "file_name":  "30.jpg",
+                       "width":  869,
+                       "height":  698,
+                       "category":  "indoor_portrait",
+                       "subcategory":  "two_men_suits",
+                       "difficulty":  "easy",
+                       "lighting":  "bright_indoor"
+                   },
+                   {
+                       "id":  31,
+                       "file_name":  "31.jpg",
+                       "width":  2800,
+                       "height":  2100,
+                       "category":  "traffic_transport",
+                       "subcategory":  "coach_bus_group",
+                       "difficulty":  "hard",
+                       "lighting":  "sunny_daylight"
+                   }
+               ],
+    "annotations":  [
+                        {
+                            "id":  1,
+                            "image_id":  1,
+                            "caption":  "A young man wearing glasses and a denim shirt sits at a cafeteria table holding a cell phone."
+                        },
+                        {
+                            "id":  2,
+                            "image_id":  1,
+                            "caption":  "A man in a blue button-up shirt sits at a dining hall table beside a tray of food and chopsticks."
+                        },
+                        {
+                            "id":  3,
+                            "image_id":  1,
+                            "caption":  "A man holding a smartphone sits behind a metal dish of food in a bright dining hall."
+                        },
+                        {
+                            "id":  4,
+                            "image_id":  1,
+                            "caption":  "A young man with glasses holds a phone while sitting at a table with a tray of food."
+                        },
+                        {
+                            "id":  5,
+                            "image_id":  1,
+                            "caption":  "A man in a blue denim shirt faces the camera at a cafeteria table with other diners behind him."
+                        },
+                        {
+                            "id":  6,
+                            "image_id":  2,
+                            "caption":  "Two cars drive ahead along a dark highway at night with illuminated taillights and a green exit sign."
+                        },
+                        {
+                            "id":  7,
+                            "image_id":  2,
+                            "caption":  "A view from inside a car shows two vehicles driving along a highway at night."
+                        },
+                        {
+                            "id":  8,
+                            "image_id":  2,
+                            "caption":  "Vehicles move ahead on a dark highway seen through a car windshield with bright lane markings."
+                        },
+                        {
+                            "id":  9,
+                            "image_id":  2,
+                            "caption":  "A dark highway at night features yellow roadside reflectors, white lane markings, and a green sign on the right."
+                        },
+                        {
+                            "id":  10,
+                            "image_id":  2,
+                            "caption":  "Two cars travel along a night highway while a small screen glows on the left inside the vehicle."
+                        },
+                        {
+                            "id":  11,
+                            "image_id":  3,
+                            "caption":  "A group of people walks across an airport tarmac at night toward a parked white airplane."
+                        },
+                        {
+                            "id":  12,
+                            "image_id":  3,
+                            "caption":  "People carrying backpacks and pulling rolling suitcases walk toward a white commercial airplane under a dark sky."
+                        },
+                        {
+                            "id":  13,
+                            "image_id":  3,
+                            "caption":  "People in dark jackets walk toward boarding stairs attached to a parked airplane at night."
+                        },
+                        {
+                            "id":  14,
+                            "image_id":  3,
+                            "caption":  "A crowd walks across a lit airport tarmac toward a white plane with the moon above."
+                        },
+                        {
+                            "id":  15,
+                            "image_id":  3,
+                            "caption":  "People with luggage walk outdoors across an airport apron at night toward an aircraft."
+                        },
+                        {
+                            "id":  16,
+                            "image_id":  4,
+                            "caption":  "A crowd of people walks down stairs toward a train station platform between two parked trains."
+                        },
+                        {
+                            "id":  17,
+                            "image_id":  4,
+                            "caption":  "People carrying backpacks descend a staircase toward a crowded platform flanked by two long trains."
+                        },
+                        {
+                            "id":  18,
+                            "image_id":  4,
+                            "caption":  "People walk down concrete stairs under an overhead sign showing platforms twelve and thirteen."
+                        },
+                        {
+                            "id":  19,
+                            "image_id":  4,
+                            "caption":  "Two trains stand parked beside a crowded station platform as people walk down the stairs."
+                        },
+                        {
+                            "id":  20,
+                            "image_id":  4,
+                            "caption":  "Inside a large train station, a crowd descends steps toward a platform between two trains."
+                        },
+                        {
+                            "id":  21,
+                            "image_id":  5,
+                            "caption":  "Two people ride a bicycle and an electric scooter down a road lined with green trees."
+                        },
+                        {
+                            "id":  22,
+                            "image_id":  5,
+                            "caption":  "A road shaded by tall green trees has a cyclist, an electric scooter rider, and pedestrians walking alongside."
+                        },
+                        {
+                            "id":  23,
+                            "image_id":  5,
+                            "caption":  "People walk along the sides of a tree-lined street as two riders approach on a bicycle and an electric scooter."
+                        },
+                        {
+                            "id":  24,
+                            "image_id":  5,
+                            "caption":  "One person rides a bicycle beside another person riding a white electric scooter down a shaded road."
+                        },
+                        {
+                            "id":  25,
+                            "image_id":  5,
+                            "caption":  "Tall leafy trees arch over a straight road with pedestrians, parked bicycles, and two approaching riders."
+                        },
+                        {
+                            "id":  26,
+                            "image_id":  6,
+                            "caption":  "A small brown rabbit wearing a harness attached to a leash stands upright inside a green plastic tub."
+                        },
+                        {
+                            "id":  27,
+                            "image_id":  6,
+                            "caption":  "A brown rabbit wears a patterned harness with a clipped leash inside a bright green plastic container."
+                        },
+                        {
+                            "id":  28,
+                            "image_id":  6,
+                            "caption":  "A tan rabbit wearing a body harness stands on its hind legs on a black cloth inside a green bin."
+                        },
+                        {
+                            "id":  29,
+                            "image_id":  6,
+                            "caption":  "A small rabbit in a harness leans against the edge of a green tub with a patterned leash hanging down."
+                        },
+                        {
+                            "id":  30,
+                            "image_id":  6,
+                            "caption":  "A furry brown rabbit wearing a harness and leash stands upright inside a green plastic basin indoors."
+                        },
+                        {
+                            "id":  31,
+                            "image_id":  7,
+                            "caption":  "A young man wearing glasses and a dark jacket holds a microphone and a sheet of paper in front of a dark backdrop."
+                        },
+                        {
+                            "id":  32,
+                            "image_id":  7,
+                            "caption":  "A man in a navy jacket with white striped sleeves stands before a backdrop with Chinese text holding a microphone."
+                        },
+                        {
+                            "id":  33,
+                            "image_id":  7,
+                            "caption":  "A young man holds a microphone in one hand and a white sheet of paper in the other."
+                        },
+                        {
+                            "id":  34,
+                            "image_id":  7,
+                            "caption":  "A man wearing glasses stands on a stage holding a microphone and paper in front of a banner."
+                        },
+                        {
+                            "id":  35,
+                            "image_id":  7,
+                            "caption":  "A young man in a zip-up jacket stands facing slightly left while holding a microphone and a piece of paper."
+                        },
+                        {
+                            "id":  36,
+                            "image_id":  8,
+                            "caption":  "Two red plastic shopping bags sit on a tiled floor, with the open bag filled with snacks and drinks."
+                        },
+                        {
+                            "id":  37,
+                            "image_id":  8,
+                            "caption":  "A top-down view shows two red plastic bags on a white floor beside a small paper bag and cardboard box."
+                        },
+                        {
+                            "id":  38,
+                            "image_id":  8,
+                            "caption":  "An open red plastic bag packed with boxes and bottles sits next to another red bag on a tiled floor."
+                        },
+                        {
+                            "id":  39,
+                            "image_id":  8,
+                            "caption":  "Two red shopping bags rest on a tiled floor, one holding packaged snacks, cartons, and a plastic bottle."
+                        },
+                        {
+                            "id":  40,
+                            "image_id":  8,
+                            "caption":  "Packaged snacks and drinks fill an open red plastic bag placed beside a second red bag on the floor."
+                        },
+                        {
+                            "id":  41,
+                            "image_id":  9,
+                            "caption":  "A young man wearing glasses and a white shirt sits leaning against a beige wall with his eyes closed."
+                        },
+                        {
+                            "id":  42,
+                            "image_id":  9,
+                            "caption":  "A man sits on a dark floor leaning back against a wall with his mouth slightly open."
+                        },
+                        {
+                            "id":  43,
+                            "image_id":  9,
+                            "caption":  "A young man in a white t-shirt leans against a paneled wall with a light jacket over his lap."
+                        },
+                        {
+                            "id":  44,
+                            "image_id":  9,
+                            "caption":  "A man wearing glasses rests his head back against a beige wall with his eyes closed and mouth open."
+                        },
+                        {
+                            "id":  45,
+                            "image_id":  9,
+                            "caption":  "A young man sits upright against a light wall with a gray-green jacket draped across his lower body."
+                        },
+                        {
+                            "id":  46,
+                            "image_id":  10,
+                            "caption":  "A young man in a black hoodie sits in an office chair holding a phone in front of his face."
+                        },
+                        {
+                            "id":  47,
+                            "image_id":  10,
+                            "caption":  "A man wearing glasses sits in a cluttered room holding a smartphone up with both hands."
+                        },
+                        {
+                            "id":  48,
+                            "image_id":  10,
+                            "caption":  "A man in a black sweatshirt sits in a rolling chair between desks holding a cell phone."
+                        },
+                        {
+                            "id":  49,
+                            "image_id":  10,
+                            "caption":  "A young man sits inside a workspace surrounded by desks, boxes, cables, and a laptop while holding a phone."
+                        },
+                        {
+                            "id":  50,
+                            "image_id":  10,
+                            "caption":  "A man in a black hoodie with white lettering sits in a chair holding a phone over his face."
+                        },
+                        {
+                            "id":  51,
+                            "image_id":  11,
+                            "caption":  "A person in a black hoodie and tan pants stands on a sidewalk carrying a white tote bag."
+                        },
+                        {
+                            "id":  52,
+                            "image_id":  11,
+                            "caption":  "A back view shows a person with a hood up standing beside a street lined with yellow trees."
+                        },
+                        {
+                            "id":  53,
+                            "image_id":  11,
+                            "caption":  "A person holding a white canvas bag stands on a stone sidewalk next to a cracked asphalt street."
+                        },
+                        {
+                            "id":  54,
+                            "image_id":  11,
+                            "caption":  "A hooded person in tan cargo pants and white sneakers stands near the edge of a sunny street."
+                        },
+                        {
+                            "id":  55,
+                            "image_id":  11,
+                            "caption":  "A person in dark outerwear carries a white bag near yellow trees and residential buildings."
+                        },
+                        {
+                            "id":  56,
+                            "image_id":  12,
+                            "caption":  "A young man in a black hoodie leans back in a chair with eyes closed while another man uses a phone."
+                        },
+                        {
+                            "id":  57,
+                            "image_id":  12,
+                            "caption":  "A man with his hood up leans back in an office chair beside a cluttered desk with his eyes closed."
+                        },
+                        {
+                            "id":  58,
+                            "image_id":  12,
+                            "caption":  "A young man sits leaning back with hands folded while another man in a gray shirt sits behind him."
+                        },
+                        {
+                            "id":  59,
+                            "image_id":  12,
+                            "caption":  "Two men occupy a cluttered workspace, one leaning back with eyes closed and the other sitting near a laptop."
+                        },
+                        {
+                            "id":  60,
+                            "image_id":  12,
+                            "caption":  "A man in a black hoodie sits tilted back in a desk chair with eyes closed beside a keyboard."
+                        },
+                        {
+                            "id":  61,
+                            "image_id":  13,
+                            "caption":  "A young man in a gray hoodie eats a wrapped flatbread at a white cafeteria table."
+                        },
+                        {
+                            "id":  62,
+                            "image_id":  13,
+                            "caption":  "A man wearing earphones sits at a table biting into a wrap beside a plastic cup with a straw."
+                        },
+                        {
+                            "id":  63,
+                            "image_id":  13,
+                            "caption":  "A young man holds a paper-wrapped sandwich with both hands while sitting in a dining hall."
+                        },
+                        {
+                            "id":  64,
+                            "image_id":  13,
+                            "caption":  "A man in a gray sweatshirt eats at a white table with a drink cup and a water bottle."
+                        },
+                        {
+                            "id":  65,
+                            "image_id":  13,
+                            "caption":  "A person wearing a hoodie and earphones bites into a wrap at a bright indoor table."
+                        },
+                        {
+                            "id":  66,
+                            "image_id":  14,
+                            "caption":  "An orange and white jet airplane sits parked inside a large metal aircraft hangar."
+                        },
+                        {
+                            "id":  67,
+                            "image_id":  14,
+                            "caption":  "A twin-engine plane rests on a glossy hangar floor with a tow bar attached to its nose wheel."
+                        },
+                        {
+                            "id":  68,
+                            "image_id":  14,
+                            "caption":  "Inside a spacious hangar, an orange and white aircraft stands on wheel chocks beneath steel beams."
+                        },
+                        {
+                            "id":  69,
+                            "image_id":  14,
+                            "caption":  "A side view shows a white and orange jet parked indoors near a wall labeled zone two."
+                        },
+                        {
+                            "id":  70,
+                            "image_id":  14,
+                            "caption":  "An orange and white jet aircraft stands on the floor of an indoor hangar."
+                        },
+                        {
+                            "id":  71,
+                            "image_id":  15,
+                            "caption":  "Two white high-speed trains stand parked beside a station platform at night as a man pulls a cart."
+                        },
+                        {
+                            "id":  72,
+                            "image_id":  15,
+                            "caption":  "A man in a red shirt walks along a train platform pulling a small wheeled cart past a train."
+                        },
+                        {
+                            "id":  73,
+                            "image_id":  15,
+                            "caption":  "Two streamlined passenger trains line a lit railway platform at night behind a yellow tactile strip."
+                        },
+                        {
+                            "id":  74,
+                            "image_id":  15,
+                            "caption":  "A white high-speed train with a blue stripe stops at a station platform at night."
+                        },
+                        {
+                            "id":  75,
+                            "image_id":  15,
+                            "caption":  "People walk along a wide platform beside two parked white bullet trains at night."
+                        },
+                        {
+                            "id":  76,
+                            "image_id":  16,
+                            "caption":  "A yellow city bus stops on a busy urban street beneath an arched pedestrian overpass."
+                        },
+                        {
+                            "id":  77,
+                            "image_id":  16,
+                            "caption":  "Pedestrians walk along a city sidewalk beside a yellow bus stopped near a green traffic light."
+                        },
+                        {
+                            "id":  78,
+                            "image_id":  16,
+                            "caption":  "A crowded urban street shows a yellow bus, walking pedestrians, storefronts, and an elevated walkway."
+                        },
+                        {
+                            "id":  79,
+                            "image_id":  16,
+                            "caption":  "People walk past a yellow bus parked next to metal railings under a curved bridge."
+                        },
+                        {
+                            "id":  80,
+                            "image_id":  16,
+                            "caption":  "A yellow bus sits on a street framed by tall buildings, a pedestrian bridge, and a green signal."
+                        },
+                        {
+                            "id":  81,
+                            "image_id":  17,
+                            "caption":  "A light blue tray holds a pot of rice with meat, egg, and green onions beside vegetables and soup."
+                        },
+                        {
+                            "id":  82,
+                            "image_id":  17,
+                            "caption":  "A top-down view shows a black bowl of rice with an egg, a plate of greens, and soup."
+                        },
+                        {
+                            "id":  83,
+                            "image_id":  17,
+                            "caption":  "Chopsticks rest in a pot of meat and rice with a fried egg on a meal tray."
+                        },
+                        {
+                            "id":  84,
+                            "image_id":  17,
+                            "caption":  "A meal on a plastic tray includes rice in a black pot, leafy greens, soup, and dark sauce."
+                        },
+                        {
+                            "id":  85,
+                            "image_id":  17,
+                            "caption":  "A bowl of soup, cooked green vegetables, dark sauce, and a pot of rice sit on a tray."
+                        },
+                        {
+                            "id":  86,
+                            "image_id":  18,
+                            "caption":  "A white passenger airplane sits parked at an airport gate connected to a boarding bridge."
+                        },
+                        {
+                            "id":  87,
+                            "image_id":  18,
+                            "caption":  "A commercial jet stands on an airport apron with yellow hoses attached beneath the body."
+                        },
+                        {
+                            "id":  88,
+                            "image_id":  18,
+                            "caption":  "A ground worker stands near the engine of a white airplane parked at a glass jet bridge."
+                        },
+                        {
+                            "id":  89,
+                            "image_id":  18,
+                            "caption":  "A white twin-engine plane connects to an airport boarding bridge under a hazy sky."
+                        },
+                        {
+                            "id":  90,
+                            "image_id":  18,
+                            "caption":  "An airliner sits at a terminal gate beside orange traffic cones and yellow service hoses."
+                        },
+                        {
+                            "id":  91,
+                            "image_id":  19,
+                            "caption":  "People stand and walk along a covered train station platform beside tracks with tanker railcars."
+                        },
+                        {
+                            "id":  92,
+                            "image_id":  19,
+                            "caption":  "A crowd gathers under a white metal canopy on an outdoor railway platform next to freight cars."
+                        },
+                        {
+                            "id":  93,
+                            "image_id":  19,
+                            "caption":  "A man in a white shirt uses a phone on a covered station platform beside railroad tracks."
+                        },
+                        {
+                            "id":  94,
+                            "image_id":  19,
+                            "caption":  "Travelers with bags walk beneath a wide metal roof on a concrete platform near a hillside."
+                        },
+                        {
+                            "id":  95,
+                            "image_id":  19,
+                            "caption":  "A long covered platform fills with people standing and walking next to parked cylindrical train cars."
+                        },
+                        {
+                            "id":  96,
+                            "image_id":  20,
+                            "caption":  "Green passenger trains stand parked beside numbered platforms inside a large train station seen from above."
+                        },
+                        {
+                            "id":  97,
+                            "image_id":  20,
+                            "caption":  "An elevated indoor view through a glass railing overlooks people walking along train platforms below."
+                        },
+                        {
+                            "id":  98,
+                            "image_id":  20,
+                            "caption":  "Multiple green trains line platforms five through nine inside a covered railway station."
+                        },
+                        {
+                            "id":  99,
+                            "image_id":  20,
+                            "caption":  "People stand behind a glass railing overlooking crowded stairs and green trains parked below."
+                        },
+                        {
+                            "id":  100,
+                            "image_id":  20,
+                            "caption":  "Inside a sunlit station hall, platforms and green passenger trains stretch into the distance."
+                        },
+                        {
+                            "id":  101,
+                            "image_id":  21,
+                            "caption":  "Several yellow tower cranes rise behind a construction site below mountains while people ride scooters on a road."
+                        },
+                        {
+                            "id":  102,
+                            "image_id":  21,
+                            "caption":  "People ride electric scooters along a sunny tree-lined road past a walled site with tall cranes."
+                        },
+                        {
+                            "id":  103,
+                            "image_id":  21,
+                            "caption":  "Multiple construction cranes stand against green mountains and a blue sky with scattered clouds."
+                        },
+                        {
+                            "id":  104,
+                            "image_id":  21,
+                            "caption":  "A wide road bordered by grass and trees leads past cranes rising over distant mountains."
+                        },
+                        {
+                            "id":  105,
+                            "image_id":  21,
+                            "caption":  "Riders travel on scooters down a paved street beside a long white wall and tower cranes."
+                        },
+                        {
+                            "id":  106,
+                            "image_id":  22,
+                            "caption":  "A multi-story building, flowering trees, and distant mountains reflect in calm lake water under a blue sky."
+                        },
+                        {
+                            "id":  107,
+                            "image_id":  22,
+                            "caption":  "Still water mirrors modern buildings and a mountain range beneath a clear blue sky."
+                        },
+                        {
+                            "id":  108,
+                            "image_id":  22,
+                            "caption":  "A wide scenic view shows a lake bordered by trees, buildings, and rocky peaks."
+                        },
+                        {
+                            "id":  109,
+                            "image_id":  22,
+                            "caption":  "A white building sits beside a calm lake with steep mountains rising in the background."
+                        },
+                        {
+                            "id":  110,
+                            "image_id":  22,
+                            "caption":  "Clear blue sky stretches above mountains and waterfront buildings reflected on a smooth lake."
+                        },
+                        {
+                            "id":  111,
+                            "image_id":  23,
+                            "caption":  "A small brown rabbit sits on top of a white washing machine facing the camera."
+                        },
+                        {
+                            "id":  112,
+                            "image_id":  23,
+                            "caption":  "A fluffy tan rabbit rests on a white appliance beside a small instruction sticker."
+                        },
+                        {
+                            "id":  113,
+                            "image_id":  23,
+                            "caption":  "A brown pet rabbit sits upright with both ears raised on a flat white surface."
+                        },
+                        {
+                            "id":  114,
+                            "image_id":  23,
+                            "caption":  "A close-up view shows a small brown rabbit perched on top of a washing machine indoors."
+                        },
+                        {
+                            "id":  115,
+                            "image_id":  23,
+                            "caption":  "A furry rabbit with upright ears looks forward while sitting on a white machine."
+                        },
+                        {
+                            "id":  116,
+                            "image_id":  24,
+                            "caption":  "A young person in a white hoodie stands on a stage playing an acoustic guitar behind a microphone."
+                        },
+                        {
+                            "id":  117,
+                            "image_id":  24,
+                            "caption":  "A performer wears a white sweatshirt and dark pants while holding a wooden guitar before a blue backdrop."
+                        },
+                        {
+                            "id":  118,
+                            "image_id":  24,
+                            "caption":  "A person plays a guitar on stage standing directly behind a microphone on a stand."
+                        },
+                        {
+                            "id":  119,
+                            "image_id":  24,
+                            "caption":  "A guitarist in a white hoodie stands in front of a bright blue stage background."
+                        },
+                        {
+                            "id":  120,
+                            "image_id":  24,
+                            "caption":  "A young performer holds an acoustic guitar with a strap next to a standing microphone."
+                        },
+                        {
+                            "id":  121,
+                            "image_id":  25,
+                            "caption":  "A man in a red-brimmed hat walks on a road beside a large white yak wearing red cloth."
+                        },
+                        {
+                            "id":  122,
+                            "image_id":  25,
+                            "caption":  "A decorated white yak walks along a paved road next to a man holding its lead."
+                        },
+                        {
+                            "id":  123,
+                            "image_id":  25,
+                            "caption":  "A man walks beside a white yak adorned with pink horn ornaments near a river and hillside."
+                        },
+                        {
+                            "id":  124,
+                            "image_id":  25,
+                            "caption":  "A shaggy white yak wearing a red cover walks along a road with yellow center lines."
+                        },
+                        {
+                            "id":  125,
+                            "image_id":  25,
+                            "caption":  "A person leads a white yak across a paved mountain road beside a metal guardrail."
+                        },
+                        {
+                            "id":  126,
+                            "image_id":  26,
+                            "caption":  "A white cat with blue eyes and a pink nose lies on a dark surface looking at the camera."
+                        },
+                        {
+                            "id":  127,
+                            "image_id":  26,
+                            "caption":  "A close-up shows a white cat resting in low light with wide dark pupils."
+                        },
+                        {
+                            "id":  128,
+                            "image_id":  26,
+                            "caption":  "A white cat lies against a dark background facing directly toward the camera."
+                        },
+                        {
+                            "id":  129,
+                            "image_id":  26,
+                            "caption":  "A fluffy white cat with long whiskers rests on a black surface indoors."
+                        },
+                        {
+                            "id":  130,
+                            "image_id":  26,
+                            "caption":  "A white cat looks straight ahead while lying on a dark seat in dim light."
+                        },
+                        {
+                            "id":  131,
+                            "image_id":  27,
+                            "caption":  "A green and blue city bus sits beside bushes and a tree on a sunny street."
+                        },
+                        {
+                            "id":  132,
+                            "image_id":  27,
+                            "caption":  "A bus parks along a city sidewalk next to a large billboard and tall apartment buildings."
+                        },
+                        {
+                            "id":  133,
+                            "image_id":  27,
+                            "caption":  "A blue and green public bus stands on a paved street behind a leafy tree trunk."
+                        },
+                        {
+                            "id":  134,
+                            "image_id":  27,
+                            "caption":  "Urban buildings rise behind a green city bus and a dark car moving past on the right."
+                        },
+                        {
+                            "id":  135,
+                            "image_id":  27,
+                            "caption":  "A city bus sits on a sunlit road beside a scooter, shrubs, and residential buildings."
+                        },
+                        {
+                            "id":  136,
+                            "image_id":  28,
+                            "caption":  "Clusters of purple and green grapes hang from leafy vines beneath a wooden trellis."
+                        },
+                        {
+                            "id":  137,
+                            "image_id":  28,
+                            "caption":  "Ripe dark grapes and green bunches grow on twisted vines beside wire mesh fencing."
+                        },
+                        {
+                            "id":  138,
+                            "image_id":  28,
+                            "caption":  "Green leaves shade hanging bunches of purple and green grapes next to a small hanging pouch."
+                        },
+                        {
+                            "id":  139,
+                            "image_id":  28,
+                            "caption":  "Several clusters of grapes hang from overhead vines supported by thin wires and concrete posts."
+                        },
+                        {
+                            "id":  140,
+                            "image_id":  28,
+                            "caption":  "Purple and green grapes grow under a canopy of green leaves inside a fenced garden."
+                        },
+                        {
+                            "id":  141,
+                            "image_id":  29,
+                            "caption":  "A young man wearing glasses and earphones sits at a desk looking at a laptop screen."
+                        },
+                        {
+                            "id":  142,
+                            "image_id":  29,
+                            "caption":  "A man in a cream hoodie uses a white mouse beside a keyboard and a laptop on a stand."
+                        },
+                        {
+                            "id":  143,
+                            "image_id":  29,
+                            "caption":  "A young man sits at a wooden desk with a red cup, keyboard, and open laptop displaying red slides."
+                        },
+                        {
+                            "id":  144,
+                            "image_id":  29,
+                            "caption":  "A man wearing wired earphones rests his hand on a mouse while looking toward a laptop."
+                        },
+                        {
+                            "id":  145,
+                            "image_id":  29,
+                            "caption":  "An indoor desk holds a raised laptop, mechanical keyboard, paper cup, and mouse as a man looks on."
+                        },
+                        {
+                            "id":  146,
+                            "image_id":  30,
+                            "caption":  "Two men in dark suits and red ties stand side by side before flags and a framed painting."
+                        },
+                        {
+                            "id":  147,
+                            "image_id":  30,
+                            "caption":  "An older man smiles with a thumbs up beside a younger man wearing glasses in a dark suit."
+                        },
+                        {
+                            "id":  148,
+                            "image_id":  30,
+                            "caption":  "Two suited men pose indoors in front of a gold-framed painting and two standing flags."
+                        },
+                        {
+                            "id":  149,
+                            "image_id":  30,
+                            "caption":  "A smiling man in a blue suit gives a thumbs up next to a serious man in glasses."
+                        },
+                        {
+                            "id":  150,
+                            "image_id":  30,
+                            "caption":  "Two men wearing white shirts and red ties stand together inside a formal room with flags."
+                        },
+                        {
+                            "id":  151,
+                            "image_id":  31,
+                            "caption":  "A group of people stands beside the open door of a parked white and blue coach bus."
+                        },
+                        {
+                            "id":  152,
+                            "image_id":  31,
+                            "caption":  "Several people gather outside a large bus while a man in a dark uniform holds a metal box."
+                        },
+                        {
+                            "id":  153,
+                            "image_id":  31,
+                            "caption":  "People stand on a paved sidewalk next to a tour bus parked beneath green and orange trees."
+                        },
+                        {
+                            "id":  154,
+                            "image_id":  31,
+                            "caption":  "A man wearing a dark cap and uniform interacts with a small group outside a bus door."
+                        },
+                        {
+                            "id":  155,
+                            "image_id":  31,
+                            "caption":  "Passengers gather beside a white coach bus parked near trees and a white scooter."
+                        }
+                    ]
+}

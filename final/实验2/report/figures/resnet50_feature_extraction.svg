@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432pt" height="333pt" viewBox="0 0 1120 864">
+<title>ResNet50 Feature Extractor</title>
+<desc>Stage summaries use height × width × channels. Each curved bypass spans one representative bottleneck. First blocks use projections. The detail shows the second block in Conv2_x.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 8 8" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z"/></marker>
+<style>
+text{font-family:Arial,"Noto Sans CJK SC",sans-serif;font-size:19px;text-anchor:middle;fill:#151515}
+.title{font-size:29px;font-weight:bold}
+.h{font-size:22px;font-weight:bold}
+.b{font-weight:bold}
+.small{font-size:18px}
+.w,.a{stroke:#111;stroke-width:1.65;fill:none}
+.a{marker-end:url(#arrow)}
+</style>
+</defs>
+<rect width="1120" height="864" fill="white"/>
+<g id="encoder">
+<text x="355" y="37" class="title">ResNet50 Feature Extractor</text>
+<text x="355" y="68" class="small">ImageNet Pretrained (IMAGENET1K_V2)  ·  Frozen Backbone  ·  FP16 Inference</text>
+<text x="344" y="110" class="b">Input Image</text>
+<text x="609" y="110" class="">224 × 224 × 3</text>
+<path class="a" d="M344 116V135"/>
+<rect x="233" y="135" width="222" height="30" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="156.5" class="">7×7 conv, 64, stride 2</text>
+<text x="116" y="157" class="b">Conv1</text>
+<text x="609" y="157" class="">112 × 112 × 64</text>
+<path class="a" d="M344 165V181"/>
+<text x="344" y="200" class="">3×3 max pool, stride 2</text>
+<text x="116" y="200" class="b">MaxPool</text>
+<text x="609" y="200" class="">56 × 56 × 64</text>
+<path class="a" d="M344 205V232"/>
+<g id="conv2_x">
+<text x="116" y="272" class="b">Conv2_x</text>
+<text x="116" y="300" class="">Bottleneck × 3</text>
+<rect x="233" y="232" width="222" height="26" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="251.5" class="">1×1 conv, 64</text>
+<path class="a" d="M344 258v11"/>
+<rect x="233" y="269" width="222" height="26" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="288.5" class="">3×3 conv, 64</text>
+<path class="a" d="M344 295v11"/>
+<rect x="233" y="306" width="222" height="26" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="325.5" class="">1×1 conv, 256</text>
+<path class="a" d="M344 222H458 C535 222 535 343 458 343H344"/>
+<path class="a" d="M344 332V367"/>
+<text x="609" y="289" class="">56 × 56 × 256</text>
+</g>
+<g id="conv3_x">
+<text x="116" y="407" class="b">Conv3_x</text>
+<text x="116" y="435" class="">Bottleneck × 4</text>
+<rect x="233" y="367" width="222" height="26" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="386.5" class="">1×1 conv, 128</text>
+<path class="a" d="M344 393v11"/>
+<rect x="233" y="404" width="222" height="26" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="423.5" class="">3×3 conv, 128</text>
+<path class="a" d="M344 430v11"/>
+<rect x="233" y="441" width="222" height="26" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="460.5" class="">1×1 conv, 512</text>
+<path class="a" d="M344 357H458 C535 357 535 478 458 478H344"/>
+<path class="a" d="M344 467V502"/>
+<text x="609" y="424" class="">28 × 28 × 512</text>
+</g>
+<g id="conv4_x">
+<text x="116" y="542" class="b">Conv4_x</text>
+<text x="116" y="570" class="">Bottleneck × 6</text>
+<rect x="233" y="502" width="222" height="26" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="521.5" class="">1×1 conv, 256</text>
+<path class="a" d="M344 528v11"/>
+<rect x="233" y="539" width="222" height="26" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="558.5" class="">3×3 conv, 256</text>
+<path class="a" d="M344 565v11"/>
+<rect x="233" y="576" width="222" height="26" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="595.5" class="">1×1 conv, 1024</text>
+<path class="a" d="M344 492H458 C535 492 535 613 458 613H344"/>
+<path class="a" d="M344 602V637"/>
+<text x="609" y="559" class="">14 × 14 × 1024</text>
+</g>
+<g id="conv5_x">
+<text x="116" y="677" class="b">Conv5_x</text>
+<text x="116" y="705" class="">Bottleneck × 3</text>
+<rect x="233" y="637" width="222" height="26" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="656.5" class="">1×1 conv, 512</text>
+<path class="a" d="M344 663v11"/>
+<rect x="233" y="674" width="222" height="26" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="693.5" class="">3×3 conv, 512</text>
+<path class="a" d="M344 700v11"/>
+<rect x="233" y="711" width="222" height="26" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="730.5" class="">1×1 conv, 2048</text>
+<path class="a" d="M344 627H458 C535 627 535 748 458 748H344"/>
+<path class="a" d="M344 737V767"/>
+<text x="609" y="694" class="">7 × 7 × 2048</text>
+</g>
+<text x="344" y="787" class="b">Global Average Pooling</text>
+<text x="609" y="787" class="">1 × 1 × 2048</text>
+<path class="a" d="M344 794V811"/>
+<rect x="185" y="811" width="318" height="35" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="835" class="">2048-D Image Feature Vector</text>
+</g>
+<path d="M713 20V605" stroke="#b7b7b7" stroke-width="1"/><g id="detail">
+<text x="916" y="39" class="h">Bottleneck Residual Block</text>
+<text x="916" y="70" class="small">Conv2_x  ·  identity shortcut</text>
+<text x="868" y="112" class="">Input (256-d)</text>
+<path class="a" d="M868 119V158"/>
+<path class="a" d="M868 136 C1035 136 1077 155 1077 287 S1035 436 882 436"/>
+<rect x="764" y="158" width="208" height="36" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="868" y="182.5" class="">1×1 conv, 64</text>
+<path class="a" d="M868 194V247"/>
+<text x="912" y="226" class="small">ReLU</text>
+<rect x="764" y="247" width="208" height="36" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="868" y="271.5" class="">3×3 conv, 64</text>
+<path class="a" d="M868 283V336"/>
+<text x="912" y="315" class="small">ReLU</text>
+<rect x="764" y="336" width="208" height="36" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="868" y="360.5" class="">1×1 conv, 256</text>
+<path class="a" d="M868 372V422"/>
+<circle cx="868" cy="436" r="13" fill="white" stroke="black" stroke-width="1.8"/><path class="w" d="M860 436h16M868 428v16"/>
+<text x="824" y="443" class="">Add</text>
+<path class="a" d="M868 449V498"/>
+<text x="912" y="478" class="small">ReLU</text>
+<text x="868" y="520" class="">Output (256-d)</text>
+<text x="916" y="567" class="small">Each stage starts with a 1×1 projection</text>
+<text x="916" y="592" class="small">shortcut. Later blocks use identity.</text>
+</g>
+<g id="cache">
+<path d="M735 628H1097" stroke="#aaa"/><text x="916" y="671" class="b">Feature Caching</text>
+<text x="916" y="707" class="">Train  113,287 images</text>
+<text x="916" y="736" class="">Validation  5,000 images</text>
+<text x="916" y="765" class="">Test  5,000 images</text>
+<text x="916" y="811" class="small">Shared visual features for</text>
+<text x="916" y="837" class="b">Vanilla RNN and LSTM</text>
+<path class="a" d="M503 829H746"/>
+</g>
+</svg>

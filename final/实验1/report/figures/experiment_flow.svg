@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432pt" height="278pt" viewBox="0 0 432 278" role="img" aria-labelledby="title description">
+  <title id="title">手写汉字检测与识别实验流程</title>
+  <desc id="description">从公开数据筛选单字并训练三个 CNN 识别器，进行结构和归一化对照。自写页用于验证与测试，经单字检测和裁剪后交给 CNN 分类。最后评估检测和分类性能并分析案例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#193e2d"/>
+    </marker>
+    <style>
+      .card { fill: #fafcfb; stroke: #6f9178; stroke-width: .65; }
+      .panel { fill: #f7fbf7; stroke: #7eab86; stroke-width: .8; stroke-dasharray: 3.2 2; }
+      .band { fill: #b2d0b4; }
+      .flow, .join { fill: none; stroke: #193e2d; stroke-width: .75; stroke-linejoin: round; }
+      .flow { marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="432" height="278" fill="#fff"/>
+  <g font-family="Times New Roman, SimSun, Songti SC, serif" text-anchor="middle" fill="#15271d" font-size="9.2">
+    <g id="task">
+      <rect x="96" y="4" width="240" height="20" rx="5" fill="#426e50"/>
+      <text x="216" y="17.6" fill="#fff" font-size="11.7">基于 CNN 的手写汉字检测与识别</text>
+    </g>
+    <path id="task-to-data" class="flow" d="M216 24V35"/>
+
+    <g id="data-preparation">
+      <rect x="8" y="35" width="416" height="53" rx="6" fill="#e2eee3" stroke="#8dab93" stroke-width=".7"/>
+      <text x="216" y="48" font-size="11">数据准备与预处理</text>
+      <g id="public-training-data">
+        <rect class="card" x="14" y="53" width="194" height="28" rx="4"/>
+        <text x="111" y="64.4">CASIA-HWDB1.1 训练集</text>
+        <text x="111" y="75.1" font-size="8.2">筛选 20 个字类并保存对应灰度图</text>
+      </g>
+      <g id="handwritten-validation-test">
+        <rect class="card" x="224" y="53" width="194" height="28" rx="4"/>
+        <text x="321" y="64.4">自写字页</text>
+        <text x="321" y="75.1" font-size="8.2">逐字标注边界框和字类，划分为验证页和测试页</text>
+      </g>
+    </g>
+
+    <g id="character-recognition">
+      <rect class="panel" x="8" y="98" width="206" height="104" rx="7"/>
+      <rect class="band" x="40" y="103" width="142" height="15" rx="4"/>
+      <text x="111" y="113.7" font-size="10.6">单字识别与对照实验</text>
+
+      <g id="plain-cnn">
+        <rect class="card" x="14" y="125" width="60" height="20" rx="3.5"/>
+        <text x="44" y="138.3">普通 CNN</text>
+      </g>
+      <g id="small-resnet">
+        <rect class="card" x="81" y="125" width="60" height="20" rx="3.5"/>
+        <text x="111" y="138.3" font-size="8.2">小型残差网络</text>
+      </g>
+      <g id="depthwise-cnn">
+        <rect class="card" x="148" y="125" width="60" height="20" rx="3.5"/>
+        <text x="178" y="133.7" font-size="8.2">深度可分离</text>
+        <text x="178" y="142.1" font-size="8.2">卷积网络</text>
+      </g>
+
+      <path id="model-training-join" class="join" d="M44 145V150H178V145"/>
+      <path id="models-to-training" class="flow" d="M111 145V155"/>
+      <g id="controlled-training">
+        <rect class="card" x="14" y="155" width="194" height="17" rx="3.5"/>
+        <text x="111" y="166.7">比较三种 CNN的预测性能</text>
+      </g>
+
+      <path id="training-to-normalization" class="flow" d="M111 172V177"/>
+      <g id="normalization-comparison">
+        <rect class="card" x="14" y="177" width="194" height="20" rx="3.5"/>
+        <text x="111" y="185.7" font-size="8.2">固定网络，比较 BatchNorm 与 LayerNorm</text>
+        <text x="111" y="194.1" font-size="8.2">检验对批大小的敏感性</text>
+      </g>
+    </g>
+
+    <g id="page-recognition">
+      <rect class="panel" x="218" y="98" width="206" height="104" rx="7"/>
+      <rect class="band" x="250" y="103" width="142" height="15" rx="4"/>
+      <text x="321" y="113.7" font-size="10.6">整页检测与识别</text>
+
+      <g id="character-detection">
+        <rect class="card" x="224" y="125" width="88" height="20" rx="3.5"/>
+        <text x="268" y="138.3">检测单字候选框</text>
+      </g>
+      <path id="detection-to-cropping" class="flow" d="M312 135H330"/>
+      <g id="crop-preprocessing">
+        <rect class="card" x="330" y="125" width="88" height="20" rx="3.5"/>
+        <text x="374" y="138.3">裁剪并预处理字块</text>
+      </g>
+
+      <path id="cropping-to-classification" class="flow" d="M374 145V155"/>
+      <g id="classify-crops">
+        <rect class="card" x="224" y="155" width="194" height="17" rx="3.5"/>
+        <text x="321" y="166.7">用训练好的 CNN 识别字块</text>
+      </g>
+
+      <path id="classify-to-page-output" class="flow" d="M321 172V178"/>
+      <g id="page-output">
+        <rect class="card" x="224" y="178" width="194" height="18" rx="3.5"/>
+        <text x="321" y="190.1">在原图标出字框与预测字</text>
+      </g>
+    </g>
+
+    <path id="public-data-to-recognition" class="flow" d="M111 81V103"/>
+    <path id="handwriting-to-page-recognition" class="flow" d="M321 81V103"/>
+    <path id="trained-cnn-to-page-recognition" class="flow" d="M208 163.5H224"/>
+
+    <path id="evaluation-join" class="join" d="M111 197V210H321V196"/>
+    <path id="join-to-evaluation" class="flow" d="M216 210V216"/>
+    <g id="evaluation">
+      <rect class="card" x="70" y="216" width="292" height="33" rx="4.5"/>
+      <text x="216" y="227.6" font-size="10.6">模型测试与结果分析</text>
+      <text x="216" y="237.2" font-size="8.2">检测精确率与召回率（IoU ≥ 0.5）、人工裁剪单字的 Top-1 准确率</text>
+      <text x="216" y="246.2" font-size="8.2">错误率曲线、参数量、训练与推理耗时、成功与失败案例</text>
+    </g>
+    <path id="evaluation-to-conclusion" class="flow" d="M216 249V257"/>
+
+    <g id="conclusion">
+      <rect x="70" y="257" width="292" height="17" rx="4.5" fill="#dbeadb" stroke="#487657" stroke-width=".7"/>
+      <text x="216" y="269.2" font-size="10.6">实验总结</text>
+    </g>
+  </g>
+</svg>

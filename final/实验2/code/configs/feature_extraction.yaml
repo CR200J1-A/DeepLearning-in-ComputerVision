@@ -1,0 +1,17 @@
+﻿{
+  "cache_root": "../../result/features/resnet50",
+  "splits": {
+    "train": {"images": "../../dataset/coco2017/train2017", "annotations": "../../dataset/coco2017/annotations/captions_train2017.json", "selection": "train"},
+    "val": {"images": "../../dataset/coco2017/val2017", "annotations": "../../dataset/coco2017/annotations/captions_val2017.json", "selection": "all"},
+    "test": {"images": "../../dataset/coco2017/train2017", "annotations": "../../dataset/coco2017/annotations/captions_train2017.json", "selection": "test"}
+  },
+  "split_ids": null,
+  "holdout_size": 5000,
+  "seed": 42,
+  "batch_size": 32,
+  "num_workers": 4,
+  "image_size": 224,
+  "shard_size": 2048,
+  "precision": "fp16",
+  "weights": "IMAGENET1K_V2"
+}

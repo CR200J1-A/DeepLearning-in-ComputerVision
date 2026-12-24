@@ -8,3 +8,6 @@
 /experiment2/result/checkpoints
 *.pt
 /experiment1_revised/code/__pycache__
+/final/实验2/code/__pycache__
+/final/实验1/code/__pycache__
+/interactive_lab/__pycache__

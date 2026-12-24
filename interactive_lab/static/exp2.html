@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Captioning Visual Guide | CVDL2026</title>
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="brand-title">Image Captioning Visual Guide</span>
+        <span class="brand-sub">ResNet50 Encoder · Vanilla tanh RNN · LSTM Gate-Level Visualization</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="exp1.html">实验一</a>
+        <a href="exp2.html" class="active">实验二</a>
+        <a href="#sec-vec">2048 特征</a>
+        <a href="#sec-compare">RNN vs LSTM</a>
+        <a href="#sec-eval">Evaluation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Image Captioning Visual Guide</h1>
+      <p>基于真实 PyTorch Forward Hooks 与手写展开 LSTM 门控计算，逐层观察 ResNet50 特征提取，并逐时间步观察 Vanilla RNN 与 LSTM 如何生成自然语言描述。</p>
+    </div>
+
+    <div class="control-strip">
+      <select id="sampleSelect" style="max-width:340px;"></select>
+      <label class="upload-box">
+        Upload Image
+        <input id="fileInput" type="file" accept="image/*" hidden>
+      </label>
+      <button id="btnRun" class="btn primary">Run Inference</button>
+      <button id="btnReset" class="btn">Reset</button>
+    </div>
+
+    <div id="statusLine" class="status-line">正在连接真实 PyTorch 后端并加载 ResNet50 / RNN / LSTM 权重…</div>
+
+    <!-- Section 1: Input Image -->
+    <section class="layer-section" id="sec-input">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">01</span>
+          <span class="layer-name">Input Image &amp; Preprocessing</span>
+          <span class="layer-shape mono">[1, 3, 224, 224] · ImageNet Normalize</span>
+        </div>
+        <button class="btn small" data-toggle-math="math-e2-prep">Math</button>
+      </div>
+      <div class="layer-body">
+        <div id="prepBody" class="grid-2" style="align-items:center;"></div>
+        <div id="math-e2-prep" class="math-drawer">实际预处理流程（ImageNet IMAGENET1K_V2）：
+1. Resize: 缩放至 224 × 224 × 3 (RGB)
+2. ToTensor: 映射至 [0, 1]
+3. Normalize:
+   mean = (0.485, 0.456, 0.406)
+   std  = (0.229, 0.224, 0.225)
+   x_c  = (x_c - mean_c) / std_c</div>
+      </div>
+    </section>
+
+    <div class="layer-connector">↓</div>
+
+    <!-- Section 2: ResNet50 Encoder layer-by-layer -->
+    <div id="encoderStack"></div>
+
+    <!-- Section 3: 2048-d Feature Vector -->
+    <section class="layer-section" id="sec-vec">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">03</span>
+          <span class="layer-name">Image Feature Vector (Global Average Pooling · 2048-d)</span>
+          <span class="layer-shape mono">[1, 2048]</span>
+        </div>
+        <div class="layer-actions">
+          <button id="vecPrev" class="btn small">‹ Prev 128</button>
+          <span id="vecPageLabel" class="mono" style="font-size:12px;color:var(--muted);">dims 0–127</span>
+          <button id="vecNext" class="btn small">Next 128 ›</button>
+        </div>
+      </div>
+      <div class="layer-body" id="vecBody"></div>
+    </section>
+
+    <div class="layer-connector">↓</div>
+
+    <!-- Section 4 & 5 & 6: Synchronized RNN vs LSTM Decoder Visualization -->
+    <section class="layer-section" id="sec-compare">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">04–06</span>
+          <span class="layer-name">Synchronized Decoder Playback: Vanilla tanh RNN vs LSTM Gates</span>
+        </div>
+        <div class="layer-actions">
+          <button id="btnPlay" class="btn primary small">▶ Play</button>
+          <button id="btnPrevStep" class="btn small">‹ Prev</button>
+          <button id="btnNextStep" class="btn small">Next ›</button>
+          <button id="btnResetStep" class="btn small">Reset</button>
+          <div class="seg-group" id="topkSwitch">
+            <button class="seg-btn active" data-k="5">Top-5</button>
+            <button class="seg-btn" data-k="10">Top-10</button>
+          </div>
+          <button class="btn small" data-toggle-math="math-lstm">Math</button>
+        </div>
+      </div>
+      <div class="layer-body">
+        <div style="font-size:13px;color:var(--muted);margin-bottom:8px;">点击任意时间步同步查看 <strong>Vanilla RNN</strong> 与 <strong>LSTM</strong> 的真实隐状态、门控激活热力图与 Softmax 预测分布：</div>
+
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div>
+            <div style="font-size:12px;font-weight:700;margin-bottom:4px;">Vanilla tanh RNN Time Steps</div>
+            <div id="rnnTape" class="tape"></div>
+            <div id="rnnCaptionLine" class="mono" style="font-size:12.5px;color:var(--text);"></div>
+          </div>
+          <div>
+            <div style="font-size:12px;font-weight:700;margin-bottom:4px;">LSTM Time Steps</div>
+            <div id="lstmTape" class="tape"></div>
+            <div id="lstmCaptionLine" class="mono" style="font-size:12.5px;color:var(--text);"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="layer-section" style="margin:0;">
+            <div class="layer-head">
+              <span class="layer-name">Vanilla tanh RNN · Step Detail</span>
+              <span id="rnnStepBadge" class="badge blue">t = 0</span>
+            </div>
+            <div class="layer-body" id="rnnStepBody"></div>
+          </div>
+          <div class="layer-section" style="margin:0;">
+            <div class="layer-head">
+              <span class="layer-name">LSTM · Gate-Level Detail</span>
+              <span id="lstmStepBadge" class="badge blue">t = 0</span>
+            </div>
+            <div class="layer-body" id="lstmStepBody"></div>
+          </div>
+        </div>
+
+        <div id="math-lstm" class="math-drawer">真实 LSTM 单步计算（严格使用 lstm_best.pt 的 weight_ih / weight_hh / bias）：
+i_t = σ(W_ii x_t + W_hi h_{t-1} + b_i)   [Input Gate, 0→1]
+f_t = σ(W_if x_t + W_hf h_{t-1} + b_f)   [Forget Gate, 0→1]
+g_t = tanh(W_ig x_t + W_hg h_{t-1} + b_g) [Candidate Cell, -1→1]
+o_t = σ(W_io x_t + W_ho h_{t-1} + b_o)   [Output Gate, 0→1]
+c_t = f_t ⊙ c_{t-1} + i_t ⊙ g_t          [Updated Cell State]
+h_t = o_t ⊙ tanh(c_t)                    [Current Hidden State]
+logits_t = W_out h_t + b_out             [512 → 15,948]</div>
+
+        <div id="gtRefsBox" style="margin-top:14px;"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: Evaluation -->
+    <section class="layer-section" id="sec-eval" style="margin-top:24px;">
+      <div class="layer-head">
+        <div class="layer-title-group">
+          <span class="layer-idx">07</span>
+          <span class="layer-name">Evaluation (MS COCO 2017 · 5,000 Test Images)</span>
+        </div>
+        <span class="badge ok">真实 evaluation_results.json 数据</span>
+      </div>
+      <div class="layer-body" id="evalBody"></div>
+    </section>
+  </main>
+
+  <script src="exp2.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "model_type": "lstm",
+  "param_count": 15939148,
+  "vocab_size": 15948,
+  "embed_dim": 256,
+  "hidden_dim": 512,
+  "batch_size": 128,
+  "lr": 0.001,
+  "epochs": 20,
+  "grad_clip": 5.0,
+  "seed": 42,
+  "best_epoch": 3,
+  "best_val_loss": 2.348483,
+  "best_val_acc": 0.502018,
+  "final_train_loss": 1.478174,
+  "final_val_loss": 2.837295,
+  "avg_epoch_time_sec": 144.46,
+  "total_train_time_sec": 2889.195
+}

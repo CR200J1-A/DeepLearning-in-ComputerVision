@@ -1,0 +1,299 @@
+{
+    "flags": {},
+    "version": "5.5.0",
+    "imageHeight": 1920,
+    "imageData": null,
+    "imageWidth": 1368,
+    "imagePath": "validation_source.jpg",
+    "shapes": [
+        {
+            "flags": {},
+            "label": "初冬的云南昆明晴天多日照足温暖的气候让这里",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    52
+                ],
+                [
+                    1298,
+                    110
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "的鲜花更加绚烂花香更加浓郁在云南昆明南站的",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    127
+                ],
+                [
+                    1304,
+                    194
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "中铁快运营业部内一箱箱印有云南鲜花字样的纸箱",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    194
+                ],
+                [
+                    1281,
+                    257
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "整齐码放这批鲜花即将发往上海营业部经理李波在现场",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    264
+                ],
+                [
+                    1298,
+                    325
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "核对商品工作人员有序安检分拣装车轻拿轻放间玫瑰清",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    326
+                ],
+                [
+                    1299,
+                    385
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "甜的空气在车间中流淌云南是全国鲜切花的核心产区到",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    388
+                ],
+                [
+                    1296,
+                    446
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "云南买一束花早已成为不少旅客的核心标配高铁站里时",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    451
+                ],
+                [
+                    1297,
+                    510
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "常能看到旅客手捧鲜花拍照留念距离昆明南站十一公里",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    511
+                ],
+                [
+                    1281,
+                    572
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "外的斗南花卉交易市场集花卉交易物流旅游和金融于",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    575
+                ],
+                [
+                    1281,
+                    634
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "一体是亚洲最大的花卉交易中心也是国家旅游景区这里",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    639
+                ],
+                [
+                    1270,
+                    697
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "日均鲜花交易达五百万支发向全国各地及日韩等地区",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    703
+                ],
+                [
+                    1270,
+                    761
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "鲜花产销两旺铁路运输保障有力每逢春节七夕双十一等销",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    767
+                ],
+                [
+                    1267,
+                    815
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "售旺季大量花卉经销商选择通过动车组列车普速列车货",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    830
+                ],
+                [
+                    1257,
+                    880
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "运动车组发运鲜花昆明站昆明南站均开通鲜花运输",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    894
+                ],
+                [
+                    1259,
+                    954
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "业务铁路部门还开通上门取件服务为云花出滇提供运",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    957
+                ],
+                [
+                    1252,
+                    1014
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "力保障我们最快十一点就能将鲜花送到火车站铁路",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    1018
+                ],
+                [
+                    1243,
+                    1078
+                ]
+            ],
+            "shape_type": "rectangle"
+        },
+        {
+            "flags": {},
+            "label": "人员介绍铁路运输时效稳覆盖地区广鲜花能尽快",
+            "description": "",
+            "group_id": null,
+            "points": [
+                [
+                    77,
+                    1082
+                ],
+                [
+                    1242,
+                    1141
+                ]
+            ],
+            "shape_type": "rectangle"
+        }
+    ]
+}

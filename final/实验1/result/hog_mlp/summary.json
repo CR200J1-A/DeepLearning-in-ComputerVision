@@ -1,0 +1,23 @@
+{
+  "best_epoch": 50,
+  "selection_rule": "official_val_only",
+  "selection_score": 0.7706092935377097,
+  "epochs": 50,
+  "batch": 2048,
+  "params": 991958,
+  "training_seconds": 58.45508260000133,
+  "official_test": {
+    "samples": 234228,
+    "correct": 173168,
+    "loss": 1.0713423959507402,
+    "accuracy": 0.7393138309681165,
+    "top5": 0.914561879877726
+  },
+  "handwritten_test": {
+    "samples": 302,
+    "correct": 149,
+    "loss": 2.2031512734116308,
+    "accuracy": 0.49337748344370863,
+    "top5": 0.7748344370860927
+  }
+}

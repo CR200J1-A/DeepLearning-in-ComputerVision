@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432pt" height="292pt" viewBox="0 0 1120 756">
+<title>Spatial Attention LSTM Decoder</title>
+<defs>
+<marker id="arrow" viewBox="0 0 8 8" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z"/></marker>
+<style>
+text{font-family:Arial,"Noto Sans CJK SC",sans-serif;font-size:18px;text-anchor:middle;fill:#151515}
+.title{font-size:27px;font-weight:bold}
+.h{font-size:21px;font-weight:bold}
+.b{font-weight:bold}
+.small{font-size:16px}
+.w,.a{stroke:#111;stroke-width:1.65;fill:none}
+.a{marker-end:url(#arrow)}
+</style>
+</defs>
+<rect width="1120" height="756" fill="white"/>
+
+<g id="decoder">
+<text x="355" y="38" class="title">Spatial Attention LSTM Decoder</text>
+<text x="355" y="68" class="small">ResNet50 layer4 (7×7)  ·  Bahdanau Soft Attention  ·  Gated Context</text>
+
+<text x="344" y="114" class="b">Spatial Feature Grid (layer4)</text>
+<text x="609" y="114">49 × 2048</text>
+<path class="a" d="M344 121V146"/>
+
+<text x="116" y="168" class="b">Mean Pool</text>
+<rect x="218" y="146" width="252" height="34" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="169">2× Linear(2048, 512) + tanh</text>
+<text x="609" y="168">h₀, c₀ : B × 512</text>
+<path class="a" d="M344 180V220"/>
+
+<text x="116" y="242" class="b">Attention</text>
+<rect x="218" y="220" width="252" height="36" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="244">Bahdanau Attention (dim 256)</text>
+<text x="609" y="242">αₜ : B × 49</text>
+<path class="a" d="M344 256V288"/>
+
+<text x="116" y="310" class="b">Context</text>
+<rect x="218" y="288" width="252" height="34" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="311">σ(fᵦ(hₜ₋₁)) ⊙ Σ αₜ,ᵢ vᵢ</text>
+<text x="609" y="310">B × 2048</text>
+<path class="a" d="M344 322V358"/>
+
+<text x="116" y="380" class="b">Fusion</text>
+<rect x="218" y="358" width="252" height="34" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="381">Concat [ embₜ , contextₜ ]</text>
+<text x="609" y="380">B × 2304</text>
+<path class="a" d="M344 392V428"/>
+
+<text x="116" y="452" class="b">Recurrent</text>
+<text x="116" y="476" class="small">T ≤ 30 steps</text>
+<rect x="218" y="428" width="252" height="46" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="457" class="b">LSTMCell(2304, 512)</text>
+<path class="a" d="M470 451H532V238H470"/>
+<text x="580" y="346" class="small">hₜ₋₁</text>
+<path class="a" d="M344 474V518"/>
+
+<text x="116" y="540" class="b">Classifier</text>
+<rect x="218" y="518" width="252" height="34" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="541">Linear(512, 15948)</text>
+<text x="609" y="540">B × 15948</text>
+<path class="a" d="M344 552V594"/>
+
+<rect x="195" y="594" width="298" height="38" fill="white" stroke="#222" stroke-width="1.45"/>
+<text x="344" y="619" class="b">CrossEntropy (ignore PAD = 0)</text>
+<text x="609" y="619">Loss / Logits</text>
+<text x="344" y="676" class="small">Attention map αₜ reshaped to 7×7 and upsampled</text>
+<text x="344" y="704" class="small">to 224×224 for word-level heatmap visualization</text>
+</g>
+
+<path d="M713 20V535" stroke="#b7b7b7" stroke-width="1"/>
+
+<g id="detail">
+<text x="916" y="39" class="h">Bahdanau Soft Attention</text>
+<text x="916" y="68" class="small">Re-weights 49 spatial regions per word</text>
+
+<text x="820" y="118" class="b">V (49 × 2048)</text>
+<text x="1012" y="118" class="b">hₜ₋₁ (512-d)</text>
+<path class="a" d="M820 126V162"/>
+<path class="a" d="M1012 126V162"/>
+
+<rect x="742" y="162" width="156" height="38" fill="#eef1df" stroke="#222" stroke-width="1.45"/>
+<text x="820" y="187">Linear(2048, 256)</text>
+
+<rect x="934" y="162" width="156" height="38" fill="#e2ecf5" stroke="#222" stroke-width="1.45"/>
+<text x="1012" y="187">Linear(512, 256)</text>
+
+<path class="a" d="M820 200V242H902"/>
+<path class="a" d="M1012 200V242H928"/>
+<circle cx="915" cy="242" r="13" fill="white" stroke="black" stroke-width="1.8"/>
+<path class="w" d="M907 242h16M915 234v16"/>
+
+<path class="a" d="M915 255V286"/>
+<rect x="824" y="286" width="182" height="34" fill="#fce5d5" stroke="#222" stroke-width="1.45"/>
+<text x="915" y="309">tanh + Linear(256, 1)</text>
+
+<path class="a" d="M915 320V354"/>
+<rect x="824" y="354" width="182" height="34" fill="#ebe7f0" stroke="#222" stroke-width="1.45"/>
+<text x="915" y="377">Softmax → αₜ (49-d)</text>
+
+<path class="a" d="M915 388V422"/>
+<rect x="794" y="422" width="242" height="38" fill="#f6dfdc" stroke="#222" stroke-width="1.45"/>
+<text x="915" y="447">Weighted Sum: Σ αₜ,ᵢ vᵢ</text>
+
+<path class="a" d="M915 460V492"/>
+<text x="915" y="514" class="b">Gated Context cₜ (2048-d)</text>
+</g>
+
+<g id="summary">
+<path d="M735 554H1097" stroke="#aaa"/>
+<text x="916" y="592" class="b">Subset Comparison (8k Train)</text>
+<text x="916" y="624">Parameters: 21,840,205</text>
+<text x="916" y="652">Best Val Epoch: 5  ·  Loss: 2.8682</text>
+<text x="916" y="680">Test BLEU-1: 66.10%  ·  BLEU-4: 23.78%</text>
+<text x="916" y="710" class="small">Own Test BLEU-1: 37.28% (+6.27 pp vs no-attn)</text>
+</g>
+</svg>

@@ -1,0 +1,351 @@
+{
+  "subset": {
+    "train_images": 8000,
+    "val_images": 1000,
+    "test_images": 1000,
+    "epochs": 8,
+    "seed": 42
+  },
+  "no_attention": {
+    "name": "lstm_no_attn",
+    "param_count": 15939148,
+    "best_epoch": 5,
+    "best_val_loss": 2.828,
+    "best_val_acc": 45.01,
+    "avg_epoch_time_sec": 11.23,
+    "inference_ms_per_image": 5.48,
+    "test_bleu": {
+      "BLEU-1": 66.34,
+      "BLEU-2": 47.97,
+      "BLEU-3": 33.16,
+      "BLEU-4": 22.63,
+      "count": 1000
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 4.30661,
+        "val_loss": 3.4818,
+        "val_acc": 38.36,
+        "epoch_time_sec": 11.54
+      },
+      {
+        "epoch": 2,
+        "train_loss": 3.15591,
+        "val_loss": 3.06584,
+        "val_acc": 42.39,
+        "epoch_time_sec": 11.09
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.76588,
+        "val_loss": 2.92112,
+        "val_acc": 43.92,
+        "epoch_time_sec": 11.04
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.52124,
+        "val_loss": 2.85169,
+        "val_acc": 44.65,
+        "epoch_time_sec": 11.19
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.32809,
+        "val_loss": 2.82798,
+        "val_acc": 45.01,
+        "epoch_time_sec": 11.34
+      },
+      {
+        "epoch": 6,
+        "train_loss": 2.16177,
+        "val_loss": 2.83071,
+        "val_acc": 44.91,
+        "epoch_time_sec": 11.22
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.01322,
+        "val_loss": 2.84103,
+        "val_acc": 45.23,
+        "epoch_time_sec": 11.24
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.87626,
+        "val_loss": 2.86337,
+        "val_acc": 44.91,
+        "epoch_time_sec": 11.22
+      }
+    ]
+  },
+  "spatial_attention": {
+    "name": "lstm_spatial_attn",
+    "param_count": 21840205,
+    "best_epoch": 5,
+    "best_val_loss": 2.8682,
+    "best_val_acc": 44.11,
+    "avg_epoch_time_sec": 39.85,
+    "inference_ms_per_image": 7.209,
+    "test_bleu": {
+      "BLEU-1": 66.1,
+      "BLEU-2": 48.43,
+      "BLEU-3": 34.28,
+      "BLEU-4": 23.78,
+      "count": 1000
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 4.1189,
+        "val_loss": 3.28277,
+        "val_acc": 40.1,
+        "epoch_time_sec": 36.29
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.97135,
+        "val_loss": 2.99539,
+        "val_acc": 42.89,
+        "epoch_time_sec": 36.13
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.59781,
+        "val_loss": 2.90009,
+        "val_acc": 43.9,
+        "epoch_time_sec": 36.2
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.32283,
+        "val_loss": 2.8692,
+        "val_acc": 44.02,
+        "epoch_time_sec": 36.35
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.08975,
+        "val_loss": 2.86823,
+        "val_acc": 44.11,
+        "epoch_time_sec": 46.19
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.88321,
+        "val_loss": 2.89946,
+        "val_acc": 43.81,
+        "epoch_time_sec": 39.95
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.69553,
+        "val_loss": 2.9405,
+        "val_acc": 43.68,
+        "epoch_time_sec": 45.54
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.52416,
+        "val_loss": 2.99902,
+        "val_acc": 43.3,
+        "epoch_time_sec": 42.15
+      }
+    ]
+  },
+  "own_test_bleu": {
+    "no_attention": {
+      "BLEU-1": 31.01,
+      "BLEU-2": 17.64,
+      "BLEU-3": 8.19,
+      "BLEU-4": 0.0,
+      "count": 21
+    },
+    "spatial_attention": {
+      "BLEU-1": 37.28,
+      "BLEU-2": 24.55,
+      "BLEU-3": 13.72,
+      "BLEU-4": 0.0,
+      "count": 21
+    }
+  },
+  "own_test_outputs": [
+    {
+      "image_id": 2,
+      "file_name": "2.jpg",
+      "reference_1": "Two cars drive ahead along a dark highway at night with illuminated taillights and a green exit sign.",
+      "no_attn_caption": "a large long view of a city street",
+      "spatial_attn_caption": "a picture of a train with a lot of people on it"
+    },
+    {
+      "image_id": 4,
+      "file_name": "4.jpg",
+      "reference_1": "A crowd of people walks down stairs toward a train station platform between two parked trains.",
+      "no_attn_caption": "a group of people standing on a train platform",
+      "spatial_attn_caption": "a group of people standing on a train station"
+    },
+    {
+      "image_id": 9,
+      "file_name": "9.jpg",
+      "reference_1": "A young man wearing glasses and a white shirt sits leaning against a beige wall with his eyes closed.",
+      "no_attn_caption": "a man is holding a pair of shoes",
+      "spatial_attn_caption": "a man is sitting on a bed with a white shirt"
+    },
+    {
+      "image_id": 11,
+      "file_name": "11.jpg",
+      "reference_1": "A person in a black hoodie and tan pants stands on a sidewalk carrying a white tote bag.",
+      "no_attn_caption": "a man is riding a skateboard on a sidewalk",
+      "spatial_attn_caption": "a man is riding a skateboard down a street"
+    },
+    {
+      "image_id": 12,
+      "file_name": "12.jpg",
+      "reference_1": "A young man in a black hoodie leans back in a chair with eyes closed while another man uses a phone.",
+      "no_attn_caption": "a woman sitting on a laptop while a woman is sitting on a laptop",
+      "spatial_attn_caption": "a woman is sitting down at a laptop computer"
+    },
+    {
+      "image_id": 13,
+      "file_name": "13.jpg",
+      "reference_1": "A young man in a gray hoodie eats a wrapped flatbread at a white cafeteria table.",
+      "no_attn_caption": "a man cutting a cake with a knife",
+      "spatial_attn_caption": "a man sitting at a table with a sandwich"
+    },
+    {
+      "image_id": 15,
+      "file_name": "15.jpg",
+      "reference_1": "Two white high-speed trains stand parked beside a station platform at night as a man pulls a cart.",
+      "no_attn_caption": "a white train is sitting on a track",
+      "spatial_attn_caption": "two trains parked on a train track"
+    },
+    {
+      "image_id": 16,
+      "file_name": "16.jpg",
+      "reference_1": "A yellow city bus stops on a busy urban street beneath an arched pedestrian overpass.",
+      "no_attn_caption": "a man is walking down a street with a bus",
+      "spatial_attn_caption": "a man is standing on a bus stop"
+    },
+    {
+      "image_id": 17,
+      "file_name": "17.jpg",
+      "reference_1": "A light blue tray holds a pot of rice with meat, egg, and green onions beside vegetables and soup.",
+      "no_attn_caption": "a plate of food with a spoon and a spoon",
+      "spatial_attn_caption": "a plate of food with a bowl of food and a bowl of food"
+    },
+    {
+      "image_id": 19,
+      "file_name": "19.jpg",
+      "reference_1": "People stand and walk along a covered train station platform beside tracks with tanker railcars.",
+      "no_attn_caption": "a group of people standing on a train track",
+      "spatial_attn_caption": "a group of people walking around a train station"
+    },
+    {
+      "image_id": 20,
+      "file_name": "20.jpg",
+      "reference_1": "Green passenger trains stand parked beside numbered platforms inside a large train station seen from above.",
+      "no_attn_caption": "a train is sitting on a track near a building",
+      "spatial_attn_caption": "a large group of people sitting on a bench"
+    },
+    {
+      "image_id": 21,
+      "file_name": "21.jpg",
+      "reference_1": "Several yellow tower cranes rise behind a construction site below mountains while people ride scooters on a road.",
+      "no_attn_caption": "a street sign is shown with a stop sign",
+      "spatial_attn_caption": "a street sign with a lot of people and a lot of people"
+    },
+    {
+      "image_id": 23,
+      "file_name": "23.jpg",
+      "reference_1": "A small brown rabbit sits on top of a white washing machine facing the camera.",
+      "no_attn_caption": "a small white and black cat sitting on a table",
+      "spatial_attn_caption": "a close up of a cat sitting on a table"
+    },
+    {
+      "image_id": 24,
+      "file_name": "24.jpg",
+      "reference_1": "A young person in a white hoodie stands on a stage playing an acoustic guitar behind a microphone.",
+      "no_attn_caption": "a man in a suit and tie standing next to a wall",
+      "spatial_attn_caption": "a man standing next to a boat with a surfboard"
+    },
+    {
+      "image_id": 25,
+      "file_name": "25.jpg",
+      "reference_1": "A man in a red-brimmed hat walks on a road beside a large white yak wearing red cloth.",
+      "no_attn_caption": "a couple of sheep riding on a rocky road",
+      "spatial_attn_caption": "a woman in a cage with a large animal"
+    },
+    {
+      "image_id": 26,
+      "file_name": "26.jpg",
+      "reference_1": "A white cat with blue eyes and a pink nose lies on a dark surface looking at the camera.",
+      "no_attn_caption": "a cat is sitting on a window sill",
+      "spatial_attn_caption": "a cat is looking at something in a cage"
+    },
+    {
+      "image_id": 27,
+      "file_name": "27.jpg",
+      "reference_1": "A green and blue city bus sits beside bushes and a tree on a sunny street.",
+      "no_attn_caption": "a street with a lot of cars driving down the street",
+      "spatial_attn_caption": "a bus driving down a street next to a street"
+    },
+    {
+      "image_id": 28,
+      "file_name": "28.jpg",
+      "reference_1": "Clusters of purple and green grapes hang from leafy vines beneath a wooden trellis.",
+      "no_attn_caption": "a bunch of bananas sitting on a tree branch",
+      "spatial_attn_caption": "a couple of flowers are sitting on a table"
+    },
+    {
+      "image_id": 29,
+      "file_name": "29.jpg",
+      "reference_1": "A young man wearing glasses and earphones sits at a desk looking at a laptop screen.",
+      "no_attn_caption": "a woman is sitting on a laptop computer",
+      "spatial_attn_caption": "a man is typing on a laptop computer"
+    },
+    {
+      "image_id": 30,
+      "file_name": "30.jpg",
+      "reference_1": "Two men in dark suits and red ties stand side by side before flags and a framed painting.",
+      "no_attn_caption": "a man in a suit and tie is wearing a suit and tie",
+      "spatial_attn_caption": "a man wearing a suit and tie standing next to a man"
+    },
+    {
+      "image_id": 31,
+      "file_name": "31.jpg",
+      "reference_1": "A group of people stands beside the open door of a parked white and blue coach bus.",
+      "no_attn_caption": "a man standing in front of a bus stop in front of a crowd of people",
+      "spatial_attn_caption": "a man standing next to a bus with a bus"
+    }
+  ],
+  "overlay_cases": [
+    {
+      "image_id": 11,
+      "file_name": "11.jpg",
+      "words": [
+        "man",
+        "riding",
+        "skateboard"
+      ]
+    },
+    {
+      "image_id": 23,
+      "file_name": "23.jpg",
+      "words": [
+        "close",
+        "cat",
+        "sitting"
+      ]
+    },
+    {
+      "image_id": 27,
+      "file_name": "27.jpg",
+      "words": [
+        "bus",
+        "driving",
+        "street"
+      ]
+    }
+  ]
+}
